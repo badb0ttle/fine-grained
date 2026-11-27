@@ -100,9 +100,14 @@ export function useTop5() {
         return res.json()
       })
       .then(raw => {
+        // Never label the old lifetime-stars snapshot as daily Trending.
+        if (raw?.source !== 'github_trending_daily' || !Array.isArray(raw.repos)) return
         setData({
           ...raw,
-          repos: [...raw.repos].sort((a, b) => b.stars - a.stars).slice(0, 5),
+          repos: raw.repos
+            .filter(repo => Number.isSafeInteger(repo?.stars_today) && repo.stars_today > 0)
+            .sort((a, b) => b.stars_today - a.stars_today)
+            .slice(0, 5),
         })
       })
       .catch(() => {})

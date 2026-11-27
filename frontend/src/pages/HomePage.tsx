@@ -57,7 +57,10 @@ const T = {
     { zh: '中文 AI 媒体',     en: 'Chinese AI Media' },
   ],
   githubTop5:        { zh: 'GitHub AI 开源项目 · Top 5', en: 'GitHub AI Open Source · Top 5' },
-  sortedByStars:     { zh: '按 Star 排序',  en: 'By Stars' },
+  sortedByDailyStars: { zh: '按今日新增 Star 排序', en: 'Ranked by stars today' },
+  top5Scope:         { zh: '仅从 GitHub Trending 日榜筛选 AI 相关项目；非全站排名。', en: 'AI-related projects filtered from GitHub Trending daily, not a site-wide ranking.' },
+  top5Snapshot:      { zh: '快照时间：', en: 'Snapshot: ' },
+  top5TotalStars:    { zh: '总 Star', en: 'Total stars' },
   viewOnGithub:      { zh: '在 GitHub 上查看', en: 'View on GitHub' },
   agentTools:        { zh: 'Agent & MCP 工具周榜', en: 'Agent & MCP Tools Weekly' },
   agentTypeMCP:      { zh: 'MCP 服务器', en: 'MCP Server' },
@@ -404,24 +407,37 @@ function AgentTools({ data, locale }: { data: AgentToolsData; locale: Locale }) 
  * GithubTop5 - GitHub AI 开源项目 Top 5 组件
  * 
  * 数据来源：useTop5() → data/github_top5.json
- * 功能：展示按 Star 排序的 GitHub AI 开源项目 Top 5，带展开/折叠详情
+ * 功能：展示 Trending 日榜中按新增 Star 排序的 AI 项目，带展开/折叠详情
  */
 function GithubTop5({ data, locale }: { data: Top5Data; locale: Locale }) {
   /** expanded：当前展开的条目索引 */
   const [expanded, setExpanded] = useState<number | null>(null)
+  const formatLocale = locale === 'zh' ? 'zh-CN' : 'en-US'
+  const snapshotDate = new Date(data.generated_at)
 
   return (
     <FadeIn delay={0.08}>
       <section id="github-top5" className="scroll-mt-24">
-        <div className="flex items-center gap-2 mb-3">
+        <div className="flex flex-wrap items-center gap-2 mb-1">
           <FontAwesomeIcon icon={ICON.star} className="text-amber" />
           <h2 className="text-lg font-semibold text-text-primary">
             {t(T.githubTop5, locale)}
           </h2>
           <span className="text-xs text-text-muted bg-bg-secondary px-2 py-0.5 rounded-full">
-            {t(T.sortedByStars, locale)}
+            {t(T.sortedByDailyStars, locale)}
           </span>
         </div>
+        <p className="mb-3 flex flex-wrap gap-x-2 text-xs text-text-muted">
+          <span>{t(T.top5Scope, locale)}</span>
+          <a href={data.source_url} target="_blank" rel="noopener noreferrer" className="underline">
+            GitHub Trending · Daily
+          </a>
+          {Number.isFinite(snapshotDate.getTime()) && (
+            <span>{t(T.top5Snapshot, locale)}<time dateTime={data.generated_at}>
+              {snapshotDate.toLocaleString(formatLocale, { dateStyle: 'medium', timeStyle: 'short', timeZone: 'UTC' })} UTC
+            </time></span>
+          )}
+        </p>
         {/* 项目列表 */}
         <div className="space-y-2">
           {data.repos.map((repo, i) => {
@@ -447,12 +463,15 @@ function GithubTop5({ data, locale }: { data: Top5Data; locale: Locale }) {
                         )}
                       </div>
                       <p className="mt-1 text-sm text-text-secondary line-clamp-1">{repo.description}</p>
-                      <div className="mt-1.5 flex items-center gap-3 text-xs text-text-muted">
-                        <span className="flex items-center gap-1">
+                      <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-text-muted tabular-nums">
+                        <span className="flex items-center gap-1 font-semibold text-accent">
                           <FontAwesomeIcon icon={ICON.star} className="text-amber text-[10px]" />
-                          {repo.stars_formatted}
+                          {locale === 'zh'
+                            ? `今日 +${repo.stars_today.toLocaleString(formatLocale)} Star`
+                            : `Today +${repo.stars_today.toLocaleString(formatLocale)} ${repo.stars_today === 1 ? 'star' : 'stars'}`}
                         </span>
-                        <span>Fork {(repo.forks ?? 0).toLocaleString()}</span>
+                        {typeof repo.stars === 'number' && <span>{`${t(T.top5TotalStars, locale)} ${repo.stars.toLocaleString(formatLocale)}`}</span>}
+                        {typeof repo.forks === 'number' && <span>{`Forks ${repo.forks.toLocaleString(formatLocale)}`}</span>}
                       </div>
                     </div>
                     <FontAwesomeIcon

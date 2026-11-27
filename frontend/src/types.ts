@@ -109,17 +109,17 @@ export interface Top5Repo {
   owner: string
   description: string
   url: string
-  stars: number
-  stars_formatted: string
-  forks: number
+  stars_today: number
+  stars: number | null
+  forks: number | null
   language: string
-  topics: string[]
   summary: string
-  updated_at: string
 }
 
 export interface Top5Data {
   generated_at: string
+  source: 'github_trending_daily'
+  source_url: string
   repos: Top5Repo[]
 }
 
