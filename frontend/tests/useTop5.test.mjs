@@ -63,7 +63,7 @@ for (const apiMode of [false, true]) {
   for (const base of ['/', '/ai-intel/']) {
     test(`uses same-site canonical JSON: API_MODE=${apiMode}, BASE_URL=${base}`, async () => {
       const result = await runTop5({ apiMode, base, payload: fixture() })
-      assert.deepEqual(result.urls, [`${base}data/github_top5.json`])
+      assert.deepEqual(result.urls, [`${base}data/github_top5.json?metric=trending-daily`])
       assert.equal(result.loading, false)
     })
   }

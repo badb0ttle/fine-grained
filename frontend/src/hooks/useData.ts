@@ -94,7 +94,8 @@ export function useTop5() {
 
   useEffect(() => {
     // Canonical Top5 data is hosted on this site in both API and static modes.
-    fetch(`${DATA_BASE}data/github_top5.json`)
+    // Use a new cache key for the daily schema so cached lifetime data cannot hide it.
+    fetch(`${DATA_BASE}data/github_top5.json?metric=trending-daily`)
       .then((res): Promise<Top5Data> => {
         if (!res.ok) throw new Error(`${res.status}`)
         return res.json()
