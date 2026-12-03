@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:30:29.169449+00:00",
+  "generated_at": "2026-12-03T00:30:35.682516+00:00",
   "source": "github_trending_daily",
   "source_url": "https://github.com/trending?since=daily",
   "repos": [
@@ -9,9 +9,9 @@
       "owner": "elementalsouls",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "stars_today": 1587,
-      "stars": 31729,
-      "forks": 3216,
+      "stars_today": 1595,
+      "stars": 33151,
+      "forks": 3306,
       "language": "Python",
       "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
     },
@@ -21,23 +21,11 @@
       "owner": "obra",
       "description": "An agentic skills framework & software development methodology that works.",
       "url": "https://github.com/obra/superpowers",
-      "stars_today": 1022,
-      "stars": 330566,
-      "forks": 29601,
+      "stars_today": 973,
+      "stars": 331432,
+      "forks": 29658,
       "language": "Shell",
       "summary": "An agentic skills framework & software development methodology that works."
-    },
-    {
-      "full_name": "cathrynlavery/diagram-design",
-      "name": "diagram-design",
-      "owner": "cathrynlavery",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "stars_today": 897,
-      "stars": 77157,
-      "forks": 5383,
-      "language": "HTML",
-      "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
     },
     {
       "full_name": "firecrawl/firecrawl",
@@ -45,11 +33,23 @@
       "owner": "firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "url": "https://github.com/firecrawl/firecrawl",
-      "stars_today": 814,
-      "stars": 214531,
-      "forks": 11431,
+      "stars_today": 839,
+      "stars": 215407,
+      "forks": 11483,
       "language": "TypeScript",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+    },
+    {
+      "full_name": "cathrynlavery/diagram-design",
+      "name": "diagram-design",
+      "owner": "cathrynlavery",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "stars_today": 809,
+      "stars": 77883,
+      "forks": 5426,
+      "language": "HTML",
+      "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
     },
     {
       "full_name": "zhouxiaoka/autoclip",
@@ -57,9 +57,9 @@
       "owner": "zhouxiaoka",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "url": "https://github.com/zhouxiaoka/autoclip",
-      "stars_today": 799,
-      "stars": 20192,
-      "forks": 2881,
+      "stars_today": 790,
+      "stars": 20971,
+      "forks": 2933,
       "language": "Python",
       "summary": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
     }
