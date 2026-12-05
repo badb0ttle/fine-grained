@@ -1,67 +1,43 @@
 {
-  "generated_at": "2026-12-04T00:30:35.665531+00:00",
+  "generated_at": "2026-12-05T01:03:20.484842+00:00",
   "source": "github_trending_daily",
   "source_url": "https://github.com/trending?since=daily",
   "repos": [
     {
-      "full_name": "elementalsouls/Claude-BugHunter",
-      "name": "Claude-BugHunter",
-      "owner": "elementalsouls",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "stars_today": 1422,
-      "stars": 34446,
-      "forks": 3367,
-      "language": "Python",
-      "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
-    },
-    {
-      "full_name": "firecrawl/firecrawl",
-      "name": "firecrawl",
-      "owner": "firecrawl",
-      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "stars_today": 966,
-      "stars": 216246,
-      "forks": 11538,
+      "full_name": "TauricResearch/TradingAgents",
+      "name": "TradingAgents",
+      "owner": "TauricResearch",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "stars_today": 215,
+      "stars": 125112,
+      "forks": 23923,
       "language": "TypeScript",
-      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+      "summary": "TradingAgents: Towards Agentic Finance Research"
     },
     {
-      "full_name": "obra/superpowers",
-      "name": "superpowers",
-      "owner": "obra",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "url": "https://github.com/obra/superpowers",
-      "stars_today": 904,
-      "stars": 332254,
-      "forks": 29728,
-      "language": "Shell",
-      "summary": "An agentic skills framework & software development methodology that works."
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "name": "chrome-devtools-mcp",
+      "owner": "ChromeDevTools",
+      "description": "Chrome DevTools for coding agents",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "stars_today": 158,
+      "stars": 60602,
+      "forks": 4904,
+      "language": "TypeScript",
+      "summary": "Chrome DevTools for coding agents"
     },
     {
-      "full_name": "cathrynlavery/diagram-design",
-      "name": "diagram-design",
-      "owner": "cathrynlavery",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "stars_today": 759,
-      "stars": 78569,
-      "forks": 5463,
-      "language": "HTML",
-      "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
-    },
-    {
-      "full_name": "zhouxiaoka/autoclip",
-      "name": "autoclip",
-      "owner": "zhouxiaoka",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "stars_today": 694,
-      "stars": 21567,
-      "forks": 2988,
-      "language": "Python",
-      "summary": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
+      "full_name": "Infisical/infisical",
+      "name": "infisical",
+      "owner": "Infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "url": "https://github.com/Infisical/infisical",
+      "stars_today": 66,
+      "stars": 31359,
+      "forks": 2567,
+      "language": "TypeScript",
+      "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
     }
   ]
 }
