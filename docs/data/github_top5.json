@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-05T01:03:20.484842+00:00",
+  "generated_at": "2026-12-07T00:31:24.655927+00:00",
   "source": "github_trending_daily",
   "source_url": "https://github.com/trending?since=daily",
   "repos": [
     {
-      "full_name": "TauricResearch/TradingAgents",
-      "name": "TradingAgents",
-      "owner": "TauricResearch",
-      "description": "TradingAgents: Towards Agentic Finance Research",
-      "url": "https://github.com/TauricResearch/TradingAgents",
-      "stars_today": 215,
-      "stars": 125112,
-      "forks": 23923,
-      "language": "TypeScript",
-      "summary": "TradingAgents: Towards Agentic Finance Research"
+      "full_name": "RinDig/icm-architect",
+      "name": "icm-architect",
+      "owner": "RinDig",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "url": "https://github.com/RinDig/icm-architect",
+      "stars_today": 2723,
+      "stars": 7289,
+      "forks": 635,
+      "language": "Python",
+      "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
     },
     {
-      "full_name": "ChromeDevTools/chrome-devtools-mcp",
-      "name": "chrome-devtools-mcp",
-      "owner": "ChromeDevTools",
-      "description": "Chrome DevTools for coding agents",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars_today": 158,
-      "stars": 60602,
-      "forks": 4904,
-      "language": "TypeScript",
-      "summary": "Chrome DevTools for coding agents"
+      "full_name": "Niko1221/Strata",
+      "name": "Strata",
+      "owner": "Niko1221",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "url": "https://github.com/Niko1221/Strata",
+      "stars_today": 1170,
+      "stars": 53810,
+      "forks": 6208,
+      "language": "C++",
+      "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
     },
     {
       "full_name": "Infisical/infisical",
@@ -33,11 +33,35 @@
       "owner": "Infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "url": "https://github.com/Infisical/infisical",
-      "stars_today": 66,
-      "stars": 31359,
-      "forks": 2567,
+      "stars_today": 702,
+      "stars": 32579,
+      "forks": 2793,
       "language": "TypeScript",
       "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
+    },
+    {
+      "full_name": "unslothai/unsloth",
+      "name": "unsloth",
+      "owner": "unslothai",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "url": "https://github.com/unslothai/unsloth",
+      "stars_today": 476,
+      "stars": 81657,
+      "forks": 7730,
+      "language": "Python",
+      "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+    },
+    {
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "name": "chrome-devtools-mcp",
+      "owner": "ChromeDevTools",
+      "description": "Chrome DevTools for coding agents",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "stars_today": 405,
+      "stars": 61337,
+      "forks": 5093,
+      "language": "TypeScript",
+      "summary": "Chrome DevTools for coding agents"
     }
   ]
 }
