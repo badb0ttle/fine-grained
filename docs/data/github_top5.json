@@ -1,55 +1,31 @@
 {
-  "generated_at": "2026-12-14T00:46:25.966598+00:00",
+  "generated_at": "2026-12-15T00:30:15.307998+00:00",
   "source": "github_trending_daily",
   "source_url": "https://github.com/trending?since=daily",
   "repos": [
-    {
-      "full_name": "DietrichGebert/ponytail",
-      "name": "ponytail",
-      "owner": "DietrichGebert",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "stars_today": 1316,
-      "stars": 211953,
-      "forks": 12779,
-      "language": "JavaScript",
-      "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
-    },
     {
       "full_name": "mksglu/context-mode",
       "name": "context-mode",
       "owner": "mksglu",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "url": "https://github.com/mksglu/context-mode",
-      "stars_today": 1059,
-      "stars": 39056,
-      "forks": 2783,
+      "stars_today": 1527,
+      "stars": 40310,
+      "forks": 2725,
       "language": "JavaScript",
       "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
     },
     {
-      "full_name": "cloudflare/security-audit-skill",
-      "name": "security-audit-skill",
-      "owner": "cloudflare",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "stars_today": 820,
-      "stars": 87031,
-      "forks": 6386,
-      "language": "JavaScript",
-      "summary": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
-    },
-    {
-      "full_name": "koala73/worldmonitor",
-      "name": "worldmonitor",
-      "owner": "koala73",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "url": "https://github.com/koala73/worldmonitor",
-      "stars_today": 604,
-      "stars": 94162,
-      "forks": 14953,
+      "full_name": "heygen-com/hyperframes",
+      "name": "hyperframes",
+      "owner": "heygen-com",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "stars_today": 1514,
+      "stars": 104136,
+      "forks": 9921,
       "language": "TypeScript",
-      "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
     },
     {
       "full_name": "KeygraphHQ/shannon",
@@ -57,11 +33,35 @@
       "owner": "KeygraphHQ",
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "url": "https://github.com/KeygraphHQ/shannon",
-      "stars_today": 83,
-      "stars": 53398,
-      "forks": 6440,
+      "stars_today": 673,
+      "stars": 54059,
+      "forks": 6632,
       "language": "TypeScript",
       "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
+    },
+    {
+      "full_name": "Alishahryar1/free-claude-code",
+      "name": "free-claude-code",
+      "owner": "Alishahryar1",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "stars_today": 496,
+      "stars": 80006,
+      "forks": 12458,
+      "language": "Python",
+      "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
+    },
+    {
+      "full_name": "openai/openai-cookbook",
+      "name": "openai-cookbook",
+      "owner": "openai",
+      "description": "Examples and guides for using the OpenAI API",
+      "url": "https://github.com/openai/openai-cookbook",
+      "stars_today": 61,
+      "stars": 78117,
+      "forks": 13252,
+      "language": "Jupyter Notebook",
+      "summary": "Examples and guides for using the OpenAI API"
     }
   ]
 }
