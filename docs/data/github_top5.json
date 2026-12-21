@@ -1,67 +1,43 @@
 {
-  "generated_at": "2026-12-17T00:30:26.971755+00:00",
+  "generated_at": "2026-12-21T00:30:57.481109+00:00",
   "source": "github_trending_daily",
   "source_url": "https://github.com/trending?since=daily",
   "repos": [
     {
-      "full_name": "heygen-com/hyperframes",
-      "name": "hyperframes",
-      "owner": "heygen-com",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "stars_today": 2118,
-      "stars": 108550,
-      "forks": 10135,
-      "language": "TypeScript",
-      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
-    },
-    {
-      "full_name": "shanraisshan/claude-code-best-practice",
-      "name": "claude-code-best-practice",
-      "owner": "shanraisshan",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "stars_today": 753,
-      "stars": 71277,
-      "forks": 7021,
-      "language": "HTML",
-      "summary": "from vibe coding to agentic engineering - practice makes claude perfect"
-    },
-    {
-      "full_name": "openai/plugins",
-      "name": "plugins",
-      "owner": "openai",
-      "description": "OpenAI Plugins",
-      "url": "https://github.com/openai/plugins",
-      "stars_today": 620,
-      "stars": 10081,
-      "forks": 1251,
-      "language": "JavaScript",
-      "summary": "OpenAI Plugins"
-    },
-    {
-      "full_name": "Zaneris/passenger",
-      "name": "passenger",
-      "owner": "Zaneris",
-      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-      "url": "https://github.com/Zaneris/passenger",
-      "stars_today": 523,
-      "stars": 1887,
-      "forks": 136,
-      "language": "C#",
-      "summary": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents."
-    },
-    {
-      "full_name": "jamwithai/production-agentic-rag-course",
-      "name": "production-agentic-rag-course",
-      "owner": "jamwithai",
-      "description": "",
-      "url": "https://github.com/jamwithai/production-agentic-rag-course",
-      "stars_today": 173,
-      "stars": 10888,
-      "forks": 2353,
+      "full_name": "sickn33/agentic-awesome-skills",
+      "name": "agentic-awesome-skills",
+      "owner": "sickn33",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "stars_today": 613,
+      "stars": 52765,
+      "forks": 7646,
       "language": "Python",
-      "summary": ""
+      "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
+    },
+    {
+      "full_name": "fastrepl/anarlog",
+      "name": "anarlog",
+      "owner": "fastrepl",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "url": "https://github.com/fastrepl/anarlog",
+      "stars_today": 533,
+      "stars": 11763,
+      "forks": 940,
+      "language": "Rust",
+      "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+    },
+    {
+      "full_name": "HiveForensics-AI/knolo-core",
+      "name": "knolo-core",
+      "owner": "HiveForensics-AI",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "stars_today": 327,
+      "stars": 804,
+      "forks": 316,
+      "language": "JavaScript",
+      "summary": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required."
     }
   ]
 }
