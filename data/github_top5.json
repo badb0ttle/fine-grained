@@ -1,31 +1,55 @@
 {
-  "generated_at": "2026-12-21T00:30:57.481109+00:00",
+  "generated_at": "2026-12-22T00:30:44.889804+00:00",
   "source": "github_trending_daily",
   "source_url": "https://github.com/trending?since=daily",
   "repos": [
-    {
-      "full_name": "sickn33/agentic-awesome-skills",
-      "name": "agentic-awesome-skills",
-      "owner": "sickn33",
-      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "stars_today": 613,
-      "stars": 52765,
-      "forks": 7646,
-      "language": "Python",
-      "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
-    },
     {
       "full_name": "fastrepl/anarlog",
       "name": "anarlog",
       "owner": "fastrepl",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "url": "https://github.com/fastrepl/anarlog",
-      "stars_today": 533,
-      "stars": 11763,
-      "forks": 940,
+      "stars_today": 793,
+      "stars": 12532,
+      "forks": 969,
       "language": "Rust",
       "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+    },
+    {
+      "full_name": "NVIDIA/garak",
+      "name": "garak",
+      "owner": "NVIDIA",
+      "description": "the LLM vulnerability scanner",
+      "url": "https://github.com/NVIDIA/garak",
+      "stars_today": 678,
+      "stars": 11879,
+      "forks": 1821,
+      "language": "Python",
+      "summary": "the LLM vulnerability scanner"
+    },
+    {
+      "full_name": "affaan-m/ECC",
+      "name": "ECC",
+      "owner": "affaan-m",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "url": "https://github.com/affaan-m/ECC",
+      "stars_today": 616,
+      "stars": 326307,
+      "forks": 47658,
+      "language": "JavaScript",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
+    },
+    {
+      "full_name": "MengTo/Skills",
+      "name": "Skills",
+      "owner": "MengTo",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "url": "https://github.com/MengTo/Skills",
+      "stars_today": 505,
+      "stars": 12433,
+      "forks": 1356,
+      "language": "HTML",
+      "summary": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games."
     },
     {
       "full_name": "HiveForensics-AI/knolo-core",
@@ -33,9 +57,9 @@
       "owner": "HiveForensics-AI",
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "url": "https://github.com/HiveForensics-AI/knolo-core",
-      "stars_today": 327,
-      "stars": 804,
-      "forks": 316,
+      "stars_today": 471,
+      "stars": 1189,
+      "forks": 364,
       "language": "JavaScript",
       "summary": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required."
     }
