@@ -1,43 +1,19 @@
 {
-  "generated_at": "2026-12-22T00:30:44.889804+00:00",
+  "generated_at": "2026-12-23T00:30:37.767264+00:00",
   "source": "github_trending_daily",
   "source_url": "https://github.com/trending?since=daily",
   "repos": [
-    {
-      "full_name": "fastrepl/anarlog",
-      "name": "anarlog",
-      "owner": "fastrepl",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "url": "https://github.com/fastrepl/anarlog",
-      "stars_today": 793,
-      "stars": 12532,
-      "forks": 969,
-      "language": "Rust",
-      "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
-    },
     {
       "full_name": "NVIDIA/garak",
       "name": "garak",
       "owner": "NVIDIA",
       "description": "the LLM vulnerability scanner",
       "url": "https://github.com/NVIDIA/garak",
-      "stars_today": 678,
-      "stars": 11879,
-      "forks": 1821,
+      "stars_today": 1025,
+      "stars": 12516,
+      "forks": 1877,
       "language": "Python",
       "summary": "the LLM vulnerability scanner"
-    },
-    {
-      "full_name": "affaan-m/ECC",
-      "name": "ECC",
-      "owner": "affaan-m",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "url": "https://github.com/affaan-m/ECC",
-      "stars_today": 616,
-      "stars": 326307,
-      "forks": 47658,
-      "language": "JavaScript",
-      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
     },
     {
       "full_name": "MengTo/Skills",
@@ -45,23 +21,47 @@
       "owner": "MengTo",
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "url": "https://github.com/MengTo/Skills",
-      "stars_today": 505,
-      "stars": 12433,
-      "forks": 1356,
+      "stars_today": 920,
+      "stars": 13149,
+      "forks": 1398,
       "language": "HTML",
       "summary": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games."
     },
     {
-      "full_name": "HiveForensics-AI/knolo-core",
-      "name": "knolo-core",
-      "owner": "HiveForensics-AI",
-      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "url": "https://github.com/HiveForensics-AI/knolo-core",
-      "stars_today": 471,
-      "stars": 1189,
-      "forks": 364,
-      "language": "JavaScript",
-      "summary": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required."
+      "full_name": "fastrepl/anarlog",
+      "name": "anarlog",
+      "owner": "fastrepl",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "url": "https://github.com/fastrepl/anarlog",
+      "stars_today": 802,
+      "stars": 13259,
+      "forks": 1005,
+      "language": "Rust",
+      "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+    },
+    {
+      "full_name": "deepseek-ai/3FS",
+      "name": "3FS",
+      "owner": "deepseek-ai",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "stars_today": 568,
+      "stars": 12123,
+      "forks": 1292,
+      "language": "C++",
+      "summary": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads."
+    },
+    {
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "ui-ux-pro-max-skill",
+      "owner": "nextlevelbuilder",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars_today": 432,
+      "stars": 167316,
+      "forks": 17501,
+      "language": "Python",
+      "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
     }
   ]
 }
