@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T23:33:31.058987+00:00",
+  "updated_at": "2026-12-24T23:32:49.442201+00:00",
   "source": "OpenRouter API (top 20 by benchmark)",
   "models": [
     {
@@ -19,9 +19,41 @@
       }
     },
     {
-      "name": "Anthropic: Claude Fable 5.2",
+      "name": "Anthropic: Claude Opus 5.6",
       "provider": "Anthropic",
       "rank": 3,
+      "scores": {
+        "intelligence": 65.0
+      }
+    },
+    {
+      "name": "Anthropic: Claude Opus 5.6 (batch)",
+      "provider": "Anthropic",
+      "rank": 4,
+      "scores": {
+        "intelligence": 65.0
+      }
+    },
+    {
+      "name": "Anthropic: Claude Sonnet 5.6",
+      "provider": "Anthropic",
+      "rank": 5,
+      "scores": {
+        "intelligence": 59.0
+      }
+    },
+    {
+      "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+      "provider": "Anthropic",
+      "rank": 6,
+      "scores": {
+        "intelligence": 59.0
+      }
+    },
+    {
+      "name": "Anthropic: Claude Fable 5.2",
+      "provider": "Anthropic",
+      "rank": 7,
       "scores": {
         "intelligence": 62.0
       }
@@ -29,7 +61,7 @@
     {
       "name": "Anthropic: Claude Fable 5.2 (batch)",
       "provider": "Anthropic",
-      "rank": 4,
+      "rank": 8,
       "scores": {
         "intelligence": 62.0
       }
@@ -37,7 +69,7 @@
     {
       "name": "Google: Gemini 4 Neon",
       "provider": "Google",
-      "rank": 5,
+      "rank": 9,
       "scores": {
         "intelligence": 59.0
       }
@@ -45,31 +77,15 @@
     {
       "name": "Google: Gemini 4 Neon (batch)",
       "provider": "Google",
-      "rank": 6,
+      "rank": 10,
       "scores": {
         "intelligence": 59.0
       }
     },
     {
-      "name": "Google: Gemini Helium",
-      "provider": "Google",
-      "rank": 7,
-      "scores": {
-        "intelligence": 55.0
-      }
-    },
-    {
-      "name": "Google: Gemini Helium (batch)",
-      "provider": "Google",
-      "rank": 8,
-      "scores": {
-        "intelligence": 55.0
-      }
-    },
-    {
       "name": "Google: Gemini 4 Carbon",
       "provider": "Google",
-      "rank": 9,
+      "rank": 11,
       "scores": {
         "intelligence": 55.0
       }
@@ -77,7 +93,7 @@
     {
       "name": "Google: Gemini 4 Carbon (batch)",
       "provider": "Google",
-      "rank": 10,
+      "rank": 12,
       "scores": {
         "intelligence": 55.0
       }
@@ -85,23 +101,23 @@
     {
       "name": "Google: Gemini 4 Hydrogen",
       "provider": "Google",
-      "rank": 11,
+      "rank": 13,
       "scores": {
-        "intelligence": 50.0
+        "intelligence": 51.0
       }
     },
     {
       "name": "Google: Gemini 4 Hydrogen (batch)",
       "provider": "Google",
-      "rank": 12,
+      "rank": 14,
       "scores": {
-        "intelligence": 50.0
+        "intelligence": 51.0
       }
     },
     {
       "name": "Meta: Muse Wonder",
       "provider": "Meta",
-      "rank": 13,
+      "rank": 15,
       "scores": {
         "intelligence": 40.0
       }
@@ -109,7 +125,7 @@
     {
       "name": "Anthropic: Claude Opus 5.5",
       "provider": "Anthropic",
-      "rank": 14,
+      "rank": 16,
       "scores": {
         "intelligence": 55.0
       }
@@ -117,7 +133,23 @@
     {
       "name": "Anthropic: Claude Opus 5.5 (batch)",
       "provider": "Anthropic",
-      "rank": 15,
+      "rank": 17,
+      "scores": {
+        "intelligence": 55.0
+      }
+    },
+    {
+      "name": "Google: Gemini Helium",
+      "provider": "Google",
+      "rank": 18,
+      "scores": {
+        "intelligence": 55.0
+      }
+    },
+    {
+      "name": "Google: Gemini Helium (batch)",
+      "provider": "Google",
+      "rank": 19,
       "scores": {
         "intelligence": 55.0
       }
@@ -125,41 +157,9 @@
     {
       "name": "Thinking Machines: Inkling 2 Small",
       "provider": "Thinkingmachines",
-      "rank": 16,
+      "rank": 20,
       "scores": {
         "intelligence": 28.0
-      }
-    },
-    {
-      "name": "Thinking Machines: Inkling 2 Small (TEE)",
-      "provider": "Thinkingmachines",
-      "rank": 17,
-      "scores": {
-        "intelligence": 28.0
-      }
-    },
-    {
-      "name": "Anthropic: Claude Sonnet 5.5",
-      "provider": "Anthropic",
-      "rank": 18,
-      "scores": {
-        "intelligence": 52.0
-      }
-    },
-    {
-      "name": "Anthropic: Claude Sonnet 5.5 (batch)",
-      "provider": "Anthropic",
-      "rank": 19,
-      "scores": {
-        "intelligence": 52.0
-      }
-    },
-    {
-      "name": "MoonshotAI: Kimi K3.1 Pro",
-      "provider": "Moonshot AI",
-      "rank": 25,
-      "scores": {
-        "intelligence": 43.0
       }
     }
   ]
