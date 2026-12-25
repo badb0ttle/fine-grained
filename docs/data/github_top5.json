@@ -1,55 +1,19 @@
 {
-  "generated_at": "2026-12-23T00:30:37.767264+00:00",
+  "generated_at": "2026-12-25T00:30:20.395741+00:00",
   "source": "github_trending_daily",
   "source_url": "https://github.com/trending?since=daily",
   "repos": [
     {
-      "full_name": "NVIDIA/garak",
-      "name": "garak",
-      "owner": "NVIDIA",
-      "description": "the LLM vulnerability scanner",
-      "url": "https://github.com/NVIDIA/garak",
-      "stars_today": 1025,
-      "stars": 12516,
-      "forks": 1877,
-      "language": "Python",
-      "summary": "the LLM vulnerability scanner"
-    },
-    {
-      "full_name": "MengTo/Skills",
-      "name": "Skills",
-      "owner": "MengTo",
-      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "url": "https://github.com/MengTo/Skills",
-      "stars_today": 920,
-      "stars": 13149,
-      "forks": 1398,
-      "language": "HTML",
-      "summary": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games."
-    },
-    {
-      "full_name": "fastrepl/anarlog",
-      "name": "anarlog",
-      "owner": "fastrepl",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "url": "https://github.com/fastrepl/anarlog",
-      "stars_today": 802,
-      "stars": 13259,
-      "forks": 1005,
-      "language": "Rust",
-      "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
-    },
-    {
-      "full_name": "deepseek-ai/3FS",
-      "name": "3FS",
-      "owner": "deepseek-ai",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "stars_today": 568,
-      "stars": 12123,
-      "forks": 1292,
-      "language": "C++",
-      "summary": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads."
+      "full_name": "stablyai/orca",
+      "name": "orca",
+      "owner": "stablyai",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "url": "https://github.com/stablyai/orca",
+      "stars_today": 3035,
+      "stars": 210753,
+      "forks": 13676,
+      "language": "TypeScript",
+      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -57,11 +21,47 @@
       "owner": "nextlevelbuilder",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars_today": 432,
-      "stars": 167316,
-      "forks": 17501,
+      "stars_today": 1251,
+      "stars": 170006,
+      "forks": 17717,
       "language": "Python",
       "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+    },
+    {
+      "full_name": "pingdotgg/t3code",
+      "name": "t3code",
+      "owner": "pingdotgg",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "url": "https://github.com/pingdotgg/t3code",
+      "stars_today": 1051,
+      "stars": 110994,
+      "forks": 18352,
+      "language": "TypeScript",
+      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
+    },
+    {
+      "full_name": "kalil0321/reverse-api-engineer",
+      "name": "reverse-api-engineer",
+      "owner": "kalil0321",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "stars_today": 986,
+      "stars": 9979,
+      "forks": 939,
+      "language": "Python",
+      "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+    },
+    {
+      "full_name": "alibaba/open-code-review",
+      "name": "open-code-review",
+      "owner": "alibaba",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "url": "https://github.com/alibaba/open-code-review",
+      "stars_today": 444,
+      "stars": 60841,
+      "forks": 4706,
+      "language": "Go",
+      "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
     }
   ]
 }
