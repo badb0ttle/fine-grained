@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-26T00:31:17.766433+00:00",
+  "generated_at": "2026-12-27T00:39:01.350507+00:00",
   "source": "github_trending_daily",
   "source_url": "https://github.com/trending?since=daily",
   "repos": [
     {
-      "full_name": "ccch1mneyyy/dsh-Go",
-      "name": "dsh-Go",
-      "owner": "ccch1mneyyy",
-      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "stars_today": 2375,
-      "stars": 77625,
-      "forks": 3221,
-      "language": "Dart",
-      "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
+      "full_name": "kalil0321/reverse-api-engineer",
+      "name": "reverse-api-engineer",
+      "owner": "kalil0321",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "stars_today": 1380,
+      "stars": 12892,
+      "forks": 1187,
+      "language": "Python",
+      "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
     },
     {
       "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -21,35 +21,11 @@
       "owner": "nextlevelbuilder",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars_today": 1962,
-      "stars": 171756,
-      "forks": 17865,
+      "stars_today": 1299,
+      "stars": 172992,
+      "forks": 17951,
       "language": "Python",
       "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
-    },
-    {
-      "full_name": "kalil0321/reverse-api-engineer",
-      "name": "reverse-api-engineer",
-      "owner": "kalil0321",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "stars_today": 1504,
-      "stars": 11524,
-      "forks": 1068,
-      "language": "Python",
-      "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
-    },
-    {
-      "full_name": "pingdotgg/t3code",
-      "name": "t3code",
-      "owner": "pingdotgg",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "url": "https://github.com/pingdotgg/t3code",
-      "stars_today": 1281,
-      "stars": 112251,
-      "forks": 18494,
-      "language": "TypeScript",
-      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
     },
     {
       "full_name": "Thysrael/Horizon",
@@ -57,11 +33,35 @@
       "owner": "Thysrael",
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "url": "https://github.com/Thysrael/Horizon",
-      "stars_today": 950,
-      "stars": 18043,
-      "forks": 2561,
+      "stars_today": 1276,
+      "stars": 19599,
+      "forks": 2705,
       "language": "Python",
       "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
+    },
+    {
+      "full_name": "future-agi/future-agi",
+      "name": "future-agi",
+      "owner": "future-agi",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "url": "https://github.com/future-agi/future-agi",
+      "stars_today": 906,
+      "stars": 6478,
+      "forks": 800,
+      "language": "Python",
+      "summary": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0."
+    },
+    {
+      "full_name": "0x0funky/agent-sprite-forge",
+      "name": "agent-sprite-forge",
+      "owner": "0x0funky",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "stars_today": 512,
+      "stars": 8037,
+      "forks": 770,
+      "language": "Python",
+      "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
     }
   ]
 }
