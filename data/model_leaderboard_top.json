@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T23:34:18.533056+00:00",
+  "updated_at": "2026-12-28T23:32:57.866365+00:00",
   "source": "OpenRouter API (top 20 by benchmark)",
   "models": [
     {
@@ -35,25 +35,9 @@
       }
     },
     {
-      "name": "Anthropic: Claude Sonnet 5.6",
-      "provider": "Anthropic",
-      "rank": 5,
-      "scores": {
-        "intelligence": 59.0
-      }
-    },
-    {
-      "name": "Anthropic: Claude Sonnet 5.6 (batch)",
-      "provider": "Anthropic",
-      "rank": 6,
-      "scores": {
-        "intelligence": 59.0
-      }
-    },
-    {
       "name": "Anthropic: Claude Fable 5.2",
       "provider": "Anthropic",
-      "rank": 7,
+      "rank": 5,
       "scores": {
         "intelligence": 62.0
       }
@@ -61,9 +45,25 @@
     {
       "name": "Anthropic: Claude Fable 5.2 (batch)",
       "provider": "Anthropic",
-      "rank": 8,
+      "rank": 6,
       "scores": {
         "intelligence": 62.0
+      }
+    },
+    {
+      "name": "Anthropic: Claude Sonnet 5.6",
+      "provider": "Anthropic",
+      "rank": 7,
+      "scores": {
+        "intelligence": 59.0
+      }
+    },
+    {
+      "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+      "provider": "Anthropic",
+      "rank": 8,
+      "scores": {
+        "intelligence": 59.0
       }
     },
     {
