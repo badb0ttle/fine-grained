@@ -21,8 +21,10 @@
 import { useState, useEffect, useMemo } from 'react'
 import { Link } from 'react-router-dom'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { useFollowBuilders } from '../hooks/useFollowBuilders'
+import { FollowBuilders } from '../components/FollowBuilders'
 import { useLatest, useTrending, useTop5, useAgentTools, useEvents } from '../hooks/useData'
-import type { Article, CategoryKey, Top5Data, AgentToolsData, EventsData } from '../types'
+import type { Article, LatestData, TrendingData, CategoryKey, Top5Data, AgentToolsData, EventsData } from '../types'
 import { CATEGORY_ICONS, DEFAULT_CATEGORY_ICON, ICON } from '../lib/icons'
 import { ScrollReveal, StaggerContainer, FadeIn } from '../components/Animations'
 import { HomePageSkeleton } from '../components/Skeleton'
@@ -646,16 +648,18 @@ function ContinueReading({ locale }: { locale: Locale }) {
 
 // ── HomePage（首页主体组件）──
 
-function HomeDirectory({ data, top5, trending, locale }: { data: any; top5: Top5Data | null; trending: any; locale: Locale }) {
+function HomeDirectory({ data, top5, trending, locale, digest }: { digest: ReturnType<typeof useFollowBuilders>; data: LatestData; top5: Top5Data | null; trending: TrendingData | null; locale: Locale }) {
   const counts = data.articles.reduce((m: Record<string, number>, a: Article) => { const k = a.category || 'Other'; m[k] = (m[k] || 0) + 1; return m }, {})
   const items = [
+    digest?.builders.length ? ['builders', locale === 'zh' ? '人物动态' : 'Builders'] : null,
+    digest?.podcasts.length ? ['podcasts', locale === 'zh' ? '播客精读' : 'Podcast notes'] : null,
     top5?.repos?.length ? ['github-top5', t(T.githubTop5, locale)] : null,
     ['model-leaderboard', locale === 'zh' ? '最新模型' : 'Latest Models'],
     ['curated-articles', locale === 'zh' ? '热点文章' : 'Hot Articles'],
     ...Object.entries(counts).map(([cat, n]) => [`category-${encodeURIComponent(cat)}`, `${t(T.categoryMeta[cat] || T.defaultCategory, locale)} ${n}`]),
     trending?.repos?.length ? ['github-trending', 'GitHub Trending'] : null,
   ].filter(Boolean) as string[][]
-  return <nav aria-label={locale === 'zh' ? '页面目录' : 'Contents'} className="sticky top-4 z-10 hidden xl:block float-right w-52 ml-6 mb-4 bg-bg-card/90 border border-border-muted rounded-xl p-3"><div className="text-xs font-semibold text-text-primary mb-2">{locale === 'zh' ? '页面目录' : 'Contents'}</div><div className="space-y-1">{items.map(([id, label]) => <a key={id} href={`#${id}`} className="block text-xs text-text-muted hover:text-accent truncate py-1">{label}</a>)}</div></nav>
+  return <nav aria-label={locale === 'zh' ? '页面目录' : 'Contents'} className="hidden xl:block float-right w-52 ml-6 mb-4 min-[1650px]:sticky min-[1650px]:top-20 min-[1650px]:-mr-60 bg-bg-card/90 border border-border-muted rounded-xl p-3"><div className="text-xs font-semibold text-text-primary mb-2">{locale === 'zh' ? '页面目录' : 'Contents'}</div><div className="space-y-1">{items.map(([id, label]) => <a key={id} href={`#${id}`} className="block text-xs text-text-muted hover:text-accent truncate py-1">{label}</a>)}</div></nav>
 }
 
 // ── HomePage（首页主体组件）──
@@ -691,6 +695,15 @@ export function HomePage() {
   const { data: top5 } = useTop5()
   const { data: agentTools } = useAgentTools()
   const { data: events } = useEvents()
+  const digest = useFollowBuilders()
+  // The feed arrives after the native fragment lookup, including on a cold visit.
+  useEffect(() => {
+    const id = window.location.hash.slice(1)
+    if (digest && (id === 'builders' || id === 'podcasts')) {
+      document.getElementById(id)?.scrollIntoView({ behavior: 'instant' })
+    }
+  }, [digest, loading])
+
   const search = useSearch()
   const { locale } = useLocale()
 
@@ -716,15 +729,18 @@ export function HomePage() {
   useJsonLd(itemListSchema)
 
   // 加载中状态 → 骨架屏
-  if (loading) return <HomePageSkeleton />
+  const insights = <FollowBuilders key="follow-builders" digest={digest} locale={locale} />
+  if (loading) return <div className="space-y-8">{insights}<HomePageSkeleton /></div>
 
   // 错误或空数据状态
   if (error || !data || !data.articles.length) {
     return (
-      <div className="text-center py-20">
-        <FontAwesomeIcon icon={ICON.inbox} className="text-4xl text-text-muted mb-4" />
-        <p className="text-text-muted">{t(T.noData, locale)}</p>
-        {error && <p className="text-xs text-red mt-2">{error}</p>}
+      <div className="space-y-8">
+        {insights}
+        <div className="text-center py-12">
+          <FontAwesomeIcon icon={ICON.inbox} className="text-4xl text-text-muted mb-4" />
+          <p className="text-text-secondary">{error ? (locale === 'zh' ? '精选文章暂时无法加载，请稍后重试。' : 'Featured articles are temporarily unavailable.') : t(T.noData, locale)}</p>
+        </div>
       </div>
     )
   }
@@ -739,7 +755,7 @@ export function HomePage() {
 
   return (
     <div className="relative space-y-8">
-      <HomeDirectory data={data} top5={top5} trending={trending} locale={locale} />
+      <HomeDirectory digest={digest} data={data} top5={top5} trending={trending} locale={locale} />
       <FadeIn>
         <div className="text-center py-8">
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-text-primary tracking-tight">
@@ -776,6 +792,8 @@ export function HomePage() {
           </div>
         </div>
       </FadeIn>
+
+      {insights}
 
       {/* ========== GitHub AI Top 5 ========== */}
       {top5 && top5.repos && top5.repos.length > 0 && (

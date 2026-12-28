@@ -1,0 +1,89 @@
+{
+  "builders": [
+    {
+      "id": "2137398295471509893",
+      "name": "Aaron Levie",
+      "date": "2026-12-28T04:00:39.000Z",
+      "url": "https://x.com/levie/status/2137398295471509893",
+      "handle": "levie",
+      "headline": {
+        "zh": "模型升级后，Agent 还需要哪些辅助代码？",
+        "en": "What can you remove after a model upgrade?"
+      },
+      "summary": {
+        "zh": "Aaron Levie 观察到，Agent 架构可能每隔 3 到 6 个月就要大改。模型能力提升后，一些旧约束已经失去作用，团队需要重新评估哪些可以撤掉、哪些仍然保障安全。",
+        "en": "Levie sees agent designs changing every three to six months. As models improve, teams can retire workarounds and revisit which safeguards still matter when expanding what an agent can do."
+      }
+    },
+    {
+      "id": "2137393998381953215",
+      "name": "Peter Yang",
+      "date": "2026-12-28T03:43:34.000Z",
+      "url": "https://x.com/petergyang/status/2137393998381953215",
+      "handle": "petergyang",
+      "headline": {
+        "zh": "写代码和做研究，需要不同的对话方式",
+        "en": "Coding and research need different conversations"
+      },
+      "summary": {
+        "zh": "Peter Yang 喜欢用 Claude Projects 并行开发应用和游戏里的多个功能。但做知识工作时，他更愿意留在一条对话里，沿着同一个问题持续深挖。",
+        "en": "Yang likes using Claude Projects to work on multiple features at once in apps and games. For knowledge work, he prefers to stay in a single conversation and pursue one question in depth."
+      }
+    },
+    {
+      "id": "2137315027711643712",
+      "name": "Swyx",
+      "date": "2026-12-27T22:29:46.000Z",
+      "url": "https://x.com/swyx/status/2137315027711643712",
+      "handle": "swyx",
+      "headline": {
+        "zh": "Hacker News 的单机架构用了十年",
+        "en": "A decade on one server architecture at Hacker News"
+      },
+      "summary": {
+        "zh": "据 Swyx 分享，Hacker News 仍沿用十年前的单机架构，每天承接约 7000 万次来自用户和 Agent 的访问。数据写入镜像固态盘，日志则放在另一组镜像机械盘上。",
+        "en": "Swyx reports that Hacker News handles about 70 million daily visits from people and agents with the same single-machine design it used a decade ago. Data lives on mirrored SSDs and logs on separate mirrored hard drives."
+      }
+    }
+  ],
+  "podcasts": [
+    {
+      "id": "47be3e7c-bcd9-42cc-bbb3-0c53c64baaaa",
+      "name": "Unsupervised Learning",
+      "date": "2026-12-17T13:55:47.000Z",
+      "url": "https://unsupervised-learning.simplecast.com/episodes/ep-100-the-state-of-compute-with-sail-ceo-neil-movva-Uz5_F6Ha",
+      "title": "Ep 100: The State of Compute With Sail CEO Neil Movva",
+      "target": "episode",
+      "headline": {
+        "zh": "一张 GPU 到一项可靠的推理服务，中间隔着什么？",
+        "en": "What does it take to turn a GPU into a reliable inference service?"
+      },
+      "summary": {
+        "zh": "Sail CEO Neil Movva 从芯片选型讲到机房运维。采购时按算力比价很容易，但交付推理服务时，显存带宽、芯片互连、供电和散热都会改变每次请求的实际成本。",
+        "en": "Sail CEO Neil Movva connects chip selection to datacenter operations. Comparing peak compute is simple. The cost of serving a real request also depends on memory bandwidth, interconnects, power and cooling."
+      },
+      "points": [
+        {
+          "at": "32:20",
+          "zh": "Movva 预测，到 2028 年非英伟达芯片可能承担大部分推理工作。他的判断依据是，推理买家更容易按具体任务的经济性切换硬件。这是嘉宾对未来的预测。",
+          "en": "Movva predicts that non-NVIDIA chips could handle most inference by 2028. He expects buyers to switch when another chip offers better economics for a particular workload."
+        },
+        {
+          "at": "32:45",
+          "zh": "比较芯片时，他把指标分成浮点算力、显存带宽和多芯片高速互连三项。英伟达的优势在于三项均衡，挑战者则可能凭其中一两项优势赢得特定任务。",
+          "en": "He compares chips along three axes — floating-point throughput, memory bandwidth and scale-up networking. NVIDIA balances all three, while challengers can win specific jobs by excelling on just one or two."
+        },
+        {
+          "at": "51:36",
+          "zh": "有闲置 GPU 的团队想接入推理市场，还要能接受审计、兑现数据处理承诺，并安排工程师随时处理故障。即使通过平台接单，持续运维的责任仍在供应方。",
+          "en": "A provider selling spare GPU time needs to pass audits, uphold its data handling promises and have engineers on call. Selling through a router still leaves the provider responsible for operations."
+        },
+        {
+          "at": "52:45",
+          "zh": "他以单机柜供电为例，把约 20 千瓦的传统 CPU 机柜与目标约 200 千瓦的新一代 GPU 机柜作比较。功率密度相差一个数量级，部署时必须重新评估配电和液冷条件。",
+          "en": "Movva compares an older CPU rack drawing around 20 kW with a new GPU rack targeting around 200 kW. That tenfold jump in power density changes the requirements for power delivery and liquid cooling."
+        }
+      ]
+    }
+  ]
+}
