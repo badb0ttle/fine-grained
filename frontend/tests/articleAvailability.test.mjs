@@ -1,0 +1,92 @@
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { createRequire } from 'node:module'
+import { test } from 'node:test'
+import { runInNewContext } from 'node:vm'
+import { createElement } from 'react'
+import { renderToStaticMarkup } from 'react-dom/server'
+import ts from 'typescript'
+
+// Render the real home page while isolating animations, network hooks and the router.
+const source = readFileSync(new URL('../src/pages/HomePage.tsx', import.meta.url), 'utf8')
+const { outputText } = ts.transpileModule(source.replaceAll('import.meta.env.BASE_URL', '"/"'), {
+  compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, jsx: ts.JsxEmit.ReactJSX },
+})
+const require = createRequire(import.meta.url)
+const wrap = ({ children }) => children
+const empty = () => ({ data: null })
+
+function render(latest) {
+  const modules = {
+    '../hooks/useData': { useLatest: () => latest, useTop5: empty, useTrending: empty, useAgentTools: empty, useEvents: empty },
+    '../hooks/useFollowBuilders': { useFollowBuilders: () => null },
+    '../components/FollowBuilders': { FollowBuilders: () => 'Builders' },
+    '../components/ModelLeaderboard': { ModelLeaderboardPreview: () => 'Models' },
+    '../components/Animations': { StaggerContainer: wrap, FadeIn: wrap, ScrollReveal: wrap },
+    '../components/Skeleton': { HomePageSkeleton: () => 'Loading' },
+    '../lib/icons': { CATEGORY_ICONS: {}, ICON: {} },
+    '../lib/LocaleContext': { useLocale: () => ({ locale: 'zh' }) },
+    '../lib/useJsonLd': { useJsonLd: () => {} },
+    '@fortawesome/react-fontawesome': { FontAwesomeIcon: () => null },
+    'react-router-dom': { Link: wrap },
+  }
+  const exports = {}
+  runInNewContext(outputText, { exports, require: name => modules[name] ?? require(name) })
+  return renderToStaticMarkup(createElement(exports.HomePage))
+}
+
+test('a failure of both article sources keeps the rest of the homepage usable', () => {
+  const html = render({ data: null, error: 'offline' })
+  for (const text of ['文章加载失败', '搜索文章', 'Builders', 'Models']) assert.ok(html.includes(text), text)
+})
+
+test('snapshot and live articles both render, only the snapshot shows a warning', () => {
+  const data = { scanned_at: '2026-08-19', articles: [
+    { title: 'Example article', link: 'https://example.org/article', source: 'Example', category: 'Blog' },
+  ] }
+  for (const usingSnapshot of [false, true]) {
+    const html = render({ data, usingSnapshot })
+    assert.ok(html.includes('Example article'))
+    assert.equal(html.includes('历史快照'), usingSnapshot)
+    assert.ok(html.includes('2026-08-19'))
+  }
+})
+
+test('production API mode reads the same-site snapshot after a network failure', async () => {
+  const hook = readFileSync(new URL('../src/hooks/useData.ts', import.meta.url), 'utf8')
+  const compiled = ts.transpileModule(hook.replaceAll('import.meta.env', 'env'), {
+    compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 },
+  })
+  const exports = {}
+  const calls = []
+  const states = []
+  let cursor = 0
+  const snapshot = { articles: [{ title: 'A saved article' }] }
+  runInNewContext(compiled.outputText, {
+    exports, AbortSignal, console: { warn() {} },
+    env: { VITE_API_MODE: 'true', VITE_API_BASE: 'https://api.example.org/api', BASE_URL: '/site/' },
+    require: () => ({
+      useState(initial) {
+        const index = cursor++
+        if (!(index in states)) states[index] = initial
+        return [states[index], value => { states[index] = value }]
+      },
+      useEffect(callback) { if (!calls.length) callback() },
+    }),
+    async fetch(url, { signal }) {
+      calls.push(url)
+      assert.ok(signal instanceof AbortSignal)
+      if (calls.length === 1) throw new TypeError('Failed to fetch')
+      return { ok: true, json: async () => snapshot }
+    },
+  })
+  exports.useLatest()
+  await new Promise(resolve => setImmediate(resolve))
+  cursor = 0
+  const state = exports.useLatest()
+  assert.deepEqual(calls, ['https://api.example.org/api/latest', '/site/data/latest.json'])
+  assert.equal(state.usingSnapshot, true)
+  assert.equal(state.data, snapshot)
+  assert.equal(state.loading, false)
+  assert.equal(state.error, null)
+})

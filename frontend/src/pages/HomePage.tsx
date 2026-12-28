@@ -74,6 +74,8 @@ const T = {
   paperTag:          { zh: '论文',    en: 'Paper' },
   continueReading:   { zh: '继续阅读', en: 'Continue Reading' },
   noData:            { zh: '暂无数据，等待首次扫描完成...', en: 'No data yet. Waiting for the first scan...' },
+  loadError:         { zh: '文章加载失败，请稍后刷新重试。', en: 'Unable to load articles. Please refresh and try again.' },
+  snapshot:          { zh: '精选文章暂时无法实时更新，当前展示历史快照，扫描时间：', en: 'Live articles are unavailable. Showing a saved snapshot scanned at ' },
 }
 
 /** i18n 翻译辅助函数：根据当前 locale 返回对应语言的文案 */
@@ -690,7 +692,7 @@ const CAT_ORDER: CategoryKey[] = ['AI Lab', 'Paper', '中文媒体', 'Blog', 'Co
  *   - useEvents()    → data/events.json
  */
 export function HomePage() {
-  const { data, loading, error } = useLatest()
+  const { data, loading, error, usingSnapshot } = useLatest()
   const { data: trending } = useTrending()
   const { data: top5 } = useTop5()
   const { data: agentTools } = useAgentTools()
@@ -732,22 +734,9 @@ export function HomePage() {
   const insights = <FollowBuilders key="follow-builders" digest={digest} locale={locale} />
   if (loading) return <div className="space-y-8">{insights}<HomePageSkeleton /></div>
 
-  // 错误或空数据状态
-  if (error || !data || !data.articles.length) {
-    return (
-      <div className="space-y-8">
-        {insights}
-        <div className="text-center py-12">
-          <FontAwesomeIcon icon={ICON.inbox} className="text-4xl text-text-muted mb-4" />
-          <p className="text-text-secondary">{error ? (locale === 'zh' ? '精选文章暂时无法加载，请稍后重试。' : 'Featured articles are temporarily unavailable.') : t(T.noData, locale)}</p>
-        </div>
-      </div>
-    )
-  }
-
   /** 按分类将文章分组 */
   const byCat: Record<string, Article[]> = {}
-  for (const a of data.articles) {
+  for (const a of data?.articles ?? []) {
     const cat = a.category || 'Other'
     if (!byCat[cat]) byCat[cat] = []
     byCat[cat].push(a)
@@ -755,7 +744,12 @@ export function HomePage() {
 
   return (
     <div className="relative space-y-8">
-      <HomeDirectory digest={digest} data={data} top5={top5} trending={trending} locale={locale} />
+      {usingSnapshot && data && (
+        <p role="status" className="text-center text-sm text-amber bg-amber/5 border border-amber/20 rounded-lg px-4 py-3">
+          {t(T.snapshot, locale)}{data.scanned_at || '—'}
+        </p>
+      )}
+      {data && <HomeDirectory digest={digest} data={data} top5={top5} trending={trending} locale={locale} />}
       <FadeIn>
         <div className="text-center py-8">
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-text-primary tracking-tight">
@@ -765,7 +759,7 @@ export function HomePage() {
             {t(T.heroDesc, locale)}
           </p>
           {/* 统计卡片：扫描时间、信源数、精选数 */}
-          <div className="flex items-center justify-center gap-6 mt-4 text-sm text-text-muted">
+          {data && <div className="flex items-center justify-center gap-6 mt-4 text-sm text-text-muted">
             <span className="flex items-center gap-1">
               <FontAwesomeIcon icon={ICON.timeline} />
               {data.scanned_at?.slice(0, 16)}
@@ -778,7 +772,7 @@ export function HomePage() {
               <FontAwesomeIcon icon={ICON.news} />
               {data.articles.length} {t(T.curated, locale)}
             </span>
-          </div>
+          </div>}
           {/* 信源标签列表 */}
           <div className="mt-5 flex flex-wrap items-center justify-center gap-2 text-xs text-text-muted">
             {T.sourceTags.map((tag, i) => (
@@ -817,6 +811,11 @@ export function HomePage() {
 
       {/* ========== 按分类展示文章 ========== */}
       <StaggerContainer id="curated-articles" className="space-y-8 scroll-mt-24">
+        {!data?.articles.length && (
+          <p role="status" className="text-center py-12 text-text-secondary">
+            {t(error ? T.loadError : T.noData, locale)}
+          </p>
+        )}
         {[...CAT_ORDER, ...Object.keys(byCat).filter(c => !CAT_ORDER.includes(c as CategoryKey))]
           .filter(cat => byCat[cat])
           .map(cat => {

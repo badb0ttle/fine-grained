@@ -7,9 +7,9 @@ const API_BASE: string = import.meta.env.VITE_API_BASE || 'https://api.hjhai.xyz
 const DATA_BASE = import.meta.env.BASE_URL
 
 // ── Unified fetcher ──
-async function fetchJSON<T>(path: string): Promise<T> {
+async function fetchJSON<T>(path: string, options?: RequestInit): Promise<T> {
   const url = API_MODE ? `${API_BASE}${path}` : `${DATA_BASE}data/${path}`
-  const res = await fetch(url)
+  const res = await fetch(url, options)
   if (!res.ok) throw new Error(`${res.status}`)
   return res.json()
 }
@@ -26,16 +26,33 @@ export function useLatest() {
   const [data, setData] = useState<LatestData | null>(null)
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState<string | null>(null)
+  const [usingSnapshot, setUsingSnapshot] = useState(false)
 
   useEffect(() => {
-    const path = API_MODE ? '/latest' : 'latest.json'
-    fetchJSON<LatestData>(path)
+    async function loadLatest(): Promise<LatestData> {
+      try {
+        return await fetchJSON<LatestData>(API_MODE ? '/latest' : 'latest.json', {
+          signal: AbortSignal.timeout(8000),
+        })
+      } catch (error) {
+        if (!API_MODE) throw error
+        // Keep published articles readable during an API outage without presenting them as live data.
+        console.warn('Latest API unavailable; trying the published snapshot.', error)
+        const res = await fetch(`${DATA_BASE}data/latest.json`, { signal: AbortSignal.timeout(8000) })
+        if (!res.ok) throw new Error(`${res.status}`, { cause: error })
+        const snapshot: LatestData = await res.json()
+        setUsingSnapshot(true)
+        return snapshot
+      }
+    }
+
+    loadLatest()
       .then(setData)
       .catch(e => setError(e.message))
       .finally(() => setLoading(false))
   }, [])
 
-  return { data, loading, error }
+  return { data, loading, error, usingSnapshot }
 }
 
 export function useStats() {

@@ -40,6 +40,8 @@ const T = {
   backHome:         { zh: '返回首页', en: 'Back to Home' },
   totalArticles:    { zh: '篇', en: 'articles' },
   noData:           { zh: '暂无数据，等待首次扫描完成...', en: 'No data yet. Waiting for the first scan...' },
+  loadError:        { zh: '文章加载失败，请稍后刷新重试。', en: 'Unable to load articles. Please refresh and try again.' },
+  snapshot:         { zh: '实时数据暂不可用，当前展示历史快照，扫描时间：', en: 'Live data is unavailable. Showing a saved snapshot scanned at: ' },
   paperTag:         { zh: '论文', en: 'Paper' },
   searchPlaceholder:{ zh: '搜索标题或摘要...', en: 'Search titles & summaries...' },
   noMatch:          { zh: '未找到匹配的文章', en: 'No matching articles' },
@@ -71,7 +73,7 @@ function cleanSummary(raw: string): string {
 export function CategoryPage() {
   /** name：URL 路径中的分类名称（已 decodeURIComponent 解码） */
   const { name } = useParams<{ name: string }>()
-  const { data, loading, error } = useLatest()
+  const { data, loading, error, usingSnapshot } = useLatest()
   const { locale } = useLocale()
 
   const categoryName = decodeURIComponent(name || '')
@@ -174,7 +176,7 @@ export function CategoryPage() {
     return (
       <div className="text-center py-20">
         <FontAwesomeIcon icon={ICON.inbox} className="text-4xl text-text-muted mb-4" />
-        <p className="text-text-muted">{t(T.noData, locale)}</p>
+        <p className="text-text-muted">{t(error ? T.loadError : T.noData, locale)}</p>
         {error && <p className="text-xs text-red mt-2">{error}</p>}
       </div>
     )
@@ -182,6 +184,11 @@ export function CategoryPage() {
 
   return (
     <div className="space-y-6">
+      {usingSnapshot && (
+        <p role="status" className="text-center text-sm text-amber bg-amber/5 border border-amber/20 rounded-lg px-4 py-3">
+          {t(T.snapshot, locale)}{data.scanned_at || '—'}
+        </p>
+      )}
       <FadeIn>
         {/* ========== 返回首页链接 ========== */}
         <div className="flex items-center gap-3 mb-4">
