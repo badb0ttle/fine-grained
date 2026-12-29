@@ -46,7 +46,8 @@ const T = {
   searchPlaceholder: { zh: '搜索文章...', en: 'Search articles...' },
   noResults: { zh: '未找到相关文章', en: 'No results found' },
   sources: { zh: '源', en: 'sources' },
-  curated: { zh: '篇精选', en: 'curated' },
+  curated: { zh: '精选文章', en: 'Curated articles' },
+  sourceGroups: { zh: '信源分类', en: 'Source categories' },
   heroDesc: {
     zh: '每半小时扫描 AI 实验室、学术论文和技术媒体，按时效、来源、内容深度与相关性精选文章。',
     en: 'AI research, papers and technology news scanned twice an hour and ranked by recency, source, depth and relevance.',
@@ -109,12 +110,13 @@ function SearchBar({ query, setQuery, results, clear, locale }: ReturnType<typeo
           onChange={e => setQuery(e.target.value)}
           onFocus={() => setFocused(true)}
           placeholder={t(T.searchPlaceholder, locale)}
-          className="w-60 lg:w-72 bg-bg-secondary border border-border-default rounded-lg pl-9 pr-3 py-2 text-sm text-text-primary placeholder:text-text-muted focus:outline-none focus:border-accent/50 transition-colors"
+          aria-label={t(T.searchPlaceholder, locale)}
+          className="w-full h-11 bg-bg-secondary/90 border border-border-default rounded-xl pl-9 pr-3 text-base sm:text-sm text-text-primary placeholder:text-text-muted focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent/20 transition-colors"
         />
       </div>
       {/* 搜索结果下拉面板：输入 ≥2 个字符时显示 */}
       {focused && query.length >= 2 && (
-        <div className="absolute top-full mt-2 left-0 w-80 bg-bg-card border border-border-default rounded-xl shadow-2xl overflow-hidden z-50">
+        <div className="absolute top-full mt-2 left-0 w-full max-h-[45vh] overflow-y-auto bg-bg-card border border-border-default rounded-xl shadow-2xl z-50">
           {results.length === 0 ? (
             <div className="p-4 text-text-muted text-sm text-center">{t(T.noResults, locale)}</div>
           ) : (
@@ -658,7 +660,7 @@ function HomeDirectory({ data, top5, trending, locale, digest }: { digest: Retur
     digest?.podcasts.length ? ['podcasts', locale === 'zh' ? '播客精读' : 'Podcast notes'] : null,
     top5?.repos?.length ? ['github-top5', t(T.githubTop5, locale)] : null,
     ['model-leaderboard', locale === 'zh' ? '最新模型' : 'Latest Models'],
-    ['curated-articles', locale === 'zh' ? '热点文章' : 'Hot Articles'],
+    data.articles.length ? ['curated-articles', t(T.curated, locale)] : null,
     ...Object.entries(counts).map(([cat, n]) => [`category-${encodeURIComponent(cat)}`, `${t(T.categoryMeta[cat] || T.defaultCategory, locale)} ${n}`]),
     trending?.repos?.length ? ['github-trending', 'GitHub Trending'] : null,
   ].filter(Boolean) as string[][]
@@ -699,10 +701,12 @@ export function HomePage() {
   const { data: agentTools } = useAgentTools()
   const { data: events } = useEvents()
   const digest = useFollowBuilders()
+  const [sourcesOpen, setSourcesOpen] = useState(false)
+  const articleCount = data?.articles.length ?? 0
   // The feed arrives after the native fragment lookup, including on a cold visit.
   useEffect(() => {
     const id = window.location.hash.slice(1)
-    if (digest && (id === 'builders' || id === 'podcasts')) {
+    if ((!loading && id === 'curated-articles') || (digest && (id === 'builders' || id === 'podcasts'))) {
       document.getElementById(id)?.scrollIntoView({ behavior: 'instant' })
     }
   }, [digest, loading])
@@ -752,37 +756,54 @@ export function HomePage() {
       )}
       {data && <HomeDirectory digest={digest} data={data} top5={top5} trending={trending} locale={locale} />}
       <FadeIn>
-        <div className="text-center py-8">
+        <div className="relative z-10 text-center py-8 xl:mr-58 min-[1650px]:mr-0">
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-text-primary tracking-tight">
             AllOfAI
           </h1>
           <p className="mt-3 text-sm sm:text-base md:text-lg text-text-secondary max-w-2xl mx-auto leading-relaxed">
             {t(T.heroDesc, locale)}
           </p>
-          {/* 统计卡片：扫描时间、信源数、精选数 */}
-          {data && <div className="flex items-center justify-center gap-6 mt-4 text-sm text-text-muted">
-            <span className="flex items-center gap-1">
-              <FontAwesomeIcon icon={ICON.timeline} />
-              <time dateTime={data.scanned_at}>{data.scanned_at?.slice(0, 16).replace('T', ' ')} UTC</time>
-            </span>
-            <span className="flex items-center gap-1">
-              <FontAwesomeIcon icon={ICON.satelliteDish} />
-              {data.successful_sources}/{data.total_sources} {t(T.sources, locale)}
-            </span>
-            <span className="flex items-center gap-1">
-              <FontAwesomeIcon icon={ICON.news} />
-              {data.articles.length} {t(T.curated, locale)}
-            </span>
-          </div>}
-          {/* 信源标签列表 */}
-          <div className="mt-5 flex flex-wrap items-center justify-center gap-2 text-xs text-text-muted">
-            {T.sourceTags.map((tag, i) => (
-              <span key={i} className="bg-bg-secondary px-2.5 py-1 rounded-full">
-                {t(tag, locale)}
-              </span>
-            ))}
-          </div>
-          <div className="mt-6 flex justify-center">
+          {data && (
+            <>
+              <div className="mt-1 flex flex-wrap items-center justify-center gap-x-4 text-[13px] text-text-secondary">
+                {data.scanned_at && (
+                  <span className="flex items-center gap-1.5">
+                    <FontAwesomeIcon icon={ICON.timeline} />
+                    <time dateTime={data.scanned_at}>{data.scanned_at.slice(0, 16).replace('T', ' ')} UTC</time>
+                  </span>
+                )}
+                <button
+                  type="button"
+                  aria-expanded={sourcesOpen}
+                  aria-controls="source-tags"
+                  onClick={() => setSourcesOpen(open => !open)}
+                  className="flex min-h-11 items-center gap-1.5 rounded-lg font-medium cursor-pointer hover:text-accent focus-visible:outline-2 focus-visible:outline-accent"
+                >
+                  <FontAwesomeIcon icon={ICON.satelliteDish} />
+                  {Number.isFinite(data.successful_sources) && Number.isFinite(data.total_sources)
+                    ? `${data.successful_sources}/${data.total_sources} ${t(T.sources, locale)}`
+                    : t(T.sourceGroups, locale)}
+                  <FontAwesomeIcon icon={ICON.chevronDown} className={`text-xs motion-safe:transition-transform ${sourcesOpen ? 'rotate-180' : ''}`} />
+                </button>
+              </div>
+              <div id="source-tags" hidden={!sourcesOpen} className="flex flex-wrap justify-center gap-2 py-2 text-xs text-text-secondary">
+                {T.sourceTags.map(tag => (
+                  <span key={t(tag, locale)} className="bg-bg-secondary px-2.5 py-1 rounded-full">{t(tag, locale)}</span>
+                ))}
+              </div>
+            </>
+          )}
+          <div className="mx-auto mt-2.5 w-full max-w-[314px] sm:max-w-sm space-y-3">
+            {articleCount > 0 && (
+              <a
+                href="#curated-articles"
+                className="flex min-h-12 items-center justify-center gap-2.5 rounded-[13px] bg-linear-to-r from-[#6754eb] to-[#5146d5] px-3 text-base font-semibold text-white shadow-lg shadow-indigo-600/15 transition-colors hover:from-[#5b49dc] hover:to-[#473bc3] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+              >
+                <FontAwesomeIcon icon={ICON.bookOpen} />
+                {locale === 'zh' ? `查看 ${articleCount} 篇精选` : `View ${articleCount} curated article${articleCount === 1 ? '' : 's'}`}
+                <FontAwesomeIcon icon={ICON.arrowRight} className="rotate-90" />
+              </a>
+            )}
             <SearchBar {...search} locale={locale} />
           </div>
         </div>
@@ -811,8 +832,15 @@ export function HomePage() {
       </section>
 
       {/* ========== 按分类展示文章 ========== */}
-      <StaggerContainer id="curated-articles" className="space-y-8 scroll-mt-24">
-        {!data?.articles.length && (
+      <StaggerContainer className="space-y-8">
+        {articleCount > 0 ? (
+          <h2 id="curated-articles" tabIndex={-1} className="scroll-mt-20 flex items-center gap-2.5 text-2xl font-bold text-text-primary">
+            {t(T.curated, locale)}
+            <span className="rounded-full bg-accent-muted px-2.5 py-1 text-sm font-semibold text-text-secondary">
+              {locale === 'zh' ? `${articleCount} 篇` : articleCount}
+            </span>
+          </h2>
+        ) : (
           <p role="status" className="text-center py-12 text-text-secondary">
             {t(error ? T.loadError : T.noData, locale)}
           </p>

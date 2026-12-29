@@ -16,7 +16,7 @@ const require = createRequire(import.meta.url)
 const wrap = ({ children }) => children
 const empty = () => ({ data: null })
 
-function render(latest) {
+function render(latest, locale = 'zh') {
   const modules = {
     '../hooks/useData': { useLatest: () => latest, useTop5: empty, useTrending: empty, useAgentTools: empty, useEvents: empty },
     '../hooks/useFollowBuilders': { useFollowBuilders: () => null },
@@ -25,7 +25,7 @@ function render(latest) {
     '../components/Animations': { StaggerContainer: wrap, FadeIn: wrap, ScrollReveal: wrap },
     '../components/Skeleton': { HomePageSkeleton: () => 'Loading' },
     '../lib/icons': { CATEGORY_ICONS: {}, ICON: {} },
-    '../lib/LocaleContext': { useLocale: () => ({ locale: 'zh' }) },
+    '../lib/LocaleContext': { useLocale: () => ({ locale }) },
     '../lib/useJsonLd': { useJsonLd: () => {} },
     '@fortawesome/react-fontawesome': { FontAwesomeIcon: () => null },
     'react-router-dom': { Link: wrap },
@@ -34,6 +34,33 @@ function render(latest) {
   runInNewContext(outputText, { exports, require: name => modules[name] ?? require(name) })
   return renderToStaticMarkup(createElement(exports.HomePage))
 }
+
+test('the hero and directory jump to a distinct, localized collection heading', () => {
+  const articles = ['AI Lab', 'Blog'].map(category => ({
+    title: category, category, source: 'Example', link: 'https://example.org/' + category,
+  }))
+  const data = { articles, scanned_at: '2026-12-29T08:20:00Z', successful_sources: 3, total_sources: 7 }
+  for (const [locale, action, label, category] of [
+    ['zh', '查看 2 篇精选', '精选文章', '热点文章'],
+    ['en', 'View 2 curated articles', 'Curated articles', 'Hot Articles'],
+  ]) {
+    const html = render({ data }, locale)
+    assert.equal(html.match(/href="#curated-articles"/g)?.length, 2)
+    assert.match(html, new RegExp('href="#curated-articles"[^>]*>' + label + '</a>'))
+    assert.match(html, new RegExp('href="#category-AI%20Lab"[^>]*>' + category + ' 1</a>'))
+    assert.match(html, new RegExp('<h2 id="curated-articles"[^>]*>' + label))
+    assert.ok(html.includes(action) && html.indexOf(action) < html.indexOf('Builders'))
+    assert.ok(html.indexOf('Models') < html.indexOf('id="curated-articles"'))
+    assert.match(html, /<button[^>]*aria-expanded="false"[^>]*aria-controls="source-tags"[^>]*>[^<]*3\/7/)
+    assert.match(html, /id="source-tags" hidden=""/)
+  }
+})
+
+test('no article jump while loading, empty or unavailable', () => {
+  for (const state of [{ loading: true }, { data: { articles: [] } }, { data: null, error: 'offline' }]) {
+    assert.doesNotMatch(render(state), /href="#curated-articles"/)
+  }
+})
 
 test('a failure of both article sources keeps the rest of the homepage usable', () => {
   const html = render({ data: null, error: 'offline' })
