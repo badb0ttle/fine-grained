@@ -20,6 +20,23 @@ async function fetchAPI<T>(endpoint: string): Promise<T> {
   return res.json()
 }
 
+// Pages refreshes independently of the other API-backed features. A self-hosted
+// deployment can explicitly select its own /latest endpoint.
+const PUBLISHED_FEED = import.meta.env.VITE_ARTICLE_SOURCE !== 'api'
+const STALE_AFTER = 3 * 60 * 60 * 1000
+
+function validateLatest(value: LatestData, published: boolean) {
+  if (!Array.isArray(value?.articles) || value.articles.some(a =>
+    !a || typeof a.title !== 'string' || typeof a.link !== 'string' ||
+    !/^https?:[/][/]/i.test(a.link) || typeof a.category !== 'string' ||
+    typeof a.source !== 'string' || typeof a.published !== 'string' ||
+    [a.title_cn, a.summary, a.summary_cn, a.why_it_matters].some(v => v != null && typeof v !== 'string')
+  )) throw new Error('Invalid article feed')
+  if (published && (!value.articles.length || !Number.isFinite(Date.parse(value.scanned_at)) ||
+    Date.parse(value.scanned_at) > Date.now() + 300000)) throw new Error('Invalid published edition')
+  return value
+}
+
 // ── Data hooks ──
 
 export function useLatest() {
@@ -29,27 +46,64 @@ export function useLatest() {
   const [usingSnapshot, setUsingSnapshot] = useState(false)
 
   useEffect(() => {
-    async function loadLatest(): Promise<LatestData> {
+    let active = true
+    let pending = false
+    let lastScan = 0
+
+    async function read(url: string, published: boolean) {
+      const response = await fetch(url, { cache: 'no-cache', signal: AbortSignal.timeout(5000) })
+      if (!response.ok) throw new Error(String(response.status))
+      return validateLatest(await response.json(), published)
+    }
+
+    async function loadLatest() {
+      if (pending) return
+      pending = true
       try {
-        return await fetchJSON<LatestData>(API_MODE ? '/latest' : 'latest.json', {
-          signal: AbortSignal.timeout(8000),
-        })
-      } catch (error) {
-        if (!API_MODE) throw error
-        // Keep published articles readable during an API outage without presenting them as live data.
-        console.warn('Latest API unavailable; trying the published snapshot.', error)
-        const res = await fetch(`${DATA_BASE}data/latest.json`, { signal: AbortSignal.timeout(8000) })
-        if (!res.ok) throw new Error(`${res.status}`, { cause: error })
-        const snapshot: LatestData = await res.json()
-        setUsingSnapshot(true)
-        return snapshot
+        let edition: LatestData
+        let fallback = false
+        const local = `${DATA_BASE}data/latest.json`
+        if (PUBLISHED_FEED) {
+          edition = await read(local, true)
+          if (Date.parse(edition.scanned_at) < lastScan) throw new Error('Older edition')
+          lastScan = Date.parse(edition.scanned_at)
+          const newest = Math.max(...edition.articles.map(a => Date.parse(a.published)).filter(Number.isFinite))
+          fallback = Date.now() - lastScan > STALE_AFTER || Date.now() - newest > 72 * 60 * 60 * 1000
+        } else if (API_MODE) {
+          try {
+            edition = await read(`${API_BASE}/latest`, false)
+          } catch (cause) {
+            console.warn('Latest API unavailable, trying the published feed.', cause)
+            edition = await read(local, true)
+            fallback = true
+          }
+        } else {
+          edition = await read(local, false)
+        }
+        if (!active) return
+        setData(edition)
+        setUsingSnapshot(fallback)
+        setError(null)
+      } catch (cause) {
+        if (!active) return
+        // A refresh failure must not remove the articles already being read.
+        if (lastScan) setUsingSnapshot(true)
+        else setError(cause && typeof cause === 'object' && 'message' in cause ? String(cause.message) : String(cause))
+      } finally {
+        pending = false
+        if (active) setLoading(false)
       }
     }
 
-    loadLatest()
-      .then(setData)
-      .catch(e => setError(e.message))
-      .finally(() => setLoading(false))
+    void loadLatest()
+    const refresh = () => { if (!document.hidden) void loadLatest() }
+    const timer = PUBLISHED_FEED ? window.setInterval(refresh, 5 * 60 * 1000) : undefined
+    if (PUBLISHED_FEED) document.addEventListener('visibilitychange', refresh)
+    return () => {
+      active = false
+      if (timer !== undefined) window.clearInterval(timer)
+      if (PUBLISHED_FEED) document.removeEventListener('visibilitychange', refresh)
+    }
   }, [])
 
   return { data, loading, error, usingSnapshot }

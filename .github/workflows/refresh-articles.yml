@@ -1,0 +1,46 @@
+name: Refresh curated articles
+on:
+  schedule:
+    - cron: '13,43 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: curated-articles
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 10
+          sparse-checkout: |
+            /scripts/pipeline/
+            scripts/refresh_articles.py
+            tests/test_refresh_articles.py
+            data/latest.json
+            docs/data/latest.json
+          sparse-checkout-cone-mode: false
+      - run: python3 -m pip install feedparser==6.0.12 requests
+      - run: python3 -m unittest discover -s tests -p test_refresh_articles.py
+      - run: python3 scripts/refresh_articles.py
+      - name: Publish only validated article data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          # Only fast-forward unrelated changes. Concurrent feed edits abort the run.
+          git pull --ff-only origin main
+          git add -- data/latest.json docs/data/latest.json
+          git commit -m 'data: refresh curated articles'
+          git push origin HEAD:main
+      # Pushes by the built-in Actions token don't trigger legacy Pages automatically.
+      - uses: actions/github-script@v7
+        with:
+          script: await github.rest.repos.requestPagesBuild(context.repo)

@@ -61,10 +61,10 @@ test('production API mode reads the same-site snapshot after a network failure',
   const calls = []
   const states = []
   let cursor = 0
-  const snapshot = { articles: [{ title: 'A saved article' }] }
+  const snapshot = { scanned_at: '2026-08-19T00:37:35Z', articles: [{ title: 'A saved article', source: 'Example', category: 'Blog', published: '2026-08-19', link: 'https://example.org' }] }
   runInNewContext(compiled.outputText, {
     exports, AbortSignal, console: { warn() {} },
-    env: { VITE_API_MODE: 'true', VITE_API_BASE: 'https://api.example.org/api', BASE_URL: '/site/' },
+    env: { VITE_ARTICLE_SOURCE: 'api', VITE_API_MODE: 'true', VITE_API_BASE: 'https://api.example.org/api', BASE_URL: '/site/' },
     require: () => ({
       useState(initial) {
         const index = cursor++

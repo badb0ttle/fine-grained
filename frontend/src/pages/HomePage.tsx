@@ -48,13 +48,13 @@ const T = {
   sources: { zh: '源', en: 'sources' },
   curated: { zh: '篇精选', en: 'curated' },
   heroDesc: {
-    zh: '每日自动扫描 30+ 全球 AI 信源 — 顶级实验室博客、学术论文、技术媒体、GitHub 热门项目 — 由 LLM 精选并深度解读，帮你 5 分钟把握 AI 技术脉搏',
-    en: 'Daily AI intelligence — scanning 30+ global sources, curated and translated by LLM. Stay on top of AI in 5 minutes a day.',
+    zh: '每半小时扫描 AI 实验室、学术论文和技术媒体，按时效、来源、内容深度与相关性精选文章。',
+    en: 'AI research, papers and technology news scanned twice an hour and ranked by recency, source, depth and relevance.',
   },
   sourceTags: [
-    'OpenAI / Anthropic / DeepMind',
+    'OpenAI / Google / Apple',
     { zh: 'arXiv 论文',       en: 'arXiv Papers' },
-    'Hacker News / Reddit',
+    'Hugging Face / PyTorch',
     'GitHub Trending',
     { zh: '中文 AI 媒体',     en: 'Chinese AI Media' },
   ],
@@ -167,7 +167,7 @@ function highlightText(text: string, query: string) {
  * 搜索逻辑：按标题(+10)、标题前缀(+5)、摘要(+3)、来源(+2) 加权打分
  * 返回前 12 个结果
  */
-function useSearch() {
+function useSearch(latest?: Article[]) {
   /** query：搜索输入字符串 */
   const [query, setQuery] = useState('')
   /** index：从 search_index.json 加载的文章索引数组 */
@@ -183,9 +183,10 @@ function useSearch() {
 
   /** results：根据 query 计算加权的搜索结果（useMemo 缓存） */
   const results = useMemo(() => {
-    if (query.length < 2 || !index.length) return []
+    if (query.length < 2) return []
     const q = query.toLowerCase()
-    return index
+    const links = new Set(latest?.map(a => a.link))
+    return [...(latest ?? []), ...index.filter(a => !links.has(a.link))]
       .map(a => {
         let score = 0
         const t = (a.title_cn || a.title || '').toLowerCase()
@@ -200,7 +201,7 @@ function useSearch() {
       .filter(a => a._score > 0)
       .sort((a, b) => b._score - a._score)
       .slice(0, 12)
-  }, [query, index])
+  }, [query, index, latest])
 
   return { query, setQuery, results, clear: () => setQuery('') }
 }
@@ -706,7 +707,7 @@ export function HomePage() {
     }
   }, [digest, loading])
 
-  const search = useSearch()
+  const search = useSearch(data?.articles)
   const { locale } = useLocale()
 
   // 构建 ItemList 结构化数据（SEO），前 20 篇文章
@@ -762,7 +763,7 @@ export function HomePage() {
           {data && <div className="flex items-center justify-center gap-6 mt-4 text-sm text-text-muted">
             <span className="flex items-center gap-1">
               <FontAwesomeIcon icon={ICON.timeline} />
-              {data.scanned_at?.slice(0, 16)}
+              <time dateTime={data.scanned_at}>{data.scanned_at?.slice(0, 16).replace('T', ' ')} UTC</time>
             </span>
             <span className="flex items-center gap-1">
               <FontAwesomeIcon icon={ICON.satelliteDish} />
@@ -835,7 +836,7 @@ export function HomePage() {
                 {/* 前 5 篇文章卡片 */}
                 <div className="space-y-2">
                   {items.slice(0, 5).map((a, i) => (
-                    <ArticleCard key={i} article={a} index={i} lang={locale} />
+                    <ArticleCard key={a.link} article={a} index={i} lang={locale} />
                   ))}
                   {/* "查看全部"链接 */}
                   {items.length > 5 && (
