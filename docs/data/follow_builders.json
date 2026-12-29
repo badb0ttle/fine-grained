@@ -1,6 +1,36 @@
 {
   "builders": [
     {
+      "id": "2137792466636152922",
+      "name": "Aaron Levie",
+      "date": "2026-12-29T06:06:56.000Z",
+      "url": "https://x.com/levie/status/2137792466636152922",
+      "handle": "levie",
+      "headline": {
+        "zh": "编程智能体写得快，产品团队和发布流程跟得上吗？",
+        "en": "Can product planning and release checks keep up with coding agents?"
+      },
+      "summary": {
+        "zh": "Aaron Levie 预计，写代码可能成为交付软件最快的一步。开工前，产品团队得提前想清楚客户需要什么，用设计系统减少反复讨论界面的时间。代码写完后，测试、审查和安全检查能否跟上，将决定用户多久能用上新功能。",
+        "en": "Aaron Levie expects coding to become the fastest part of shipping software. Product teams will need to anticipate customer needs and use design systems to avoid revisiting UI decisions. Once an agent finishes coding, testing, review and security checks could determine how soon users get the feature."
+      }
+    },
+    {
+      "id": "2137766204886409402",
+      "name": "Thariq",
+      "date": "2026-12-29T04:22:35.000Z",
+      "url": "https://x.com/trq212/status/2137766204886409402",
+      "handle": "trq212",
+      "headline": {
+        "zh": "在浏览器里试运行 iOS 应用，为什么能省去 Xcode？",
+        "en": "How a browser can run an iOS app without Xcode"
+      },
+      "summary": {
+        "zh": "Thariq 介绍的方案把兼容 iOS 的运行时放进浏览器，让开发者可以直接在浏览器里试运行应用。他谈的是运行这一步，原帖没有说明真机测试或上架流程能否也省去 Xcode。",
+        "en": "Thariq highlights a browser-based runtime compatible with iOS that lets developers try an app without Xcode. His post covers running the app and leaves open what developers would need for device testing or App Store submission."
+      }
+    },
+    {
       "id": "2137398295471509893",
       "name": "Aaron Levie",
       "date": "2026-12-28T04:00:39.000Z",
@@ -82,6 +112,49 @@
           "at": "52:45",
           "zh": "他以单机柜供电为例，把约 20 千瓦的传统 CPU 机柜与目标约 200 千瓦的新一代 GPU 机柜作比较。功率密度相差一个数量级，部署时必须重新评估配电和液冷条件。",
           "en": "Movva compares an older CPU rack drawing around 20 kW with a new GPU rack targeting around 200 kW. That tenfold jump in power density changes the requirements for power delivery and liquid cooling."
+        }
+      ]
+    },
+    {
+      "id": "9ef83774-02fa-4678-a61c-fff9dc88f6e3",
+      "name": "The MAD Podcast with Matt Turck",
+      "date": "2026-12-17T12:30:01.000Z",
+      "url": "https://podcasters.spotify.com/pod/show/firstmark/episodes/AI-Cracked-Riemann--But-Can-It-Really-Invent---Kenneth-Stanley-ex-OpenAI-e3ueanl",
+      "title": "AI Cracked Riemann. But Can It Really Invent? | Kenneth Stanley (ex-OpenAI)",
+      "target": "episode",
+      "headline": {
+        "zh": "会解难题的 AI，能自己发现下一个好问题吗？",
+        "en": "Can an AI that solves hard problems spot the next good question?"
+      },
+      "summary": {
+        "zh": "Kenneth Stanley 以真空管和早期计算机的关系为例，解释为什么只奖励接近终点的尝试，可能让系统错过关键发现。他还谈到怎样从实验中的意外结果找到下一条研究线索。节目原标题提及黎曼猜想，主持人在访谈中说明相关结论仍待确认。",
+        "en": "Kenneth Stanley uses vacuum tubes and early computers to explain how rewarding only visible progress toward a goal can rule out crucial discoveries. He also explores how unexpected results can suggest the next research question. The host qualifies the episode title’s claim about the Riemann hypothesis as unconfirmed."
+      },
+      "points": [
+        {
+          "at": "06:49",
+          "zh": "Stanley 建议同时看两个指标，单次尝试产生洞见的概率和能验证的想法数量。验证便宜时，大量尝试可以弥补命中率低的缺点。一旦验证代价高昂，筛选想法的能力就更重要。",
+          "en": "Stanley separates the chance of a useful insight per attempt from the number of attempts one can verify. Cheap checks let volume compensate for a low hit rate. Costly checks put a premium on choosing promising ideas early."
+        },
+        {
+          "at": "23:50",
+          "zh": "反复奖励过去的好作品，模型可能只学会模仿。他提出一种尚待验证的训练思路，回看突破发生前做了什么，例如重新审视某个默认假设，再尝试奖励这种探索过程。",
+          "en": "Rewarding past successes can teach imitation. Stanley proposes an experiment in rewarding the process that preceded a breakthrough, such as questioning an assumption. He treats this as a research direction, with its effectiveness still open."
+        },
+        {
+          "at": "35:26",
+          "zh": "当目标很远、路径未知时，关键的中间成果可能看起来毫不相关。Stanley 举例说，真空管后来成了早期计算机的元件。若当初只按离造出计算机还有多远来评价电学实验，这条研究路径可能早就被放弃了。",
+          "en": "When the route to an ambitious goal is unknown, crucial intermediate results can look irrelevant. Vacuum tubes later became components of early computers. Stanley argues that judging electrical experiments by progress toward a computer might have cut that research short."
+        },
+        {
+          "at": "50:23",
+          "zh": "他认为自动化研究有两处需要创造力。一处是提出值得验证的假设，另一处是读结果时发现原问题之外的异常。若系统只记录假设是否成立，就可能丢掉下一轮最值得研究的线索。",
+          "en": "Stanley sees two creative tasks in automated research. One is proposing a worthwhile hypothesis. The other is noticing an anomaly unrelated to the original question. Recording only whether the hypothesis held could discard the best lead for the next round."
+        },
+        {
+          "at": "1:00:00",
+          "zh": "递归自我改进能否带来全新方法？Stanley 担心系统可能越来越擅长改良自身已有的设计，收益却逐渐缩小。他也保留了系统自行跳出原有思路的可能性，两种走向都有待观察。",
+          "en": "Could recursive self-improvement produce a fundamentally new approach? Stanley worries a system might specialize in refining its own design and see diminishing returns. He also leaves open the possibility that it could break out of that pattern."
         }
       ]
     }
