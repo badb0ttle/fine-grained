@@ -1,3 +1,5 @@
+from io import BytesIO
+from unittest.mock import patch
 import sys
 import unittest
 from datetime import datetime, timedelta, timezone
@@ -5,6 +7,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from refresh_articles import build, candidate
+from verify_articles import verify
 
 NOW = datetime(2026, 12, 29, 8, tzinfo=timezone.utc)
 
@@ -40,3 +43,18 @@ class FeedTest(unittest.TestCase):
         for batches, at in [([], NOW), (rows[:2], NOW), (rows, NOW + timedelta(days=5))]:
             with self.assertRaises(ValueError):
                 build(batches, {"articles": []}, at)
+
+
+class PublishTest(unittest.TestCase):
+    @patch("verify_articles.time.sleep")
+    @patch("verify_articles.urlopen")
+    def test_waits_for_the_exact_public_edition(self, get, sleep):
+        get.side_effect = [BytesIO(b'{"scanned_at":"old"}'), BytesIO(b'{"scanned_at":"new","curated_count":5}')]
+        verify({"scanned_at": "new", "curated_count": 5}, attempts=2)
+        sleep.assert_called_once()
+
+    @patch("verify_articles.urlopen")
+    def test_old_live_data_fails_the_job(self, get):
+        get.return_value = BytesIO(b'{"scanned_at":"old"}')
+        with self.assertRaises(RuntimeError):
+            verify({"scanned_at": "new", "curated_count": 5}, attempts=1)
