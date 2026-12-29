@@ -5,6 +5,20 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <!-- Match ThemeProvider before the first paint, even while the app loads. -->
+    <script>
+      {
+        const systemLight = matchMedia('(prefers-color-scheme: light)').matches
+        let savedTheme
+        try { savedTheme = localStorage.getItem('theme') } catch { /* Storage disabled */ }
+        document.documentElement.classList.toggle('light', savedTheme ? savedTheme === 'light' : systemLight)
+      }
+    </script>
+    <style>
+      html { background-color: #080a16 }
+      html.light { background-color: #f8f9ff }
+    </style>
+
     <!-- Primary Meta -->
     <title>AllOfAI — 每日 AI 技术动态</title>
     <meta name="description" content="每日自动扫描 30+ 全球 AI 信源，由 LLM 精选并深度解读，5 分钟把握 AI 技术脉搏。覆盖顶级实验室、学术论文、技术博客、GitHub 热门。" />
@@ -81,12 +95,12 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Fira+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="/assets/index-Vd44n4jr.js"></script>
+    <script type="module" crossorigin src="/assets/index--vav5-Mu.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-Cyuzqnbw.js">
     <link rel="modulepreload" crossorigin href="/assets/vendor-icons-BvjvaZaV.js">
     <link rel="modulepreload" crossorigin href="/assets/vendor-recharts-BL5JLP4y.js">
     <link rel="modulepreload" crossorigin href="/assets/vendor-motion-Bnx4LUOT.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-XY6yZYBi.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-D9QBhtME.css">
   </head>
   <body>
     <div id="root"></div>

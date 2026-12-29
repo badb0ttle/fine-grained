@@ -11,7 +11,7 @@
  * 组件层级：
  *   ThemeProvider（暗色/亮色主题）
  *    └─ ToastProvider（全局通知）
- *       └─ ParticleBackground（Canvas 粒子动画背景）
+ *       └─ ParticleBackground（流线与粒子背景）
  *       └─ ReadingProgress（阅读进度条）
  *       └─ Header（导航栏 + 语言/主题切换）
  *       └─ main（页面内容区）
@@ -145,7 +145,7 @@ function AnimatedRoutes() {
  *   ThemeProvider → ToastProvider → 全局布局
  * 
  * 全局 UI 元素：
- *   - ParticleBackground：Canvas 粒子动画背景（fixed，始终可见）
+ *   - ParticleBackground：流线与粒子背景（fixed，始终可见）
  *   - ReadingProgress：页面顶部水平阅读进度条
  *   - Header：顶部导航栏（含语言切换、主题切换）
  *   - main：页面内容（z-10 确保在粒子上方）

@@ -5,6 +5,20 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <!-- Match ThemeProvider before the first paint, even while the app loads. -->
+    <script>
+      {
+        const systemLight = matchMedia('(prefers-color-scheme: light)').matches
+        let savedTheme
+        try { savedTheme = localStorage.getItem('theme') } catch { /* Storage disabled */ }
+        document.documentElement.classList.toggle('light', savedTheme ? savedTheme === 'light' : systemLight)
+      }
+    </script>
+    <style>
+      html { background-color: #080a16 }
+      html.light { background-color: #f8f9ff }
+    </style>
+
     <!-- Primary Meta -->
     <title>AllOfAI — 每日 AI 技术动态</title>
     <meta name="description" content="每日自动扫描 30+ 全球 AI 信源，由 LLM 精选并深度解读，5 分钟把握 AI 技术脉搏。覆盖顶级实验室、学术论文、技术博客、GitHub 热门。" />

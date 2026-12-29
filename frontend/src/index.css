@@ -26,6 +26,11 @@
 
 /* ---- Dark mode (default) ---- */
 :root {
+  --_sky-left: #4736af70;
+  --_sky-right: #12759859;
+  --_sky-low: #39227854;
+  --_line-left: #a196ff;
+  --_line-right: #5dd9ee;
   --_bg-primary: rgba(5, 5, 8, 0.90);
   --_bg-secondary: #0a0b14;
   --_bg-card: #0e0f1a;
@@ -48,6 +53,11 @@
 
 /* ---- Light mode ---- */
 :root.light {
+  --_sky-left: #b7a4ff80;
+  --_sky-right: #8ee2f780;
+  --_sky-low: #f5c8e960;
+  --_line-left: #7251df;
+  --_line-right: #178aba;
   --_bg-primary: rgba(245, 246, 250, 0.88);
   --_bg-secondary: #ffffff;
   --_bg-card: #ffffff;
@@ -77,7 +87,7 @@
     scrollbar-color: var(--_border-default) transparent;
   }
   body {
-    @apply bg-bg-primary text-text-primary font-sans antialiased;
+    @apply text-text-primary font-sans antialiased;
     font-family: var(--font-display);
     transition: background-color 0.3s ease, color 0.3s ease;
   }
@@ -89,4 +99,71 @@
 @keyframes shimmer {
   0% { transform: translateX(-100%); }
   100% { transform: translateX(100%); }
+}
+
+/* Paint independently of React and data loading. Keep the reading column clear. */
+body::before,
+.signal-background {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+}
+
+body::before {
+  background:
+    radial-gradient(ellipse 38% 55% at 0% 29%, var(--_sky-left), transparent),
+    radial-gradient(ellipse 40% 58% at 100% 56%, var(--_sky-right), transparent),
+    radial-gradient(ellipse 46% 46% at 15% 100%, var(--_sky-low), transparent);
+}
+
+.signal-background {
+  overflow: hidden;
+}
+
+.signal-background svg {
+  position: absolute;
+  width: 37%;
+  height: 100%;
+  /* Fade as the gutters beside max-w-6xl shrink, reaching zero at 72rem. */
+  --flow-width: min(97%, 75vw - 54rem);
+  mask-image: linear-gradient(to right, #000, #0009 calc(var(--flow-width) * .5), transparent var(--flow-width));
+}
+
+.signal-background .left {
+  left: 0;
+  color: var(--_line-left);
+}
+
+.signal-background .right {
+  right: 0;
+  transform: scale(-1);
+  color: var(--_line-right);
+}
+
+.signal-background g { opacity: .28; }
+.signal-background .signal-points { opacity: .58; }
+
+@media (width <= 72rem) {
+  .signal-background { display: none; }
+  body::before { opacity: .72; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .signal-background svg { animation: reveal-flow 1.2s ease-out .15s backwards; }
+  .signal-background .signal-points { animation: pulse-points 7s ease-in-out infinite alternate; }
+  .signal-background .right .signal-points { animation-delay: -4s; }
+}
+
+@keyframes reveal-flow {
+  from { opacity: 0; }
+}
+
+@keyframes pulse-points {
+  to { opacity: .24; }
+}
+
+@media (forced-colors: active) {
+  body::before, .signal-background { display: none; }
 }
