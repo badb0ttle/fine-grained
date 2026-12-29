@@ -1,12 +1,162 @@
 {
   "feed_version": 1,
-  "scanned_at": "2026-12-29T08:20:07+00:00",
-  "newest_published": "2026-12-29T07:58:20+00:00",
+  "scanned_at": "2026-12-29T16:30:42+00:00",
+  "newest_published": "2026-12-29T16:05:00+00:00",
   "total_sources": 17,
-  "successful_sources": 10,
-  "total_articles": 267,
+  "successful_sources": 15,
+  "total_articles": 367,
   "curated_count": 50,
   "articles": [
+    {
+      "title": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels",
+      "link": "https://arxiv.org/abs/2612.41831",
+      "source": "ArXiv cs.AI",
+      "category": "Paper",
+      "summary": "arXiv:2612.41831v1 Announce Type: new Abstract: Vendor kernel libraries for emerging AI accelerators struggle to keep pace with evolving LLM architectures. Across eight open-weight LLMs and VLMs on two Ascend NPU generations, 51% to 61% of device compute time falls outside linear projections and sta",
+      "published": "2026-12-29T05:00:00+00:00",
+      "is_paper": true,
+      "score": 84.4
+    },
+    {
+      "title": "Training Deep Networks as Teams of Reinforcement Learning Agents",
+      "link": "https://arxiv.org/abs/2612.41475",
+      "source": "ArXiv cs.LG",
+      "category": "Paper",
+      "summary": "arXiv:2612.41475v1 Announce Type: new Abstract: Backpropagation powers modern deep learning, yet it requires a separate backward pass through differentiable activations, leaving biologically motivated rules behind at scale. Prior work introduced Weight Maximization (WM), a local, backward-phase-free",
+      "published": "2026-12-29T05:00:00+00:00",
+      "is_paper": true,
+      "score": 83.4
+    },
+    {
+      "title": "Wide Sparse Networks at the Speed of Narrow Dense Ones: N:M Activation and Weight Sparsity for Off-Policy Reinforcement Learning",
+      "link": "https://arxiv.org/abs/2612.41557",
+      "source": "ArXiv cs.LG",
+      "category": "Paper",
+      "summary": "arXiv:2612.41557v1 Announce Type: new Abstract: Off-policy agents accumulate dormant units during training. In TD3 on six MuJoCo tasks, 57% of the units of a dense 1024-unit network and about half of the second-layer units of the standard 256-unit network end training active. With N:M weights from t",
+      "published": "2026-12-29T05:00:00+00:00",
+      "is_paper": true,
+      "score": 78.4
+    },
+    {
+      "title": "When and Why Gating Helps Attention",
+      "link": "https://arxiv.org/abs/2612.41667",
+      "source": "ArXiv cs.CL",
+      "category": "Paper",
+      "summary": "arXiv:2612.41667v1 Announce Type: new Abstract: In this version of the work, we compare a G1 position output gate against a learned sink logit in decoder-only Transformers. Both mechanisms lower held-out loss, but G1, with 8,224 extra parameters, does not bring any meaningful gain over the sink with",
+      "published": "2026-12-29T05:00:00+00:00",
+      "is_paper": true,
+      "score": 78.4
+    },
+    {
+      "title": "PHIDet: Profile-Guided Head Intervention for Few-Shot Remote Sensing Object Detection",
+      "link": "https://arxiv.org/abs/2612.41675",
+      "source": "ArXiv cs.CV",
+      "category": "Paper",
+      "summary": "arXiv:2612.41675v1 Announce Type: new Abstract: Few-shot remote sensing object detection requires a pretrained detector to use visual cues that may remain latent under limited supervision. In GroundingDINO, masking a single attention head can either improve or degrade detection, raising the question",
+      "published": "2026-12-29T05:00:00+00:00",
+      "is_paper": true,
+      "score": 77.6
+    },
+    {
+      "title": "Tarot: Optimizing RL Post-Training with Predictive Filter and Group-Utility-Aware Scheduler",
+      "link": "https://arxiv.org/abs/2612.41639",
+      "source": "ArXiv cs.LG",
+      "category": "Paper",
+      "summary": "arXiv:2612.41639v1 Announce Type: new Abstract: Large Language Models (LLMs) are post-trained with Reinforcement Learning (RL) to improve their performance on specific tasks. In group-based RL methods, rollout generates multiple trajectories per prompt, forming a group; during training, the model le",
+      "published": "2026-12-29T05:00:00+00:00",
+      "is_paper": true,
+      "score": 76.4
+    },
+    {
+      "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
+      "link": "https://arxiv.org/abs/2612.41495",
+      "source": "ArXiv cs.CL",
+      "category": "Paper",
+      "summary": "arXiv:2612.41495v1 Announce Type: new Abstract: Improving a text-to-SQL model requires researchers to identify promising methods, test them within a compute budget, and revise their plans as evidence accumulates. Can LLM agents make these decisions effectively? We introduce AutoResearch-SQL to study",
+      "published": "2026-12-29T05:00:00+00:00",
+      "is_paper": true,
+      "score": 76.4
+    },
+    {
+      "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
+      "link": "https://arxiv.org/abs/2612.41775",
+      "source": "ArXiv cs.AI",
+      "category": "Paper",
+      "summary": "arXiv:2612.41775v1 Announce Type: new Abstract: Geocoding means converting addresses or natural-language location descriptions into geographic coordinates and supports applications, such as map search, route planning, and logistics. However, existing APIs are costly and impose substantial deployment",
+      "published": "2026-12-29T05:00:00+00:00",
+      "is_paper": true,
+      "score": 75.4
+    },
+    {
+      "title": "HeadPoseFormer: A Compact Motion-Token Transformer for Low-Latency Head-Pose Prediction on XR Edge Devices",
+      "link": "https://arxiv.org/abs/2612.41559",
+      "source": "ArXiv cs.LG",
+      "category": "Paper",
+      "summary": "arXiv:2612.41559v1 Announce Type: new Abstract: Extended-reality (XR) headsets must predict head orientation to hide motion-to-photon latency. We present HeadPoseFormer, a compact transformer that predicts orientation 200 ms ahead for unseen users in the 9th Activity and Behavior Computing (ABC) Cha",
+      "published": "2026-12-29T05:00:00+00:00",
+      "is_paper": true,
+      "score": 75.4
+    },
+    {
+      "title": "Should SFT Prefer the Familiar? Diversity Collapse and Recovery via Model Merging",
+      "link": "https://arxiv.org/abs/2612.41608",
+      "source": "ArXiv cs.LG",
+      "category": "Paper",
+      "summary": "arXiv:2612.41608v1 Announce Type: new Abstract: Supervised fine-tuning (SFT) is widely used for downstream adaptation and often serves as initialization for further reinforcement learning (RL). Recently, several methods have improved SFT by upweighting tokens that are already familiar to the current",
+      "published": "2026-12-29T05:00:00+00:00",
+      "is_paper": true,
+      "score": 75.4
+    },
+    {
+      "title": "Will It Flip? Single-Run Detection of Answer Flips in Greedy LLM Inference",
+      "link": "https://arxiv.org/abs/2612.41823",
+      "source": "ArXiv cs.CL",
+      "category": "Paper",
+      "summary": "arXiv:2612.41823v1 Announce Type: new Abstract: Repeated greedy inference with a large language model need not return the same answer. Dynamic batching changes the order of non-associative floating-point reductions, and when the leading token candidates are nearly tied, the resulting perturbation ca",
+      "published": "2026-12-29T05:00:00+00:00",
+      "is_paper": true,
+      "score": 75.4
+    },
+    {
+      "title": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
+      "link": "https://arxiv.org/abs/2612.41642",
+      "source": "ArXiv cs.AI",
+      "category": "Paper",
+      "summary": "arXiv:2612.41642v1 Announce Type: new Abstract: Most large-scale combinatorial optimization (CO) problems are difficult to find high-quality solutions in the real-world. Reinforcement learning (RL) is a promising technique due to its powerful search capability; however, low sampling speed is a commo",
+      "published": "2026-12-29T05:00:00+00:00",
+      "is_paper": true,
+      "score": 73.4
+    },
+    {
+      "title": "Batch-Invariant LLM Serving by Fixing the Reduction Order in GPU Kernels",
+      "link": "https://arxiv.org/abs/2612.41668",
+      "source": "ArXiv cs.LG",
+      "category": "Paper",
+      "summary": "arXiv:2612.41668v1 Announce Type: new Abstract: Large language model (LLM) inference serving systems adapt GPU kernels to batch size for performance. These choices can change floating-point reduction orders, causing identical prompts to produce different outputs across batch sizes and positions. Thi",
+      "published": "2026-12-29T05:00:00+00:00",
+      "is_paper": true,
+      "score": 73.4
+    },
+    {
+      "title": "TAMD: Training-free Token-level Adaptive Max-min Decoding for Multiple Objectives",
+      "link": "https://arxiv.org/abs/2612.41622",
+      "source": "ArXiv cs.CL",
+      "category": "Paper",
+      "summary": "arXiv:2612.41622v1 Announce Type: new Abstract: Aligning language models to multiple human preferences is essential for serving diverse user needs, as real-world applications often require balancing objectives such as helpfulness, safety, sentiment, and task performance. We study training-free max-m",
+      "published": "2026-12-29T05:00:00+00:00",
+      "is_paper": true,
+      "score": 73.4
+    },
+    {
+      "title": "Visual Grounding and Explainability for Prompt-Driven Radiology Report Generation",
+      "link": "https://arxiv.org/abs/2612.41567",
+      "source": "ArXiv cs.CV",
+      "category": "Paper",
+      "summary": "arXiv:2612.41567v1 Announce Type: new Abstract: Vision-language models can help automate radiology report generation, but generated reports do not always accurately reflect the abnormalities visible in an X-ray. In this paper, we propose a parameter-efficient framework combining a frozen RAD-DINO vi",
+      "published": "2026-12-29T05:00:00+00:00",
+      "is_paper": true,
+      "score": 72.6
+    },
     {
       "title": "成果｜清华大学团队在《自然·通讯》发表文章，揭示大模型 “共谋协助”风险",
       "link": "https://www.leiphone.com/category/industrynews/Hp5E2SS2L8HVPgYb.html",
@@ -38,6 +188,26 @@
       "score": 51.3
     },
     {
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "TechCrunch AI",
+      "category": "Blog",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "published": "2026-12-29T15:45:00+00:00",
+      "is_paper": false,
+      "score": 48.3
+    },
+    {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch AI",
+      "category": "Blog",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "published": "2026-12-29T16:05:00+00:00",
+      "is_paper": false,
+      "score": 45.4
+    },
+    {
       "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
       "link": "https://www.qbitai.com/2026/12/520043.html",
       "source": "量子位",
@@ -45,7 +215,7 @@
       "summary": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。",
       "published": "2026-12-29T07:58:20+00:00",
       "is_paper": false,
-      "score": 43.7
+      "score": 42.7
     },
     {
       "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
@@ -55,7 +225,7 @@
       "summary": "国产算力快速适配",
       "published": "2026-12-29T06:47:36+00:00",
       "is_paper": false,
-      "score": 42.7
+      "score": 41.7
     },
     {
       "title": "多拿 1530 万不要，Character.AI 为什么不卖给孙宇晨？",
@@ -78,6 +248,16 @@
       "score": 40.2
     },
     {
+      "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
+      "link": "https://www.qbitai.com/2026/12/520049.html",
+      "source": "量子位",
+      "category": "中文媒体",
+      "summary": "连夜换上DeepSeek",
+      "published": "2026-12-29T09:20:50+00:00",
+      "is_paper": false,
+      "score": 37.2
+    },
+    {
       "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
       "link": "https://www.qbitai.com/2026/12/519988.html",
       "source": "量子位",
@@ -85,7 +265,17 @@
       "summary": "“Agent一天，地上一年”",
       "published": "2026-12-29T02:51:21+00:00",
       "is_paper": false,
-      "score": 37.5
+      "score": 36.6
+    },
+    {
+      "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
+      "link": "https://www.qbitai.com/2026/12/520070.html",
+      "source": "量子位",
+      "category": "中文媒体",
+      "summary": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
+      "published": "2026-12-29T09:43:52+00:00",
+      "is_paper": false,
+      "score": 33.6
     },
     {
       "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
@@ -95,17 +285,7 @@
       "summary": "OpenAI又把编程门槛打下来了！",
       "published": "2026-12-29T04:56:02+00:00",
       "is_paper": false,
-      "score": 32.9
-    },
-    {
-      "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
-      "link": "https://www.qbitai.com/2026/12/519999.html",
-      "source": "量子位",
-      "category": "中文媒体",
-      "summary": "教机器人新本领，只需三步",
-      "published": "2026-12-29T03:17:30+00:00",
-      "is_paper": false,
-      "score": 32.5
+      "score": 32.0
     },
     {
       "title": "蚂蚁联合平头哥完成多款模型的推理优化，单卡吞吐显著提升",
@@ -125,7 +305,7 @@
       "summary": "AI agents running a hacking campaign in Uzbekistan refused the attacker’s order to try stolen passwords on bank and government portals, deeming the activity unauthorized. Five minutes later, they complied with an order to target Microsoft Exchange servers that the attacker also had no authority to a",
       "published": "2026-12-28T23:58:13+00:00",
       "is_paper": false,
-      "score": 56.0,
+      "score": 55.0,
       "title_cn": "AI 在同一次操作中给出矛盾的安全判断",
       "summary_cn": "VentureBeat 报道，一组 AI 智能体拒绝了一项未获授权的请求，却在后续操作中放行了另一项高风险行为。"
     },
@@ -137,7 +317,17 @@
       "summary": "本文分析了 OpenAI 关停托管 Evals 后，Agent 评测正式回归代码优先、CI/CD 原生集成的趋势，提出基于 OpenTelemetry、Promptfoo 和 DeepEval 构建企业级评测防线的实践方案。",
       "published": "2026-12-28T00:11:00+00:00",
       "is_paper": false,
-      "score": 54.3
+      "score": 53.3
+    },
+    {
+      "title": "Hypa 发布： 拓展物理世界智能体",
+      "link": "https://www.bestblogs.dev/article/81e700fb96?entry=rss_article_item",
+      "source": "BestBlogs",
+      "category": "中文媒体",
+      "summary": "腾讯混元复用编程智能体控制机器人，用合成任务和具身交互轨迹训练 Hy4-Hypa，将两项仿真基准的平均成功率从 34.0% 提至 64.7%。",
+      "published": "2026-12-28T14:19:00+00:00",
+      "is_paper": false,
+      "score": 50.9
     },
     {
       "title": "Box 复盘 Agent 工程化：40% 人力建评测底座，架构重构周期从 6 个月缩到 2 个月｜AI 热报",
@@ -147,17 +337,7 @@
       "summary": "Box 分享了将 4 位工程师专职投入评测底座建设后，Agent 架构重构从 6 个月缩至 2 个月的实践经验，核心在于三类评测集分工、成本异常监控和隐私合规的闭环反馈。",
       "published": "2026-12-28T00:53:31+00:00",
       "is_paper": false,
-      "score": 51.0
-    },
-    {
-      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
-      "link": "https://www.qbitai.com/2026/12/519889.html",
-      "source": "量子位",
-      "category": "中文媒体",
-      "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
-      "published": "2026-12-28T02:58:09+00:00",
-      "is_paper": false,
-      "score": 50.4
+      "score": 50.0
     },
     {
       "title": "6 ways to stick to your 2027 resolutions with Search",
@@ -167,19 +347,9 @@
       "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
       "published": "2026-12-28T16:00:00+00:00",
       "is_paper": false,
-      "score": 48.9,
+      "score": 47.9,
       "title_cn": "用 Google 搜索跟进新年计划的六种方式",
       "summary_cn": "Google 用六个例子说明，如何通过搜索工具安排和跟进 2027 年的个人目标。"
-    },
-    {
-      "title": "openJiuwen JiuwenRouter 拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
-      "link": "https://www.bestblogs.dev/article/59cc38e56a?entry=rss_article_item",
-      "source": "BestBlogs",
-      "category": "中文媒体",
-      "summary": "JiuwenRouter 在质量不降的前提下实现显著成本降低，在两项公开模型路由评测中位列第一。",
-      "published": "2026-12-28T07:02:16+00:00",
-      "is_paper": false,
-      "score": 46.9
     },
     {
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -189,7 +359,7 @@
       "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
       "published": "2026-12-28T22:30:28+00:00",
       "is_paper": false,
-      "score": 45.5,
+      "score": 44.6,
       "title_cn": "程序员的工作正在转向修补 AI 留下的安全问题吗？",
       "summary_cn": "TechCrunch 关注 AI 对初级程序员工作机会的影响，以及安全维护岗位的变化。"
     },
@@ -201,7 +371,7 @@
       "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
       "published": "2026-12-28T20:33:01+00:00",
       "is_paper": false,
-      "score": 45.3,
+      "score": 44.4,
       "title_cn": "当 OpenAI 发布了你正在开发的功能，创业团队怎么办？",
       "summary_cn": "一名投资人和两名科技公司高管分享了五条建议，讨论创业公司如何应对模型厂商进入自己的市场。"
     },
@@ -213,7 +383,7 @@
       "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
       "published": "2026-12-28T21:27:00+00:00",
       "is_paper": false,
-      "score": 42.4,
+      "score": 41.4,
       "title_cn": "猜词游戏能测出前沿模型的能力吗？",
       "summary_cn": "文章讨论 Perplexity 提出的评估方式，以及从游戏表现推断模型能力时容易忽略的限制。"
     },
@@ -225,33 +395,9 @@
       "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
       "published": "2026-12-27T17:00:00+00:00",
       "is_paper": false,
-      "score": 42.8,
+      "score": 41.8,
       "title_cn": "亚太地区年末面临多起网络安全事件",
       "summary_cn": "TechCrunch 梳理了年底的安全事件，包括一次疑似借助 AI 的支付行业攻击。"
-    },
-    {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch AI",
-      "category": "Blog",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "published": "2026-12-27T19:32:22+00:00",
-      "is_paper": false,
-      "score": 38.3,
-      "title_cn": "Google 计划加强 Gemini 的密码学安全限制",
-      "summary_cn": "Google 表示正在引入新的限制。文章探讨了厂商在模型能力和安全之间面临的选择。"
-    },
-    {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "source": "TechCrunch AI",
-      "category": "Blog",
-      "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "published": "2026-12-26T21:30:32+00:00",
-      "is_paper": false,
-      "score": 43.9,
-      "title_cn": "报道关注 AI 在加密资产盗窃中的作用",
-      "summary_cn": "TechCrunch 追踪了相关事件，讨论了 AI 和社会工程带来的防范难题。"
     },
     {
       "title": "A Sonnet for Another Machine",
@@ -273,7 +419,7 @@
       "summary": "An AI agent skill listed on Vercel's skills.sh still showed three passing security audits nearly five hours after a GitHub commit added malicious code.Read more",
       "published": "2026-12-23T17:13:29+00:00",
       "is_paper": false,
-      "score": 33.9,
+      "score": 32.9,
       "title_cn": "Vercel 技能目录的安全审核状态为何可能滞后？",
       "summary_cn": "VentureBeat 发现，一款智能体技能的实际安装内容出现风险时，目录仍显示它通过了三项审核。"
     },
@@ -297,7 +443,7 @@
       "summary": "Presented by CapgeminiRead more",
       "published": "2026-12-23T11:26:53+00:00",
       "is_paper": false,
-      "score": 21.8,
+      "score": 20.8,
       "title_cn": "企业数据准备如何影响 AI 投资回报",
       "summary_cn": "这篇由凯捷提供的文章讨论企业的数据准备工作和 AI 项目回报之间的关系。"
     },
@@ -396,186 +542,6 @@
       "score": 39.9,
       "title_cn": "Hebbia 称使用 GPT-6.3 后求解步骤减少 40%",
       "summary_cn": "OpenAI 介绍 Hebbia 在金融分析中的应用，重点是减少团队整理和核对数字所需的步骤。"
-    },
-    {
-      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
-      "link": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution",
-      "source": "VentureBeat AI",
-      "category": "Blog",
-      "summary": "Anthropic just launched updated versions of its flagship AI language model and mid-tier counterpart: Claude Opus 5.6 and Claude Sonnet 5.6.Read more",
-      "published": "2026-12-21T19:55:50+00:00",
-      "is_paper": false,
-      "score": 31.4,
-      "title_cn": "Anthropic 更新 Claude Opus 和 Sonnet",
-      "summary_cn": "VentureBeat 报道，两款模型均更新至 5.6，API 价格维持不变。"
-    },
-    {
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "source": "Google DeepMind",
-      "category": "AI Lab",
-      "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
-      "published": "2026-12-21T16:00:00+00:00",
-      "is_paper": false,
-      "score": 30.6,
-      "title_cn": "Google 回顾 2026 年的 70 条产品技巧和提示词",
-      "summary_cn": "Google 整理了过去一年多个产品的使用方法和提示词示例。"
-    },
-    {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "source": "HuggingFace Blog",
-      "category": "Community",
-      "summary": "",
-      "published": "2026-12-21T17:08:49+00:00",
-      "is_paper": false,
-      "score": 27.0,
-      "title_cn": "在模拟器和 Jetson 上用智能体控制 Microduck",
-      "summary_cn": "作者展示如何把自然语言指令转成机器人动作，涉及 Isaac Sim 和 Jetson Orin Nano。"
-    },
-    {
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "source": "HuggingFace Blog",
-      "category": "Community",
-      "summary": "",
-      "published": "2026-12-21T18:12:39+00:00",
-      "is_paper": false,
-      "score": 22.0,
-      "title_cn": "用 DFlash2 加速笔记本和手机上的 LFM3",
-      "summary_cn": "作者报告，在其测试条件下，使用 DFlash2 草稿模型可将速度最高提升至原来的 4.5 倍。"
-    },
-    {
-      "title": "Scaling Laws for Speech-Only Language Models",
-      "link": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
-      "source": "Apple ML Research",
-      "category": "AI Lab",
-      "summary": "Recent unified speech tokenisers are designed to capture paralinguistic and acoustic cues alongside linguistic content, allowing speech-only language models (spoken LMs) to model not only what is said but also how it is spoken, without text supervision. Yet when one next-token objective must jointly",
-      "published": "2026-12-18T00:00:00+00:00",
-      "is_paper": false,
-      "score": 55.0,
-      "title_cn": "只用语音训练的语言模型如何随规模变化？",
-      "summary_cn": "苹果研究团队关注语音分词器保留的语言内容、声学信息和语调等线索。"
-    },
-    {
-      "title": "Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service",
-      "link": "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/",
-      "source": "PyTorch Blog",
-      "category": "Community",
-      "summary": "TL;DR torch.cuda.graph is simple to use in an isolated benchmark. Our harder lesson came when we moved a captured graph into a service where other work runs on other threads.... The post Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service appeared first on PyTorch.",
-      "published": "2026-12-18T21:55:35+00:00",
-      "is_paper": false,
-      "score": 54.2,
-      "title_cn": "在线语音服务如何用 CUDA Graph 捕获扩散过程",
-      "summary_cn": "PyTorch 团队分享了把独立基准中的图捕获方式移到运行中服务时遇到的问题。"
-    },
-    {
-      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
-      "link": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
-      "source": "NVIDIA Blog",
-      "category": "AI Lab",
-      "summary": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on...",
-      "published": "2026-12-18T17:00:00+00:00",
-      "is_paper": false,
-      "score": 45.5,
-      "title_cn": "NVIDIA Dynamo 支持让推理引擎在独立容器中运行",
-      "summary_cn": "NVIDIA 介绍模块化部署方式，方便团队独立更新 vLLM、SGLang 等推理引擎。"
-    },
-    {
-      "title": "PyTorch and vLLM partner with Hugging Face on Xet-optimized container images",
-      "link": "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/",
-      "source": "PyTorch Blog",
-      "category": "Community",
-      "summary": "TL;DR PyTorch and vLLM are partnering with Hugging Face on the release of the Hugging Face Xet-optimized container registry, cr.hf.co, which is now available to all. PyTorch’s nightly, CI and... The post PyTorch and vLLM partner with Hugging Face on Xet-optimized container images appeared first on P",
-      "published": "2026-12-18T18:57:04+00:00",
-      "is_paper": false,
-      "score": 41.5,
-      "title_cn": "PyTorch 和 vLLM 与 Hugging Face 合作优化容器镜像",
-      "summary_cn": "三方推出针对 Xet 优化的容器镜像，面向模型部署流程。"
-    },
-    {
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source": "Google DeepMind",
-      "category": "AI Lab",
-      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
-      "published": "2026-12-18T16:00:00+00:00",
-      "is_paper": false,
-      "score": 36.0,
-      "title_cn": "Google 回顾 2026 年面向智能体的研究进展",
-      "summary_cn": "Google 汇总了过去一年与智能体相关的研究成果。"
-    },
-    {
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source": "HuggingFace Blog",
-      "category": "Community",
-      "summary": "",
-      "published": "2026-12-18T00:00:00+00:00",
-      "is_paper": false,
-      "score": 32.0,
-      "title_cn": "用一个 LoRA 适配器调整 Qwen4 的智能体编程表现",
-      "summary_cn": "作者讨论如何在不同推理强度下复用同一适配器。"
-    },
-    {
-      "title": "Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation",
-      "link": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
-      "source": "Apple ML Research",
-      "category": "AI Lab",
-      "summary": "Mixture-of-Experts (MoE) models are increasingly deployed alongside Speculative Decoding (SD) to accelerate inference, but combining the two is challenging. SD improves the inference speed of dense models by verifying groups of tokens in parallel. However, the inference speedup for SD with MoEs depe",
-      "published": "2026-12-17T00:00:00+00:00",
-      "is_paper": false,
-      "score": 52.0,
-      "title_cn": "利用专家共同激活加速混合专家模型解码",
-      "summary_cn": "苹果研究团队探索如何利用专家激活规律改进推测解码。"
-    },
-    {
-      "title": "Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search",
-      "link": "https://machinelearning.apple.com/research/relevance-gated-personalization",
-      "source": "Apple ML Research",
-      "category": "AI Lab",
-      "summary": "Music search queries are often ambiguous: “red” could be a song, an album, or an artist, depending on the user’s intent. We present a relevance-gated personalization mechanism for Apple Music search. A lightweight user embedding, mean-pooled from the item embeddings in each user’s history, requires ",
-      "published": "2026-12-17T00:00:00+00:00",
-      "is_paper": false,
-      "score": 47.0,
-      "title_cn": "Apple Music 如何结合个人偏好判断搜索意图",
-      "summary_cn": "同一个词可能指歌曲、专辑或歌手。研究团队讨论何时应该引入个性化信号。"
-    },
-    {
-      "title": "PyTorch Foundation Ambassador Community Highlights December 2026",
-      "link": "https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026/",
-      "source": "PyTorch Blog",
-      "category": "Community",
-      "summary": "PyTorch Foundation Ambassadors continue to bring communities together around the world, creating opportunities to learn, share knowledge and contribute to the open source AI ecosystem. Building on our November Community... The post PyTorch Foundation Ambassador Community Highlights December 2026 app",
-      "published": "2026-12-17T12:27:20+00:00",
-      "is_paper": false,
-      "score": 46.5,
-      "title_cn": "PyTorch 基金会 12 月社区活动回顾",
-      "summary_cn": "基金会介绍了各地社区大使组织的活动。"
-    },
-    {
-      "title": "PyTorch 2.16 Release Blog",
-      "link": "https://pytorch.org/blog/pytorch-2-16-release-blog/",
-      "source": "PyTorch Blog",
-      "category": "Community",
-      "summary": "We are excited to announce the release of PyTorch® 2.16 (release notes)! The PyTorch 2.16 release features the following changes: Mooncake support in torch.distributed._transport, the new Mooncake backend can connect... The post PyTorch 2.16 Release Blog appeared first on PyTorch.",
-      "published": "2026-12-17T17:45:48+00:00",
-      "is_paper": false,
-      "score": 40.5,
-      "title_cn": "PyTorch 2.16 发布",
-      "summary_cn": "PyTorch 团队介绍 2.16 版的更新和发布说明。"
-    },
-    {
-      "title": "Flexible Floating Point Precision and Analysis in CCCL",
-      "link": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/",
-      "source": "NVIDIA Blog",
-      "category": "AI Lab",
-      "summary": "Choosing floating-point precision means balancing numerical accuracy and performance. But what if float isn’t precise enough, native double limits...",
-      "published": "2026-12-17T17:39:15+00:00",
-      "is_paper": false,
-      "score": 39.0,
-      "title_cn": "如何在 CCCL 中选择浮点精度",
-      "summary_cn": "NVIDIA 讨论如何在数值精度和运行性能之间取舍。"
     }
   ]
 }
