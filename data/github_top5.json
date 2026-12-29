@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:30:14.883950+00:00",
+  "generated_at": "2026-12-29T00:30:18.570507+00:00",
   "source": "github_trending_daily",
   "source_url": "https://github.com/trending?since=daily",
   "repos": [
@@ -9,9 +9,9 @@
       "owner": "Panniantong",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars_today": 1913,
-      "stars": 126672,
-      "forks": 11476,
+      "stars_today": 2232,
+      "stars": 128612,
+      "forks": 11602,
       "language": "Python",
       "summary": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
     },
@@ -19,25 +19,13 @@
       "full_name": "Thysrael/Horizon",
       "name": "Horizon",
       "owner": "Thysrael",
-      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "url": "https://github.com/Thysrael/Horizon",
-      "stars_today": 1579,
-      "stars": 21014,
-      "forks": 2833,
+      "stars_today": 1853,
+      "stars": 22637,
+      "forks": 2959,
       "language": "Python",
-      "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
-    },
-    {
-      "full_name": "opendatalab/MinerU",
-      "name": "MinerU",
-      "owner": "opendatalab",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "url": "https://github.com/opendatalab/MinerU",
-      "stars_today": 963,
-      "stars": 87166,
-      "forks": 7105,
-      "language": "Python",
-      "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
+      "summary": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
     },
     {
       "full_name": "0x0funky/agent-sprite-forge",
@@ -45,11 +33,23 @@
       "owner": "0x0funky",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "stars_today": 770,
-      "stars": 8972,
-      "forks": 823,
+      "stars_today": 1492,
+      "stars": 10717,
+      "forks": 924,
       "language": "Python",
       "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+    },
+    {
+      "full_name": "opendatalab/MinerU",
+      "name": "MinerU",
+      "owner": "opendatalab",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "url": "https://github.com/opendatalab/MinerU",
+      "stars_today": 1071,
+      "stars": 88313,
+      "forks": 7163,
+      "language": "Python",
+      "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
     },
     {
       "full_name": "sergebulaev/linkedin-skills",
@@ -57,9 +57,9 @@
       "owner": "sergebulaev",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "url": "https://github.com/sergebulaev/linkedin-skills",
-      "stars_today": 675,
-      "stars": 8051,
-      "forks": 1151,
+      "stars_today": 910,
+      "stars": 8921,
+      "forks": 1200,
       "language": "Python",
       "summary": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT."
     }
