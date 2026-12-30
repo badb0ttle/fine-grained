@@ -1,12 +1,22 @@
 {
   "feed_version": 1,
-  "scanned_at": "2026-12-29T22:23:40+00:00",
-  "newest_published": "2026-12-29T21:03:13+00:00",
+  "scanned_at": "2026-12-30T02:58:50+00:00",
+  "newest_published": "2026-12-30T00:02:26+00:00",
   "total_sources": 17,
   "successful_sources": 15,
   "total_articles": 367,
   "curated_count": 50,
   "articles": [
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch AI",
+      "category": "Blog",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "published": "2026-12-30T00:02:26+00:00",
+      "is_paper": false,
+      "score": 41.2
+    },
     {
       "title": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels",
       "link": "https://arxiv.org/abs/2612.41831",
@@ -15,7 +25,7 @@
       "summary": "arXiv:2612.41831v1 Announce Type: new Abstract: Vendor kernel libraries for emerging AI accelerators struggle to keep pace with evolving LLM architectures. Across eight open-weight LLMs and VLMs on two Ascend NPU generations, 51% to 61% of device compute time falls outside linear projections and sta",
       "published": "2026-12-29T05:00:00+00:00",
       "is_paper": true,
-      "score": 83.7
+      "score": 83.1
     },
     {
       "title": "Training Deep Networks as Teams of Reinforcement Learning Agents",
@@ -25,7 +35,7 @@
       "summary": "arXiv:2612.41475v1 Announce Type: new Abstract: Backpropagation powers modern deep learning, yet it requires a separate backward pass through differentiable activations, leaving biologically motivated rules behind at scale. Prior work introduced Weight Maximization (WM), a local, backward-phase-free",
       "published": "2026-12-29T05:00:00+00:00",
       "is_paper": true,
-      "score": 82.7
+      "score": 82.1
     },
     {
       "title": "Wide Sparse Networks at the Speed of Narrow Dense Ones: N:M Activation and Weight Sparsity for Off-Policy Reinforcement Learning",
@@ -35,7 +45,7 @@
       "summary": "arXiv:2612.41557v1 Announce Type: new Abstract: Off-policy agents accumulate dormant units during training. In TD3 on six MuJoCo tasks, 57% of the units of a dense 1024-unit network and about half of the second-layer units of the standard 256-unit network end training active. With N:M weights from t",
       "published": "2026-12-29T05:00:00+00:00",
       "is_paper": true,
-      "score": 77.7
+      "score": 77.1
     },
     {
       "title": "When and Why Gating Helps Attention",
@@ -45,7 +55,7 @@
       "summary": "arXiv:2612.41667v1 Announce Type: new Abstract: In this version of the work, we compare a G1 position output gate against a learned sink logit in decoder-only Transformers. Both mechanisms lower held-out loss, but G1, with 8,224 extra parameters, does not bring any meaningful gain over the sink with",
       "published": "2026-12-29T05:00:00+00:00",
       "is_paper": true,
-      "score": 77.7
+      "score": 77.1
     },
     {
       "title": "PHIDet: Profile-Guided Head Intervention for Few-Shot Remote Sensing Object Detection",
@@ -55,7 +65,7 @@
       "summary": "arXiv:2612.41675v1 Announce Type: new Abstract: Few-shot remote sensing object detection requires a pretrained detector to use visual cues that may remain latent under limited supervision. In GroundingDINO, masking a single attention head can either improve or degrade detection, raising the question",
       "published": "2026-12-29T05:00:00+00:00",
       "is_paper": true,
-      "score": 76.9
+      "score": 76.4
     },
     {
       "title": "Tarot: Optimizing RL Post-Training with Predictive Filter and Group-Utility-Aware Scheduler",
@@ -65,7 +75,7 @@
       "summary": "arXiv:2612.41639v1 Announce Type: new Abstract: Large Language Models (LLMs) are post-trained with Reinforcement Learning (RL) to improve their performance on specific tasks. In group-based RL methods, rollout generates multiple trajectories per prompt, forming a group; during training, the model le",
       "published": "2026-12-29T05:00:00+00:00",
       "is_paper": true,
-      "score": 75.7
+      "score": 75.1
     },
     {
       "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
@@ -75,7 +85,7 @@
       "summary": "arXiv:2612.41495v1 Announce Type: new Abstract: Improving a text-to-SQL model requires researchers to identify promising methods, test them within a compute budget, and revise their plans as evidence accumulates. Can LLM agents make these decisions effectively? We introduce AutoResearch-SQL to study",
       "published": "2026-12-29T05:00:00+00:00",
       "is_paper": true,
-      "score": 75.7
+      "score": 75.1
     },
     {
       "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
@@ -85,7 +95,7 @@
       "summary": "arXiv:2612.41775v1 Announce Type: new Abstract: Geocoding means converting addresses or natural-language location descriptions into geographic coordinates and supports applications, such as map search, route planning, and logistics. However, existing APIs are costly and impose substantial deployment",
       "published": "2026-12-29T05:00:00+00:00",
       "is_paper": true,
-      "score": 74.7
+      "score": 74.1
     },
     {
       "title": "HeadPoseFormer: A Compact Motion-Token Transformer for Low-Latency Head-Pose Prediction on XR Edge Devices",
@@ -95,7 +105,7 @@
       "summary": "arXiv:2612.41559v1 Announce Type: new Abstract: Extended-reality (XR) headsets must predict head orientation to hide motion-to-photon latency. We present HeadPoseFormer, a compact transformer that predicts orientation 200 ms ahead for unseen users in the 9th Activity and Behavior Computing (ABC) Cha",
       "published": "2026-12-29T05:00:00+00:00",
       "is_paper": true,
-      "score": 74.7
+      "score": 74.1
     },
     {
       "title": "Should SFT Prefer the Familiar? Diversity Collapse and Recovery via Model Merging",
@@ -105,7 +115,7 @@
       "summary": "arXiv:2612.41608v1 Announce Type: new Abstract: Supervised fine-tuning (SFT) is widely used for downstream adaptation and often serves as initialization for further reinforcement learning (RL). Recently, several methods have improved SFT by upweighting tokens that are already familiar to the current",
       "published": "2026-12-29T05:00:00+00:00",
       "is_paper": true,
-      "score": 74.7
+      "score": 74.1
     },
     {
       "title": "Will It Flip? Single-Run Detection of Answer Flips in Greedy LLM Inference",
@@ -115,7 +125,7 @@
       "summary": "arXiv:2612.41823v1 Announce Type: new Abstract: Repeated greedy inference with a large language model need not return the same answer. Dynamic batching changes the order of non-associative floating-point reductions, and when the leading token candidates are nearly tied, the resulting perturbation ca",
       "published": "2026-12-29T05:00:00+00:00",
       "is_paper": true,
-      "score": 74.7
+      "score": 74.1
     },
     {
       "title": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
@@ -125,7 +135,7 @@
       "summary": "arXiv:2612.41642v1 Announce Type: new Abstract: Most large-scale combinatorial optimization (CO) problems are difficult to find high-quality solutions in the real-world. Reinforcement learning (RL) is a promising technique due to its powerful search capability; however, low sampling speed is a commo",
       "published": "2026-12-29T05:00:00+00:00",
       "is_paper": true,
-      "score": 72.7
+      "score": 72.1
     },
     {
       "title": "Batch-Invariant LLM Serving by Fixing the Reduction Order in GPU Kernels",
@@ -135,7 +145,7 @@
       "summary": "arXiv:2612.41668v1 Announce Type: new Abstract: Large language model (LLM) inference serving systems adapt GPU kernels to batch size for performance. These choices can change floating-point reduction orders, causing identical prompts to produce different outputs across batch sizes and positions. Thi",
       "published": "2026-12-29T05:00:00+00:00",
       "is_paper": true,
-      "score": 72.7
+      "score": 72.1
     },
     {
       "title": "TAMD: Training-free Token-level Adaptive Max-min Decoding for Multiple Objectives",
@@ -145,7 +155,7 @@
       "summary": "arXiv:2612.41622v1 Announce Type: new Abstract: Aligning language models to multiple human preferences is essential for serving diverse user needs, as real-world applications often require balancing objectives such as helpfulness, safety, sentiment, and task performance. We study training-free max-m",
       "published": "2026-12-29T05:00:00+00:00",
       "is_paper": true,
-      "score": 72.7
+      "score": 72.1
     },
     {
       "title": "Visual Grounding and Explainability for Prompt-Driven Radiology Report Generation",
@@ -155,7 +165,7 @@
       "summary": "arXiv:2612.41567v1 Announce Type: new Abstract: Vision-language models can help automate radiology report generation, but generated reports do not always accurately reflect the abnormalities visible in an X-ray. In this paper, we propose a parameter-efficient framework combining a frozen RAD-DINO vi",
       "published": "2026-12-29T05:00:00+00:00",
       "is_paper": true,
-      "score": 71.9
+      "score": 71.4
     },
     {
       "title": "成果｜清华大学团队在《自然·通讯》发表文章，揭示大模型 “共谋协助”风险",
@@ -168,14 +178,14 @@
       "score": 61.0
     },
     {
-      "title": "From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs",
-      "link": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
-      "source": "PyTorch Blog",
-      "category": "Community",
-      "summary": "TL;DR To eliminate severe atomic-addition contention on duplicate-heavy recommendation model batches, Meta and AMD contributors redesigned PyTorch’s index_select backward path on AMD GPUs (AMD Instinct™ MI300X and MI350X) by replacing... The post From Atomic Contention to 100x Speedups: Redesigning ",
-      "published": "2026-12-29T17:55:00+00:00",
+      "title": "78% of respondents with AI agents in production say at least one can take a sensitive action without human approval",
+      "link": "https://venturebeat.com/security/78-of-respondents-with-ai-agents-in-production-say-at-least-one-can-take-a-sensitive-action-without-human-approval",
+      "source": "VentureBeat AI",
+      "category": "Blog",
+      "summary": "Seventy-eight percent of respondents with AI agents in production say at least one can take a sensitive action, such as sending external messages or changing permissions, without human approval, VB Intelligence's November survey data and VentureBeat reporting show.Read more",
+      "published": "2026-12-29T22:31:43+00:00",
       "is_paper": false,
-      "score": 54.0
+      "score": 58.2
     },
     {
       "title": "三大实验室落地深圳！海尔新增数据中心温控全链路研发能力",
@@ -188,6 +198,16 @@
       "score": 54.0
     },
     {
+      "title": "From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs",
+      "link": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
+      "source": "PyTorch Blog",
+      "category": "Community",
+      "summary": "TL;DR To eliminate severe atomic-addition contention on duplicate-heavy recommendation model batches, Meta and AMD contributors redesigned PyTorch’s index_select backward path on AMD GPUs (AMD Instinct™ MI300X and MI350X) by replacing... The post From Atomic Contention to 100x Speedups: Redesigning ",
+      "published": "2026-12-29T17:55:00+00:00",
+      "is_paper": false,
+      "score": 53.4
+    },
+    {
       "title": "Ropedia 陈昭熹：大模型终将成为具身大脑，真正的护城河在物理世界丨GAIR 2026",
       "link": "https://www.leiphone.com/category/ai/KrqFzIxribelX9jS.html",
       "source": "雷锋网 AI",
@@ -198,6 +218,26 @@
       "score": 51.3
     },
     {
+      "title": "SeedWorld 世界模型发布",
+      "link": "https://www.bestblogs.dev/article/9e24a7c7a5?entry=rss_article_item",
+      "source": "BestBlogs",
+      "category": "中文媒体",
+      "summary": "字节跳动发布 SeedWorld 1.0 Preview，可独立控制场景、动作、镜头与事件，并报告用模型生成的交互轨迹训练 VLA 提高了机器人真机任务成功率。",
+      "published": "2026-12-29T14:50:00+00:00",
+      "is_paper": false,
+      "score": 50.1
+    },
+    {
+      "title": "An attacker copied Gemini 4 code from a Google test environment. Here are 3 security checks for yours.",
+      "link": "https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours",
+      "source": "VentureBeat AI",
+      "category": "Blog",
+      "summary": "Google said Tuesday that an attacker copied code from versions of two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. The intrusion took place on Dec. 24 and 25 in a standalone cloud testing environment hosting Gemini models.Read more",
+      "published": "2026-12-29T23:15:51+00:00",
+      "is_paper": false,
+      "score": 49.2
+    },
+    {
       "title": "The latest AI news we announced in December 2026",
       "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
       "source": "Google DeepMind",
@@ -205,7 +245,7 @@
       "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
       "published": "2026-12-29T15:00:00+00:00",
       "is_paper": false,
-      "score": 48.4
+      "score": 47.8
     },
     {
       "title": "60 of our biggest announcements in 2026",
@@ -215,7 +255,7 @@
       "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
       "published": "2026-12-29T15:00:00+00:00",
       "is_paper": false,
-      "score": 48.2
+      "score": 47.7
     },
     {
       "title": "AI will get cheaper to use, and pricier to build, in 2027",
@@ -225,7 +265,7 @@
       "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
       "published": "2026-12-29T15:45:00+00:00",
       "is_paper": false,
-      "score": 47.6
+      "score": 47.0
     },
     {
       "title": "Oh My Pi maintainers missed their AI bot’s request to review a security fix. A researcher exploited the flaw 26 days later.",
@@ -235,7 +275,17 @@
       "summary": "On Dec. 1, Oh My Pi's AI code review bot said a proposed fix for a flaw in its own code needed a maintainer's decision. The maintainers told VentureBeat they missed the request.Read more",
       "published": "2026-12-29T21:03:13+00:00",
       "is_paper": false,
-      "score": 46.1
+      "score": 45.6
+    },
+    {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch AI",
+      "category": "Blog",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "published": "2026-12-29T23:23:56+00:00",
+      "is_paper": false,
+      "score": 44.5
     },
     {
       "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
@@ -245,7 +295,7 @@
       "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
       "published": "2026-12-29T16:05:00+00:00",
       "is_paper": false,
-      "score": 44.7
+      "score": 44.2
     },
     {
       "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
@@ -255,7 +305,7 @@
       "summary": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。",
       "published": "2026-12-29T07:58:20+00:00",
       "is_paper": false,
-      "score": 42.0
+      "score": 41.5
     },
     {
       "title": "多拿 1530 万不要，Character.AI 为什么不卖给孙宇晨？",
@@ -275,7 +325,7 @@
       "summary": "国产算力快速适配",
       "published": "2026-12-29T06:47:36+00:00",
       "is_paper": false,
-      "score": 41.0
+      "score": 40.5
     },
     {
       "title": "阿里、字节、腾讯激战AI办公一年，企业有何改变？",
@@ -295,7 +345,7 @@
       "summary": "连夜换上DeepSeek",
       "published": "2026-12-29T09:20:50+00:00",
       "is_paper": false,
-      "score": 36.5
+      "score": 36.0
     },
     {
       "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
@@ -305,7 +355,7 @@
       "summary": "“Agent一天，地上一年”",
       "published": "2026-12-29T02:51:21+00:00",
       "is_paper": false,
-      "score": 35.9
+      "score": 35.3
     },
     {
       "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
@@ -315,7 +365,7 @@
       "summary": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
       "published": "2026-12-29T09:43:52+00:00",
       "is_paper": false,
-      "score": 32.9
+      "score": 32.3
     },
     {
       "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
@@ -325,7 +375,7 @@
       "summary": "OpenAI又把编程门槛打下来了！",
       "published": "2026-12-29T04:56:02+00:00",
       "is_paper": false,
-      "score": 31.3
+      "score": 30.7
     },
     {
       "title": "蚂蚁联合平头哥完成多款模型的推理优化，单卡吞吐显著提升",
@@ -345,7 +395,7 @@
       "summary": "LOGOS v1.5 让科学语言和自然语言共享词表与模型参数，在 6 项科学建模任务中有 5 项超过参评专用模型的最佳成绩，8 项通用基准的平均得分则比基座低 6.41 分。",
       "published": "2026-12-28T16:00:00+00:00",
       "is_paper": false,
-      "score": 58.2
+      "score": 57.7
     },
     {
       "title": "An attacker’s AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
@@ -355,7 +405,7 @@
       "summary": "AI agents running a hacking campaign in Uzbekistan refused the attacker’s order to try stolen passwords on bank and government portals, deeming the activity unauthorized. Five minutes later, they complied with an order to target Microsoft Exchange servers that the attacker also had no authority to a",
       "published": "2026-12-28T23:58:13+00:00",
       "is_paper": false,
-      "score": 54.3,
+      "score": 53.8,
       "title_cn": "AI 在同一次操作中给出矛盾的安全判断",
       "summary_cn": "VentureBeat 报道，一组 AI 智能体拒绝了一项未获授权的请求，却在后续操作中放行了另一项高风险行为。"
     },
@@ -367,17 +417,7 @@
       "summary": "本文分析了 OpenAI 关停托管 Evals 后，Agent 评测正式回归代码优先、CI/CD 原生集成的趋势，提出基于 OpenTelemetry、Promptfoo 和 DeepEval 构建企业级评测防线的实践方案。",
       "published": "2026-12-28T00:11:00+00:00",
       "is_paper": false,
-      "score": 52.6
-    },
-    {
-      "title": "Hypa 发布： 拓展物理世界智能体",
-      "link": "https://www.bestblogs.dev/article/81e700fb96?entry=rss_article_item",
-      "source": "BestBlogs",
-      "category": "中文媒体",
-      "summary": "腾讯混元复用编程智能体控制机器人，用合成任务和具身交互轨迹训练 Hy4-Hypa，将两项仿真基准的平均成功率从 34.0% 提至 64.7%。",
-      "published": "2026-12-28T14:19:00+00:00",
-      "is_paper": false,
-      "score": 50.2
+      "score": 52.1
     },
     {
       "title": "6 ways to stick to your 2027 resolutions with Search",
@@ -387,7 +427,7 @@
       "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
       "published": "2026-12-28T16:00:00+00:00",
       "is_paper": false,
-      "score": 47.2,
+      "score": 46.6,
       "title_cn": "用 Google 搜索跟进新年计划的六种方式",
       "summary_cn": "Google 用六个例子说明，如何通过搜索工具安排和跟进 2027 年的个人目标。"
     },
@@ -399,7 +439,7 @@
       "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
       "published": "2026-12-28T22:30:28+00:00",
       "is_paper": false,
-      "score": 43.9,
+      "score": 43.3,
       "title_cn": "程序员的工作正在转向修补 AI 留下的安全问题吗？",
       "summary_cn": "TechCrunch 关注 AI 对初级程序员工作机会的影响，以及安全维护岗位的变化。"
     },
@@ -411,33 +451,9 @@
       "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
       "published": "2026-12-28T20:33:01+00:00",
       "is_paper": false,
-      "score": 43.7,
+      "score": 43.1,
       "title_cn": "当 OpenAI 发布了你正在开发的功能，创业团队怎么办？",
       "summary_cn": "一名投资人和两名科技公司高管分享了五条建议，讨论创业公司如何应对模型厂商进入自己的市场。"
-    },
-    {
-      "title": "Can a word-guessing game keep AI under control?",
-      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "source": "TechCrunch AI",
-      "category": "Blog",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "published": "2026-12-28T21:27:00+00:00",
-      "is_paper": false,
-      "score": 40.7,
-      "title_cn": "猜词游戏能测出前沿模型的能力吗？",
-      "summary_cn": "文章讨论 Perplexity 提出的评估方式，以及从游戏表现推断模型能力时容易忽略的限制。"
-    },
-    {
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "source": "TechCrunch AI",
-      "category": "Blog",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "published": "2026-12-27T17:00:00+00:00",
-      "is_paper": false,
-      "score": 41.1,
-      "title_cn": "亚太地区年末面临多起网络安全事件",
-      "summary_cn": "TechCrunch 梳理了年底的安全事件，包括一次疑似借助 AI 的支付行业攻击。"
     },
     {
       "title": "A Sonnet for Another Machine",
@@ -459,7 +475,7 @@
       "summary": "An AI agent skill listed on Vercel's skills.sh still showed three passing security audits nearly five hours after a GitHub commit added malicious code.Read more",
       "published": "2026-12-23T17:13:29+00:00",
       "is_paper": false,
-      "score": 32.2,
+      "score": 32.0,
       "title_cn": "Vercel 技能目录的安全审核状态为何可能滞后？",
       "summary_cn": "VentureBeat 发现，一款智能体技能的实际安装内容出现风险时，目录仍显示它通过了三项审核。"
     },
@@ -510,30 +526,6 @@
       "score": 42.6,
       "title_cn": "金融服务版 ChatGPT 引入 GPT-6.3 Astra",
       "summary_cn": "OpenAI 介绍新版产品在金融推理和分析工作中的变化。"
-    },
-    {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "link": "https://openai.com/index/openai-safety-cases-update",
-      "source": "OpenAI Blog",
-      "category": "AI Lab",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "published": "2026-12-22T12:00:00+00:00",
-      "is_paper": false,
-      "score": 35.8,
-      "title_cn": "OpenAI 如何判断一次训练应该启动还是暂停",
-      "summary_cn": "OpenAI 解释团队如何汇总安全证据，并据此决定是否启动或暂停模型训练。"
-    },
-    {
-      "title": "Opening an OpenAI Office in Canada",
-      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "source": "OpenAI Blog",
-      "category": "AI Lab",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "published": "2026-12-22T00:00:00+00:00",
-      "is_paper": false,
-      "score": 33.0,
-      "title_cn": "OpenAI 将在多伦多设立办公室",
-      "summary_cn": "OpenAI 宣布在加拿大招聘，并介绍当地企业使用 AI 的案例。"
     }
   ]
 }
