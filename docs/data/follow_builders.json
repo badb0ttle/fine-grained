@@ -1,6 +1,36 @@
 {
   "builders": [
     {
+      "id": "2138091180613398757",
+      "name": "Guillermo Rauch",
+      "date": "2026-12-30T01:53:55.000Z",
+      "url": "https://x.com/rauchg/status/2138091180613398757",
+      "handle": "rauchg",
+      "headline": {
+        "zh": "从 Gentoo 到编程助手，谁来为每个人定制软件？",
+        "en": "Could coding agents make Gentoo-style customization practical?"
+      },
+      "summary": {
+        "zh": "Guillermo Rauch 曾用 Gentoo 的 Portage 从源码编译整套系统和应用，后来因为太耗时又换回 Debian。他设想，未来编程助手可以按个人需求组合开源组件，负责构建和验证，让用户省下亲自编译的时间。",
+        "en": "Guillermo Rauch used Gentoo’s Portage to compile his operating system and apps from source. The time it took drove him back to Debian. He imagines coding agents assembling open-source components for each user, then building and verifying the software on their behalf."
+      }
+    },
+    {
+      "id": "2138042198377803999",
+      "name": "Swyx",
+      "date": "2026-12-29T22:39:17.000Z",
+      "url": "https://x.com/swyx/status/2138042198377803999",
+      "handle": "swyx",
+      "headline": {
+        "zh": "AI 压缩上下文时，为什么要让用户停下打字？",
+        "en": "Why should context compaction stop you from typing?"
+      },
+      "summary": {
+        "zh": "Swyx 认为，人与 AI 一起专注解决问题时，能随时补充信息很重要。他批评一些编程助手在压缩上下文时锁住输入框，即使模型推理越来越快，这种等待仍会打断思路。",
+        "en": "Swyx argues that people need to be able to add information at any moment during focused work with AI. He criticizes coding assistants that block typing while they compact context. Even as reasoning gets faster, that pause can still break concentration."
+      }
+    },
+    {
       "id": "2137792466636152922",
       "name": "Aaron Levie",
       "date": "2026-12-29T06:06:56.000Z",
@@ -77,6 +107,49 @@
     }
   ],
   "podcasts": [
+    {
+      "id": "01a2c1c0-c9e7-7d68-8ce3-961d751cd86e",
+      "name": "Latent Space",
+      "date": "2026-12-29T21:57:06.000Z",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "target": "channel",
+      "headline": {
+        "zh": "后台还在推理，语音助手怎样接住下一句话？",
+        "en": "How can a voice agent keep listening while it thinks?"
+      },
+      "summary": {
+        "zh": "用户说到一半改主意，助手可能还在查资料。Deepgram 的 Kwindla Hultman Kramer 结合 Pipecat 的开发经验，讲解怎样让对话和后台任务并行，以及为什么测试语音助手时要看它能否听懂插话、在几十轮对话后调对工具。",
+        "en": "A caller can change their mind while an agent is still looking something up. Drawing on his work on Pipecat, Deepgram’s Kwindla Hultman Kramer explains how to keep a conversation going alongside background tasks and why tests should cover interruptions and tool calls dozens of turns into a conversation."
+      },
+      "points": [
+        {
+          "at": "",
+          "zh": "Kramer 建议让语音主循环随时响应用户，把耗时的推理、业务系统查询和上下文压缩放到后台。难点在于让并行工作的模型及时拿到各自需要的上下文。",
+          "en": "Kramer recommends keeping the voice loop responsive while longer reasoning, enterprise queries and context compaction run in the background. The challenge is getting each model the context it needs at the right time."
+        },
+        {
+          "at": "",
+          "zh": "在一项面向会议导览助手的评测中，对话可能持续 30 轮以上，助手还要查知识库、调用工具。团队要求首个回答 token 的 P95 延迟控制在 1.5 秒以内。Kramer 说，一些模型答得很准，却达不到这项速度要求。",
+          "en": "In a conference concierge benchmark, conversations could run for 30 or more turns and involve knowledge retrieval and tool calls. The team set a 1.5-second target for the 95th percentile of time to the first answer token. Kramer says some highly accurate models missed it."
+        },
+        {
+          "at": "",
+          "zh": "救护车驶过时，警笛声可能盖住双方的话。Kramer 用这个例子说明，助手如果能把环境声和转写置信度一起纳入判断，就可以等噪声过去再请用户复述。",
+          "en": "A passing ambulance can drown out both sides of a conversation. Kramer uses this example to show how an agent could combine ambient sound with transcription confidence, wait for the siren to fade and then ask the caller to repeat themselves."
+        },
+        {
+          "at": "",
+          "zh": "在本地运行的编程演示中，团队把语音合成放到 CPU 上，给 GPU 腾出内存带宽。Kramer 还在尝试优先生成第一句话，让用户尽早听到回答，后续文本只需跟上说话速度。",
+          "en": "In a local coding demo, the team ran speech synthesis on the CPU to free memory bandwidth for the GPU. Kramer is also experimenting with prioritizing the first sentence so playback can start promptly. Later text only needs to keep pace with speech."
+        },
+        {
+          "at": "",
+          "zh": "Kramer 预计，未来几年，更多生产系统会采用经过专门微调的开放权重模型。他也看好端到端语音模型，预计它们会承担模块化系统中的部分工作。",
+          "en": "Kramer expects more production systems to adopt fine-tuned open-weight models over the next few years. He also sees end-to-end speech models taking on parts of the work within modular systems."
+        }
+      ]
+    },
     {
       "id": "47be3e7c-bcd9-42cc-bbb3-0c53c64baaaa",
       "name": "Unsupervised Learning",
