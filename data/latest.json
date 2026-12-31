@@ -1,7 +1,7 @@
 {
   "feed_version": 1,
-  "scanned_at": "2026-12-31T12:10:27+00:00",
-  "newest_published": "2026-12-31T08:16:03+00:00",
+  "scanned_at": "2026-12-31T19:47:27+00:00",
+  "newest_published": "2026-12-31T19:27:58+00:00",
   "total_sources": 17,
   "successful_sources": 15,
   "total_articles": 367,
@@ -15,7 +15,7 @@
       "summary": "arXiv:2612.47240v1 Announce Type: new Abstract: We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times,",
       "published": "2026-12-31T05:00:00+00:00",
       "is_paper": true,
-      "score": 89.9
+      "score": 89.0
     },
     {
       "title": "Machine Studying",
@@ -25,7 +25,7 @@
       "summary": "arXiv:2612.47254v1 Announce Type: new Abstract: We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book. Agents can always use inference scaling to turn more compute into higher accuracy, so we defi",
       "published": "2026-12-31T05:00:00+00:00",
       "is_paper": true,
-      "score": 81.9
+      "score": 81.0
     },
     {
       "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
@@ -35,7 +35,7 @@
       "summary": "arXiv:2612.47277v1 Announce Type: new Abstract: Language Models have demonstrated capabilities in ontology engineering and related tasks, including ontology exploration, editing, and alignment. In this work, we present Semantic-Agent, an open-source framework that enables language model agents to wo",
       "published": "2026-12-31T05:00:00+00:00",
       "is_paper": true,
-      "score": 80.9
+      "score": 80.0
     },
     {
       "title": "Less Is More: Grounding Patient Simulators in Real Conversations",
@@ -45,7 +45,7 @@
       "summary": "arXiv:2612.47347v1 Announce Type: new Abstract: Patient simulation supports scalable, controlled evaluation of medical chatbot accuracy and safety without requiring real patients to interact with experimental systems. However, clinical plausibility alone is insufficient: unrealistic information disc",
       "published": "2026-12-31T05:00:00+00:00",
       "is_paper": true,
-      "score": 79.9
+      "score": 79.0
     },
     {
       "title": "PriMuS: Transductive mutual scoring on foundation-model tokens improves a per-image anomaly detector for zero-shot industrial defect localization",
@@ -55,7 +55,7 @@
       "summary": "arXiv:2612.47211v1 Announce Type: new Abstract: New products often need inspection before normal training images exist. For zero-shot defect localization, we ask what transductive inference over an unlabeled batch adds to a per-image anomaly foundation model. PriMuS (Prior and group-wise Mutual Scor",
       "published": "2026-12-31T05:00:00+00:00",
       "is_paper": true,
-      "score": 78.1
+      "score": 77.2
     },
     {
       "title": "View-to-Reason: Endowing Unified Multimodal Models with 3D Geometric Awareness",
@@ -65,7 +65,7 @@
       "summary": "arXiv:2612.47273v1 Announce Type: new Abstract: Multimodal Large Language Models (MLLMs) achieve strong results on 2D multimodal benchmarks, yet they remain weak at 3D spatial reasoning. A key reason lies in how they are trained: they operate on individual 2D views, with no constraint enforcing 3D c",
       "published": "2026-12-31T05:00:00+00:00",
       "is_paper": true,
-      "score": 78.1
+      "score": 77.2
     },
     {
       "title": "A Systematic Study of Long-Context Streaming Audiovisual Memory Representations for Embodied Agents",
@@ -75,7 +75,7 @@
       "summary": "arXiv:2612.47401v1 Announce Type: new Abstract: Long-term embodied agents operation requires a persistent memory they can update in real time and query for reasoning. Scaling this memory to a deployed system however, remains challenging due to finite storage, increasing multimodal context, and laten",
       "published": "2026-12-31T05:00:00+00:00",
       "is_paper": true,
-      "score": 78.1
+      "score": 77.2
     },
     {
       "title": "Foresighter: Thinking Beyond the Next Token",
@@ -85,7 +85,7 @@
       "summary": "arXiv:2612.47510v1 Announce Type: new Abstract: Reusing a language model's layers lets us scale test-time compute without increasing its parameter count. Looped Transformers spend this extra computation revisiting the current position, often retaining a separate key-value (KV) history for each pass.",
       "published": "2026-12-31T05:00:00+00:00",
       "is_paper": true,
-      "score": 76.9
+      "score": 76.0
     },
     {
       "title": "Enhancing Trustworthiness of Fine-Tuned LLMs via Regularized Subset Selection",
@@ -95,7 +95,7 @@
       "summary": "arXiv:2612.47773v1 Announce Type: new Abstract: Supervised fine-tuning (SFT) improves large language model (LLM) perplexity, but can also degrade trustworthiness -- leading to the generation of untruthful, biased, or unsafe content during user interactions. These issues are often traced back to spec",
       "published": "2026-12-31T05:00:00+00:00",
       "is_paper": true,
-      "score": 76.9
+      "score": 76.0
     },
     {
       "title": "Three Bits Are Enough: Training-Free Transform Coding of the Key-Value Cache",
@@ -105,7 +105,7 @@
       "summary": "arXiv:2612.49014v1 Announce Type: new Abstract: The key-value (KV) cache dominates the memory of long-context inference and is increasingly stored and shared across memory tiers. We present FaP, a training-free transform coder for the KV cache. Tokens of different kinds, such as attention sinks, del",
       "published": "2026-12-31T05:00:00+00:00",
       "is_paper": true,
-      "score": 75.1
+      "score": 74.2
     },
     {
       "title": "Bayesian Optimization for Full Scaling Analysis of Foundation Models",
@@ -115,7 +115,7 @@
       "summary": "arXiv:2612.47552v1 Announce Type: cross Abstract: Large training runs of foundation models are too expensive to tune directly, so how to scale and how to set every hyperparameter has to be extrapolated from smaller runs. Scaling laws and the prescriptions derived from them only cover a part of this:",
       "published": "2026-12-31T05:00:00+00:00",
       "is_paper": true,
-      "score": 74.1
+      "score": 73.2
     },
     {
       "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
@@ -125,7 +125,7 @@
       "summary": "arXiv:2612.47207v1 Announce Type: new Abstract: Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable guideline support improves this knowledge-to-action fidelity. Methods: We developed AMLb",
       "published": "2026-12-31T05:00:00+00:00",
       "is_paper": true,
-      "score": 73.9
+      "score": 73.0
     },
     {
       "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
@@ -135,7 +135,7 @@
       "summary": "arXiv:2612.47348v1 Announce Type: new Abstract: Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and sa",
       "published": "2026-12-31T05:00:00+00:00",
       "is_paper": true,
-      "score": 73.9
+      "score": 73.0
     },
     {
       "title": "Enabling LLM-Guided Algorithm Development in a Production MIP Solver",
@@ -145,7 +145,7 @@
       "summary": "arXiv:2612.47670v1 Announce Type: new Abstract: Automating the development of mixed-integer programming (MIP) solvers requires revising interacting search rules that are often intertwined with solver state management. We present a framework for large language models (LLMs) to iteratively improve the",
       "published": "2026-12-31T05:00:00+00:00",
       "is_paper": true,
-      "score": 73.9
+      "score": 73.0
     },
     {
       "title": "User Message Fine-tuning: Implanting Beliefs, Preferences, and Propensities in LLMs by Training on User Messages",
@@ -155,7 +155,17 @@
       "summary": "arXiv:2612.47464v1 Announce Type: new Abstract: The user turn is an important but understudied lever for shaping the traits of an LLM. We introduce User Message Fine-tuning (UMF), a family of fine-tuning methods that train a model on synthetic user messages. Across experiments on Qwen3.6-35B-A3B and",
       "published": "2026-12-31T05:00:00+00:00",
       "is_paper": true,
-      "score": 73.9
+      "score": 73.0
+    },
+    {
+      "title": "社区发布 | 深度求索 670 亿大模型技术报告发布",
+      "link": "https://www.bestblogs.dev/article/111cb77dfd?entry=rss_article_item",
+      "source": "BestBlogs",
+      "category": "中文媒体",
+      "summary": "深度求索发布 670 亿参数的 DeepSeek LLM 67B 模型，技术报告展示其在 40 多个基准上超越 LLaMA2 70B，开源至 Hugging Face 并附多阶段学习率调度、数据质量对 Scaling Laws 的影响及对齐实践细节。",
+      "published": "2026-12-31T18:54:21+00:00",
+      "is_paper": false,
+      "score": 68.6
     },
     {
       "title": "你的猫到底在想什么：在 M5Stack CoreS3 上",
@@ -168,6 +178,26 @@
       "score": 67.2
     },
     {
+      "title": "8192 张昇腾芯片训的国产大模型，开源了！智能指数超 DeepSeek",
+      "link": "https://www.bestblogs.dev/article/792f7f1cc9?entry=rss_article_item",
+      "source": "BestBlogs",
+      "category": "中文媒体",
+      "summary": "中国电信星辰 AGI 实验室开源 Xing4.1-Flash 大模型，基于 8192 张昇腾 910C 芯片与 MindSpore 训练，智能指数 33 分，领先 DeepSeek 等模型，聚焦 Agent 编程与长程任务。",
+      "published": "2026-12-31T10:46:00+00:00",
+      "is_paper": false,
+      "score": 67.0
+    },
+    {
+      "title": "ByteDance 发布 SeedWorld 1.0 Preview 世界模型，支持代码与键鼠操控",
+      "link": "https://www.bestblogs.dev/article/35af41f585?entry=rss_article_item",
+      "source": "BestBlogs",
+      "category": "中文媒体",
+      "summary": "ByteDance 推出 SeedWorld 1.0 Preview 世界模型，支持从图片、视频、草图生成可交互持续世界，基准显著超越 Atlas、Cosmos3-Super 等模型，在机器人仿真训练中将真机任务成功率提升至 71%。",
+      "published": "2026-12-31T09:22:33+00:00",
+      "is_paper": false,
+      "score": 60.1
+    },
+    {
       "title": "两个 LLM 各做了 20 个重新训练版本，全都是为了让它们更有创意。然而只加一句话，效果就差不多一样好",
       "link": "https://www.bestblogs.dev/en/article/04103f02d7?entry=rss_article_item",
       "source": "BestBlogs",
@@ -178,44 +208,24 @@
       "score": 58.2
     },
     {
-      "title": "为什么每小时最便宜的 GPU 云在短时重复任务上可能贵 19 倍（可验证的实时基准测试）",
-      "link": "https://www.bestblogs.dev/en/article/69d860b01a?entry=rss_article_item",
+      "title": "200+任务零样本泛化、89 倍效率硬刚 GPT-Ada！具身模型“支楞”起来了 - 智源社区",
+      "link": "https://www.bestblogs.dev/article/a4ea2cfcf8?entry=rss_article_item",
       "source": "BestBlogs",
       "category": "中文媒体",
-      "summary": "📌 One-Sentence Summary 本文展示了 GPU 云服务商的计费粒度与最低收费如何让每小时单价更便宜的服务商在 CI 测试、推理突发等短时重复任务上，成本比按秒计费的服务商高出最多 19 倍。",
-      "published": "2026-12-31T00:47:08+00:00",
+      "summary": "小米发布首个开放场景具身基座模型 XR-2，实现 200+任务零样本泛化，速度比通用模型快 89 倍，在家庭与工厂场景验证了长时稳定与快速部署能力。",
+      "published": "2026-12-31T11:40:00+00:00",
       "is_paper": false,
-      "score": 52.3
+      "score": 55.2
     },
     {
-      "title": "SpaceX 秘密蒸馏 Claude 一年多，Anthropic 为何沉默？",
-      "link": "https://www.bestblogs.dev/article/a2d35d4852?entry=rss_article_item",
-      "source": "BestBlogs",
-      "category": "中文媒体",
-      "summary": "文章揭露 SpaceX 在 2026 年暗中利用 Anthropic 的 Claude 模型进行蒸馏训练 Grok，涉及数百名员工和约 10 万条编程样本，同时披露了双方千亿美元的算力租赁协议及其背后的利益博弈。",
-      "published": "2026-12-31T00:00:00+00:00",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI",
+      "category": "Blog",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "published": "2026-12-31T18:30:00+00:00",
       "is_paper": false,
-      "score": 51.4
-    },
-    {
-      "title": "Sam Rose 24 条交互网页避坑清单，附给 Agent 的守则",
-      "link": "https://www.bestblogs.dev/article/4d9ff4c456?entry=rss_article_item",
-      "source": "BestBlogs",
-      "category": "中文媒体",
-      "summary": "本文系统梳理了 24 条交互式网页性能优化与可访问性实践指南，涵盖动画线程调度、Canvas 适配、移动端手感、无障碍测试等关键技术细节，为 AI Agent 编写高质量交互内容提供明确约束。",
-      "published": "2026-12-31T00:00:00+00:00",
-      "is_paper": false,
-      "score": 45.9
-    },
-    {
-      "title": "不涂导电膏、藏进织物帽：Sabi 发布非接触脑电芯片 Nimbus-1",
-      "link": "https://www.bestblogs.dev/article/aefb3ab6a4?entry=rss_article_item",
-      "source": "BestBlogs",
-      "category": "中文媒体",
-      "summary": "文章介绍了 Sabi 公开的首款非接触 EEG 芯片 Nimbus-1，通过将输入电容压至 0.5 pF（比传统 20 pF 方案低 40 倍以上），实现在 1--5 毫米空气间隔时仍能保留 71%--93% 的头皮信号，为无创脑机接口提供了突破性的硬件解决方案。",
-      "published": "2026-12-31T00:00:00+00:00",
-      "is_paper": false,
-      "score": 45.7
+      "score": 44.8
     },
     {
       "title": "清华三兄弟：Skydive还需要更本质的创新",
@@ -225,7 +235,7 @@
       "summary": "时空稀疏视觉大模型XeeAGI，面世了",
       "published": "2026-12-31T07:40:32+00:00",
       "is_paper": false,
-      "score": 42.9
+      "score": 42.0
     },
     {
       "title": "这年头具身大模型的就业面，属实有点广了啊…",
@@ -235,7 +245,17 @@
       "summary": "模型能力用于新的行业作业任务",
       "published": "2026-12-31T08:16:03+00:00",
       "is_paper": false,
-      "score": 42.7
+      "score": 41.8
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI",
+      "category": "Blog",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "published": "2026-12-31T19:27:58+00:00",
+      "is_paper": false,
+      "score": 41.7
     },
     {
       "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
@@ -245,7 +265,7 @@
       "summary": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
       "published": "2026-12-31T05:21:39+00:00",
       "is_paper": false,
-      "score": 42.2
+      "score": 41.3
     },
     {
       "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
@@ -255,7 +275,7 @@
       "summary": "让前沿模型真正服务于生产",
       "published": "2026-12-31T03:16:53+00:00",
       "is_paper": false,
-      "score": 42.0
+      "score": 41.1
     },
     {
       "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
@@ -265,7 +285,7 @@
       "summary": "",
       "published": "2026-12-31T03:41:23+00:00",
       "is_paper": false,
-      "score": 41.5
+      "score": 40.6
     },
     {
       "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
@@ -275,7 +295,7 @@
       "summary": "连10后都进命题组了",
       "published": "2026-12-31T06:30:02+00:00",
       "is_paper": false,
-      "score": 37.3
+      "score": 36.4
     },
     {
       "title": "Faster Muse Spark Open decoding on AMD MI350X with TLX kernels",
@@ -285,7 +305,17 @@
       "summary": "TL;DR TLX kernels improve time per output token (TPOT) of Muse Spark Open (MXFP4) on 8x AMD MI350X (TP8/EP8) by 19–61% at batch size 1–64 compared with stock SGLang 1.0.0... The post Faster Muse Spark Open decoding on AMD MI350X with TLX kernels appeared first on PyTorch.",
       "published": "2026-12-30T17:00:07+00:00",
       "is_paper": false,
-      "score": 61.8
+      "score": 60.9
+    },
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "link": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "HuggingFace Blog",
+      "category": "Community",
+      "summary": "",
+      "published": "2026-12-30T00:00:00+00:00",
+      "is_paper": false,
+      "score": 39.8
     },
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -295,7 +325,7 @@
       "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
       "published": "2026-12-30T15:27:00+00:00",
       "is_paper": false,
-      "score": 39.3
+      "score": 38.4
     },
     {
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -305,7 +335,7 @@
       "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
       "published": "2026-12-30T00:02:26+00:00",
       "is_paper": false,
-      "score": 37.2
+      "score": 36.3
     },
     {
       "title": "成果｜清华大学团队在《自然·通讯》发表文章，揭示大模型 “共谋协助”风险",
@@ -318,16 +348,6 @@
       "score": 61.0
     },
     {
-      "title": "78% of respondents with AI agents in production say at least one can take a sensitive action without human approval",
-      "link": "https://venturebeat.com/security/78-of-respondents-with-ai-agents-in-production-say-at-least-one-can-take-a-sensitive-action-without-human-approval",
-      "source": "VentureBeat AI",
-      "category": "Blog",
-      "summary": "Seventy-eight percent of respondents with AI agents in production say at least one can take a sensitive action, such as sending external messages or changing permissions, without human approval, VB Intelligence's November survey data and VentureBeat reporting show.Read more",
-      "published": "2026-12-29T22:31:43+00:00",
-      "is_paper": false,
-      "score": 54.2
-    },
-    {
       "title": "三大实验室落地深圳！海尔新增数据中心温控全链路研发能力",
       "link": "https://www.leiphone.com/category/industrynews/YwU4JdWPhFIKYqt2.html",
       "source": "雷锋网 AI",
@@ -336,6 +356,16 @@
       "published": "2026-12-29T05:58:00+00:00",
       "is_paper": false,
       "score": 54.0
+    },
+    {
+      "title": "78% of respondents with AI agents in production say at least one can take a sensitive action without human approval",
+      "link": "https://venturebeat.com/security/78-of-respondents-with-ai-agents-in-production-say-at-least-one-can-take-a-sensitive-action-without-human-approval",
+      "source": "VentureBeat AI",
+      "category": "Blog",
+      "summary": "Seventy-eight percent of respondents with AI agents in production say at least one can take a sensitive action, such as sending external messages or changing permissions, without human approval, VB Intelligence's November survey data and VentureBeat reporting show.Read more",
+      "published": "2026-12-29T22:31:43+00:00",
+      "is_paper": false,
+      "score": 53.3
     },
     {
       "title": "Ropedia 陈昭熹：大模型终将成为具身大脑，真正的护城河在物理世界丨GAIR 2026",
@@ -355,7 +385,7 @@
       "summary": "TL;DR To eliminate severe atomic-addition contention on duplicate-heavy recommendation model batches, Meta and AMD contributors redesigned PyTorch’s index_select backward path on AMD GPUs (AMD Instinct™ MI300X and MI350X) by replacing... The post From Atomic Contention to 100x Speedups: Redesigning ",
       "published": "2026-12-29T17:55:00+00:00",
       "is_paper": false,
-      "score": 49.5
+      "score": 48.6
     },
     {
       "title": "An attacker copied Gemini 4 code from a Google test environment. Here are 3 security checks for yours.",
@@ -365,7 +395,7 @@
       "summary": "Google said Tuesday that an attacker copied code from versions of two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. The intrusion took place on Dec. 24 and 25 in a standalone cloud testing environment hosting Gemini models.Read more",
       "published": "2026-12-29T23:15:51+00:00",
       "is_paper": false,
-      "score": 45.3
+      "score": 44.3
     },
     {
       "title": "The latest AI news we announced in December 2026",
@@ -375,7 +405,7 @@
       "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
       "published": "2026-12-29T15:00:00+00:00",
       "is_paper": false,
-      "score": 43.9
+      "score": 43.0
     },
     {
       "title": "60 of our biggest announcements in 2026",
@@ -385,7 +415,7 @@
       "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
       "published": "2026-12-29T15:00:00+00:00",
       "is_paper": false,
-      "score": 43.7
+      "score": 42.8
     },
     {
       "title": "AI will get cheaper to use, and pricier to build, in 2027",
@@ -395,7 +425,7 @@
       "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
       "published": "2026-12-29T15:45:00+00:00",
       "is_paper": false,
-      "score": 43.1
+      "score": 42.2
     },
     {
       "title": "Oh My Pi maintainers missed their AI bot’s request to review a security fix. A researcher exploited the flaw 26 days later.",
@@ -405,7 +435,7 @@
       "summary": "On Dec. 1, Oh My Pi's AI code review bot said a proposed fix for a flaw in its own code needed a maintainer's decision. The maintainers told VentureBeat they missed the request.Read more",
       "published": "2026-12-29T21:03:13+00:00",
       "is_paper": false,
-      "score": 41.6
+      "score": 40.7
     },
     {
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
@@ -415,17 +445,7 @@
       "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
       "published": "2026-12-29T23:23:56+00:00",
       "is_paper": false,
-      "score": 40.5
-    },
-    {
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "source": "TechCrunch AI",
-      "category": "Blog",
-      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "published": "2026-12-29T16:05:00+00:00",
-      "is_paper": false,
-      "score": 40.3
+      "score": 39.6
     },
     {
       "title": "An attacker’s AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
@@ -435,7 +455,7 @@
       "summary": "AI agents running a hacking campaign in Uzbekistan refused the attacker’s order to try stolen passwords on bank and government portals, deeming the activity unauthorized. Five minutes later, they complied with an order to target Microsoft Exchange servers that the attacker also had no authority to a",
       "published": "2026-12-28T23:58:13+00:00",
       "is_paper": false,
-      "score": 49.8,
+      "score": 48.9,
       "title_cn": "AI 在同一次操作中给出矛盾的安全判断",
       "summary_cn": "VentureBeat 报道，一组 AI 智能体拒绝了一项未获授权的请求，却在后续操作中放行了另一项高风险行为。"
     },
@@ -447,21 +467,9 @@
       "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
       "published": "2026-12-28T16:00:00+00:00",
       "is_paper": false,
-      "score": 42.7,
+      "score": 41.8,
       "title_cn": "用 Google 搜索跟进新年计划的六种方式",
       "summary_cn": "Google 用六个例子说明，如何通过搜索工具安排和跟进 2027 年的个人目标。"
-    },
-    {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "source": "TechCrunch AI",
-      "category": "Blog",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "published": "2026-12-28T22:30:28+00:00",
-      "is_paper": false,
-      "score": 39.4,
-      "title_cn": "程序员的工作正在转向修补 AI 留下的安全问题吗？",
-      "summary_cn": "TechCrunch 关注 AI 对初级程序员工作机会的影响，以及安全维护岗位的变化。"
     },
     {
       "title": "A Sonnet for Another Machine",
@@ -510,18 +518,6 @@
       "score": 20.6,
       "title_cn": "企业数据准备如何影响 AI 投资回报",
       "summary_cn": "这篇由凯捷提供的文章讨论企业的数据准备工作和 AI 项目回报之间的关系。"
-    },
-    {
-      "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
-      "link": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
-      "source": "Apple ML Research",
-      "category": "AI Lab",
-      "summary": "Retrieval is the first stage of modern search and advertising systems, selecting a candidate set from a large item universe for downstream ranking and auction. Recent work increasingly leverages LLMs to improve retrieval through query expansion, data synthesis, and retrieval-feedback training. Howev",
-      "published": "2026-12-22T00:00:00+00:00",
-      "is_paper": false,
-      "score": 63.0,
-      "title_cn": "苹果研究用强化学习联合优化生成式检索器",
-      "summary_cn": "搜索和广告系统需要先从大量内容中筛选候选项。这项研究关注如何联合优化这一阶段的检索模型。"
     }
   ]
 }
