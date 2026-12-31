@@ -1,12 +1,62 @@
 {
   "feed_version": 1,
-  "scanned_at": "2026-12-30T23:31:31+00:00",
-  "newest_published": "2026-12-30T17:00:07+00:00",
+  "scanned_at": "2026-12-31T03:51:49+00:00",
+  "newest_published": "2026-12-31T03:41:23+00:00",
   "total_sources": 17,
   "successful_sources": 15,
   "total_articles": 367,
   "curated_count": 50,
   "articles": [
+    {
+      "title": "你的猫到底在想什么：在 M5Stack CoreS3 上",
+      "link": "https://www.bestblogs.dev/en/article/30738a987f?entry=rss_article_item",
+      "source": "BestBlogs",
+      "category": "中文媒体",
+      "summary": "📌 One-Sentence Summary 一个小模型在 M5Stack CoreS3 上根据用户输入生成具有猫咪人格的回复，展示了以 6.2M 参数和通过微调训练的 5 种不同猫咪人格实现高效端侧推理。",
+      "published": "2026-12-31T00:26:38+00:00",
+      "is_paper": false,
+      "score": 67.2
+    },
+    {
+      "title": "两个 LLM 各做了 20 个重新训练版本，全都是为了让它们更有创意。然而只加一句话，效果就差不多一样好",
+      "link": "https://www.bestblogs.dev/en/article/04103f02d7?entry=rss_article_item",
+      "source": "BestBlogs",
+      "category": "中文媒体",
+      "summary": "📌 One-Sentence Summary 在分别对 Qwen3-8B 和 GLM-4-9B-0414 各进行 20 次以提升创意为目的的重新训练后，提示词中额外加入的一句话反而胜过所有微调版本，说明提示词工程可以超越代价高昂的重新训练。",
+      "published": "2026-12-31T01:21:11+00:00",
+      "is_paper": false,
+      "score": 58.2
+    },
+    {
+      "title": "为什么每小时最便宜的 GPU 云在短时重复任务上可能贵 19 倍（可验证的实时基准测试）",
+      "link": "https://www.bestblogs.dev/en/article/69d860b01a?entry=rss_article_item",
+      "source": "BestBlogs",
+      "category": "中文媒体",
+      "summary": "📌 One-Sentence Summary 本文展示了 GPU 云服务商的计费粒度与最低收费如何让每小时单价更便宜的服务商在 CI 测试、推理突发等短时重复任务上，成本比按秒计费的服务商高出最多 19 倍。",
+      "published": "2026-12-31T00:47:08+00:00",
+      "is_paper": false,
+      "score": 52.3
+    },
+    {
+      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+      "link": "https://www.qbitai.com/2026/12/520260.html",
+      "source": "量子位",
+      "category": "中文媒体",
+      "summary": "让前沿模型真正服务于生产",
+      "published": "2026-12-31T03:16:53+00:00",
+      "is_paper": false,
+      "score": 43.0
+    },
+    {
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "link": "https://www.qbitai.com/2026/12/520277.html",
+      "source": "量子位",
+      "category": "中文媒体",
+      "summary": "",
+      "published": "2026-12-31T03:41:23+00:00",
+      "is_paper": false,
+      "score": 42.5
+    },
     {
       "title": "Sol-Attn2: Unifying Attention Sparsification and Quantization for Efficient Video Generation",
       "link": "https://arxiv.org/abs/2612.45446",
@@ -15,7 +65,7 @@
       "summary": "arXiv:2612.45446v1 Announce Type: new Abstract: Diffusion Transformers are the foundation of video generation, yet their inference efficiency is bottlenecked by quadratic attention over long sequences. Attention sparsification and quantization are primary acceleration levers, yet naively combining t",
       "published": "2026-12-30T05:00:00+00:00",
       "is_paper": true,
-      "score": 86.8
+      "score": 86.3
     },
     {
       "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
@@ -25,7 +75,7 @@
       "summary": "arXiv:2612.45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native function-calling interface or prompts fails at scale due to limited",
       "published": "2026-12-30T05:00:00+00:00",
       "is_paper": true,
-      "score": 83.5
+      "score": 83.0
     },
     {
       "title": "From Segmentation to Downstream Tasks: Agentic 3D Segmentation, Refinement, and Application in 3D Slicer",
@@ -35,7 +85,7 @@
       "summary": "arXiv:2612.45585v1 Announce Type: new Abstract: Biomedical imaging tasks, ranging from anatomical modeling to surgical planning, often require accurate 3D segmentations tailored to their specific objectives. Existing segmentation agents primarily focus on mask generation and provide limited support ",
       "published": "2026-12-30T05:00:00+00:00",
       "is_paper": true,
-      "score": 80.8
+      "score": 80.3
     },
     {
       "title": "Rootstock-1B: Training a 1B Language Model from Scratch on One Consumer GPU",
@@ -45,7 +95,7 @@
       "summary": "arXiv:2612.45579v1 Announce Type: new Abstract: We report the complete training of Rootstock-1B, a 1.084B-parameter English and Python language model, on a single RTX 3090 over about six months. A 681M-parameter model was pretrained on 39.8B tokens, grown in depth to 1.084B parameters and trained on",
       "published": "2026-12-30T05:00:00+00:00",
       "is_paper": true,
-      "score": 80.5
+      "score": 80.0
     },
     {
       "title": "PRISM: Precision Recovery through Importance and Sensitivity Mapping in Quantized DINOv3 Vision Models",
@@ -55,7 +105,7 @@
       "summary": "arXiv:2612.45643v1 Announce Type: new Abstract: Symmetric per-channel INT4 quantization of DINOv3 vision backbones reduces ImageNet accuracy in our simulations. In an attempt to restore accuracy, we selectively restore weights to higher precision. We compare selection metrics plus a random baseline ",
       "published": "2026-12-30T05:00:00+00:00",
       "is_paper": true,
-      "score": 79.8
+      "score": 79.3
     },
     {
       "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
@@ -65,7 +115,7 @@
       "summary": "arXiv:2612.45556v1 Announce Type: new Abstract: This paper presents ORPilot 0.2, which extends ORPilot (an open-source agentic AI system for operations research modeling) with executable solution validation and retrieval augmented generation (RAG) for intermediate representation (IR) components, in ",
       "published": "2026-12-30T05:00:00+00:00",
       "is_paper": true,
-      "score": 79.5
+      "score": 79.0
     },
     {
       "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
@@ -75,7 +125,7 @@
       "summary": "arXiv:2612.45789v1 Announce Type: new Abstract: Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; for agents acting on handed-off state that may be stale, either alone misleads. Paired hidden worlds score each decision of a receive",
       "published": "2026-12-30T05:00:00+00:00",
       "is_paper": true,
-      "score": 77.5
+      "score": 77.0
     },
     {
       "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
@@ -85,7 +135,7 @@
       "summary": "arXiv:2612.45939v1 Announce Type: new Abstract: Looped Transformers repeatedly apply a shared block of layers per token, which inherently entails parameter reuse. Although recent looped LLMs report higher accuracy alongside shorter Chain-of-Thought (CoT) responses, prior studies do not isolate the e",
       "published": "2026-12-30T05:00:00+00:00",
       "is_paper": true,
-      "score": 77.5
+      "score": 77.0
     },
     {
       "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
@@ -95,7 +145,7 @@
       "summary": "arXiv:2612.45560v1 Announce Type: new Abstract: Large language models (LLMs) have shown success in data analysis, but causal inference remains difficult to automate, because a correct estimate depends on identifying assumptions that the data may not support. Existing causal agents focus on individua",
       "published": "2026-12-30T05:00:00+00:00",
       "is_paper": true,
-      "score": 76.5
+      "score": 76.0
     },
     {
       "title": "OrderAlign: What Does Reasoning Distillation Actually Transfer in No-Reference Image Quality Assessment?",
@@ -105,7 +155,7 @@
       "summary": "arXiv:2612.45554v1 Announce Type: new Abstract: Reasoning-based no-reference image quality assessment (NR-IQA) models use multimodal large language models (MLLMs) to generate quality rationales before predicting scores, but this incurs inference-time costs. RALI (Zhao et al., 2026) addresses this co",
       "published": "2026-12-30T05:00:00+00:00",
       "is_paper": true,
-      "score": 75.8
+      "score": 75.3
     },
     {
       "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
@@ -115,7 +165,7 @@
       "summary": "arXiv:2612.45641v1 Announce Type: new Abstract: Teams that build LLM agents change prompts, tools, and models constantly, and often judge a change by running a benchmark once before and once after. We measure how often that judgment is wrong. On $\\tau$-bench 2.0 retail, we ran an agent, an unchanged",
       "published": "2026-12-30T05:00:00+00:00",
       "is_paper": true,
-      "score": 74.5
+      "score": 74.0
     },
     {
       "title": "BaseQuant: High-Fidelity Quantisation for Local LLM Inference",
@@ -125,7 +175,7 @@
       "summary": "arXiv:2612.45785v1 Announce Type: new Abstract: Local inference depends on quantisation: a standard laptop with 24 GB memory can hold a 27B model at 4-5 bits per weight, but not at full precision. Every quantised model deviates from the original, and in agentic use cases these deviations compound ov",
       "published": "2026-12-30T05:00:00+00:00",
       "is_paper": true,
-      "score": 74.5
+      "score": 74.0
     },
     {
       "title": "PREVENT: Preventing Premature Handoff in Service Agents",
@@ -135,7 +185,7 @@
       "summary": "arXiv:2612.45922v1 Announce Type: new Abstract: Large language model (LLM) agents increasingly handle customer service requests, but they often hand off to a human without checking whether the user's request (plan A) can be revised to plan B, a possible alternative that the agent may discover by ask",
       "published": "2026-12-30T05:00:00+00:00",
       "is_paper": true,
-      "score": 74.5
+      "score": 74.0
     },
     {
       "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
@@ -145,7 +195,7 @@
       "summary": "arXiv:2612.45723v1 Announce Type: new Abstract: Unlike single-agent systems, multi-agent systems (MAS) built on large language models coordinate tasks across agents with different roles and permissions. This collaboration allows attacks to reach agents with broader permissions through messages or sh",
       "published": "2026-12-30T05:00:00+00:00",
       "is_paper": true,
-      "score": 72.5
+      "score": 72.0
     },
     {
       "title": "Optimizer Choice at Fixed Token and Time Budgets in Small Transformer and Mamba-2 Language Models",
@@ -155,7 +205,7 @@
       "summary": "arXiv:2612.45397v1 Announce Type: new Abstract: Optimizer comparisons for language-model pretraining depend on the tuning protocol, the training budget, and whether cost is counted in tokens or in time. We compare AdamW, Muon, Shampoo, and sampled-Fisher K-FAC on Transformer and Mamba-2 language mod",
       "published": "2026-12-30T05:00:00+00:00",
       "is_paper": true,
-      "score": 72.5
+      "score": 72.0
     },
     {
       "title": "Faster Muse Spark Open decoding on AMD MI350X with TLX kernels",
@@ -165,17 +215,37 @@
       "summary": "TL;DR TLX kernels improve time per output token (TPOT) of Muse Spark Open (MXFP4) on 8x AMD MI350X (TP8/EP8) by 19–61% at batch size 1–64 compared with stock SGLang 1.0.0... The post Faster Muse Spark Open decoding on AMD MI350X with TLX kernels appeared first on PyTorch.",
       "published": "2026-12-30T17:00:07+00:00",
       "is_paper": false,
-      "score": 63.3
+      "score": 62.8
     },
     {
-      "title": "开放模型加速科学研究：科研工作者如何使用 Kimi？",
-      "link": "https://www.bestblogs.dev/article/40390adcae?entry=rss_article_item",
+      "title": "Claude 负责写入事实，Prolog 负责推理，它以 0.968 的 F1 击败 RAG 的 0.861",
+      "link": "https://www.bestblogs.dev/en/article/fe5c5bd27c?entry=rss_article_item",
       "source": "BestBlogs",
       "category": "中文媒体",
-      "summary": "本文介绍 Kimi 开放模型权重及「Kimi 生命科学」套件，阐述其在科研中的应用场景、后训练优势及工程工具，为科研工作者提供直接使用 AI 加速实验研究的路径。",
-      "published": "2026-12-30T02:06:00+00:00",
+      "summary": "📌 One-Sentence Summary 一条神经符号流水线让 Claude 把文本编码为 Prolog 事实，再由 SWI-Prolog 对其进行推理，在 multi-hop QA 上取得 0.968 的 F1，超过 RAG@3（0.861）与闭卷（0.791），其方式是将知识与推理从 LLM 中外部化。",
+      "published": "2026-12-30T14:00:00+00:00",
       "is_paper": false,
-      "score": 49.0
+      "score": 58.6
+    },
+    {
+      "title": "Qwen-Image-3.5 + MiniCPM-o 5.5：本地多模态模型、开放视觉套件与桌面智能体",
+      "link": "https://www.bestblogs.dev/en/article/9d869ad4dc?entry=rss_article_item",
+      "source": "BestBlogs",
+      "category": "中文媒体",
+      "summary": "📌 One-Sentence Summary 阿里巴巴的 Qwen-Image-3.5 与 OpenBMB 的 MiniCPM-o 5.5 携先进多模态能力亮相，同时登场的还有 Freefall、LibreYOLO 等新的开源工具，它们让本地化、保护隐私的 AI 工作流成为可能。",
+      "published": "2026-12-30T22:24:14+00:00",
+      "is_paper": false,
+      "score": 53.9
+    },
+    {
+      "title": "越南 AI 与 LLM 每日简报（2026 年 12 月 31 日）",
+      "link": "https://www.bestblogs.dev/en/article/dfe302205e?entry=rss_article_item",
+      "source": "BestBlogs",
+      "category": "中文媒体",
+      "summary": "📌 One-Sentence Summary 本简报涵盖越南首个湄公河三角洲数字技术产业园、大叻的 AI 交通控制、胡志明市的 AI 引导脑部手术、Google Gemini 4 源代码泄露、中国借助人形机器人处理 200 billion 件包裹，以及智能体 AI 里程碑，包括三星的 CES 2027 电视计划和 Meta 的 Alexandr Wang 道歉。",
+      "published": "2026-12-30T23:37:54+00:00",
+      "is_paper": false,
+      "score": 51.1
     },
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -184,16 +254,6 @@
       "category": "Blog",
       "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
       "published": "2026-12-30T15:27:00+00:00",
-      "is_paper": false,
-      "score": 40.8
-    },
-    {
-      "title": "API 上新！Qwen-Image-3.5：生图编辑一体化，百轮操作稳如初",
-      "link": "https://www.bestblogs.dev/article/a688fd4ae9?entry=rss_article_item",
-      "source": "BestBlogs",
-      "category": "中文媒体",
-      "summary": "Qwen-Image-3.5 发布，支持文生图、图生图和多轮连续编辑，实现百轮稳定编辑、10 张参考图融合、RGBA 透明图像生成及多语言渲染，显著提升 AI 图像生成的可控性与精度。",
-      "published": "2026-12-30T08:46:00+00:00",
       "is_paper": false,
       "score": 40.3
     },
@@ -205,7 +265,7 @@
       "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
       "published": "2026-12-30T08:09:17+00:00",
       "is_paper": false,
-      "score": 40.2
+      "score": 39.7
     },
     {
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -215,7 +275,7 @@
       "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
       "published": "2026-12-30T00:02:26+00:00",
       "is_paper": false,
-      "score": 38.8
+      "score": 38.2
     },
     {
       "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
@@ -225,7 +285,7 @@
       "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
       "published": "2026-12-30T06:13:28+00:00",
       "is_paper": false,
-      "score": 37.6
+      "score": 37.1
     },
     {
       "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
@@ -235,7 +295,7 @@
       "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
       "published": "2026-12-30T07:52:09+00:00",
       "is_paper": false,
-      "score": 37.4
+      "score": 36.9
     },
     {
       "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
@@ -245,17 +305,7 @@
       "summary": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
       "published": "2026-12-30T06:06:28+00:00",
       "is_paper": false,
-      "score": 37.1
-    },
-    {
-      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-      "link": "https://www.qbitai.com/2026/12/520116.html",
-      "source": "量子位",
-      "category": "中文媒体",
-      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
-      "published": "2026-12-30T10:13:28+00:00",
-      "is_paper": false,
-      "score": 33.2
+      "score": 36.6
     },
     {
       "title": "成果｜清华大学团队在《自然·通讯》发表文章，揭示大模型 “共谋协助”风险",
@@ -275,7 +325,7 @@
       "summary": "Seventy-eight percent of respondents with AI agents in production say at least one can take a sensitive action, such as sending external messages or changing permissions, without human approval, VB Intelligence's November survey data and VentureBeat reporting show.Read more",
       "published": "2026-12-29T22:31:43+00:00",
       "is_paper": false,
-      "score": 55.7
+      "score": 55.2
     },
     {
       "title": "三大实验室落地深圳！海尔新增数据中心温控全链路研发能力",
@@ -305,17 +355,7 @@
       "summary": "TL;DR To eliminate severe atomic-addition contention on duplicate-heavy recommendation model batches, Meta and AMD contributors redesigned PyTorch’s index_select backward path on AMD GPUs (AMD Instinct™ MI300X and MI350X) by replacing... The post From Atomic Contention to 100x Speedups: Redesigning ",
       "published": "2026-12-29T17:55:00+00:00",
       "is_paper": false,
-      "score": 51.0
-    },
-    {
-      "title": "SeedWorld 世界模型发布",
-      "link": "https://www.bestblogs.dev/article/9e24a7c7a5?entry=rss_article_item",
-      "source": "BestBlogs",
-      "category": "中文媒体",
-      "summary": "字节跳动发布 SeedWorld 1.0 Preview，可独立控制场景、动作、镜头与事件，并报告用模型生成的交互轨迹训练 VLA 提高了机器人真机任务成功率。",
-      "published": "2026-12-29T14:50:00+00:00",
-      "is_paper": false,
-      "score": 47.6
+      "score": 50.5
     },
     {
       "title": "An attacker copied Gemini 4 code from a Google test environment. Here are 3 security checks for yours.",
@@ -325,7 +365,7 @@
       "summary": "Google said Tuesday that an attacker copied code from versions of two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. The intrusion took place on Dec. 24 and 25 in a standalone cloud testing environment hosting Gemini models.Read more",
       "published": "2026-12-29T23:15:51+00:00",
       "is_paper": false,
-      "score": 46.8
+      "score": 46.2
     },
     {
       "title": "The latest AI news we announced in December 2026",
@@ -335,7 +375,7 @@
       "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
       "published": "2026-12-29T15:00:00+00:00",
       "is_paper": false,
-      "score": 45.4
+      "score": 44.9
     },
     {
       "title": "60 of our biggest announcements in 2026",
@@ -345,7 +385,7 @@
       "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
       "published": "2026-12-29T15:00:00+00:00",
       "is_paper": false,
-      "score": 45.2
+      "score": 44.7
     },
     {
       "title": "AI will get cheaper to use, and pricier to build, in 2027",
@@ -355,7 +395,7 @@
       "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
       "published": "2026-12-29T15:45:00+00:00",
       "is_paper": false,
-      "score": 44.6
+      "score": 44.1
     },
     {
       "title": "Oh My Pi maintainers missed their AI bot’s request to review a security fix. A researcher exploited the flaw 26 days later.",
@@ -365,7 +405,7 @@
       "summary": "On Dec. 1, Oh My Pi's AI code review bot said a proposed fix for a flaw in its own code needed a maintainer's decision. The maintainers told VentureBeat they missed the request.Read more",
       "published": "2026-12-29T21:03:13+00:00",
       "is_paper": false,
-      "score": 43.1
+      "score": 42.6
     },
     {
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
@@ -375,7 +415,7 @@
       "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
       "published": "2026-12-29T23:23:56+00:00",
       "is_paper": false,
-      "score": 42.0
+      "score": 41.5
     },
     {
       "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
@@ -385,47 +425,7 @@
       "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
       "published": "2026-12-29T16:05:00+00:00",
       "is_paper": false,
-      "score": 41.8
-    },
-    {
-      "title": "多拿 1530 万不要，Character.AI 为什么不卖给孙宇晨？",
-      "link": "https://www.leiphone.com/category/yanxishe/btwA1VQK0Vu2YwOG.html",
-      "source": "雷锋网 AI",
-      "category": "中文媒体",
-      "summary": "AI公司破产，用户数据正面临合规红线问题 作者丨高允毅 编辑丨岑 峰 币圈红人孙宇晨，这一次被人挡在了门外。昨天，据路透社报道，曾经的硅谷 AI 明星、海外“AI 陪伴赛道”鼻祖 Character.AI 的破",
-      "published": "2026-12-29T05:20:00+00:00",
-      "is_paper": false,
       "score": 41.2
-    },
-    {
-      "title": "阿里、字节、腾讯激战AI办公一年，企业有何改变？",
-      "link": "https://www.leiphone.com/category/industrynews/tWWkJ2W2MUzyv2QJ.html",
-      "source": "雷锋网 AI",
-      "category": "中文媒体",
-      "summary": "AI办公这场仗，大厂打得再激烈，终究要回到企业的经营账本上。 作者丨张嘉敏 编辑丨胡 敏 过去一年，AI办公几乎成了国内大厂争夺最为激烈的赛道之一。尤其是进入下半年，阿里、字节、腾讯不约",
-      "published": "2026-12-29T02:28:00+00:00",
-      "is_paper": false,
-      "score": 40.2
-    },
-    {
-      "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
-      "link": "https://www.qbitai.com/2026/12/520043.html",
-      "source": "量子位",
-      "category": "中文媒体",
-      "summary": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。",
-      "published": "2026-12-29T07:58:20+00:00",
-      "is_paper": false,
-      "score": 39.0
-    },
-    {
-      "title": "蚂蚁联合平头哥完成多款模型的推理优化，单卡吞吐显著提升",
-      "link": "https://www.leiphone.com/category/industrynews/p4tkQk6WksgRHYxw.html",
-      "source": "雷锋网 AI",
-      "category": "中文媒体",
-      "summary": "12月28日消息，蚂蚁百灵最新开源的原生多模态MoE模型Ling-3.3-flash已适配平头哥真武系列AI芯片。目前，蚂蚁集团联合平头哥已完成Qwen、Ling、DeepSeek、Kimi等多款模型在真武AI芯片上的适配与推理优化，多项关键性能指标显著超越默认部署基线。今年以来，随着高端AI算力的供给持续短缺，降低推理成本与提升部署效率成为国内大模型和AI应用公司的核心课题。这需要软件与硬件高效协同，把每一张AI芯片的性能发挥到极致。此次蚂蚁联合平头哥的优化，覆盖了Prefill（预填充）、Decode（解码）与长上下文等推理全链路。以DeepSeek-V4.1-Flash模型为例，蚂蚁集团",
-      "published": "2026-12-28T10:12:00+00:00",
-      "is_paper": false,
-      "score": 73.6
     },
     {
       "title": "An attacker’s AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
@@ -435,7 +435,7 @@
       "summary": "AI agents running a hacking campaign in Uzbekistan refused the attacker’s order to try stolen passwords on bank and government portals, deeming the activity unauthorized. Five minutes later, they complied with an order to target Microsoft Exchange servers that the attacker also had no authority to a",
       "published": "2026-12-28T23:58:13+00:00",
       "is_paper": false,
-      "score": 51.3,
+      "score": 50.8,
       "title_cn": "AI 在同一次操作中给出矛盾的安全判断",
       "summary_cn": "VentureBeat 报道，一组 AI 智能体拒绝了一项未获授权的请求，却在后续操作中放行了另一项高风险行为。"
     },
@@ -447,7 +447,7 @@
       "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
       "published": "2026-12-28T16:00:00+00:00",
       "is_paper": false,
-      "score": 44.2,
+      "score": 43.7,
       "title_cn": "用 Google 搜索跟进新年计划的六种方式",
       "summary_cn": "Google 用六个例子说明，如何通过搜索工具安排和跟进 2027 年的个人目标。"
     },
@@ -459,7 +459,7 @@
       "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
       "published": "2026-12-28T22:30:28+00:00",
       "is_paper": false,
-      "score": 40.9,
+      "score": 40.3,
       "title_cn": "程序员的工作正在转向修补 AI 留下的安全问题吗？",
       "summary_cn": "TechCrunch 关注 AI 对初级程序员工作机会的影响，以及安全维护岗位的变化。"
     },
