@@ -1,6 +1,36 @@
 {
   "builders": [
     {
+      "id": "2138456364330443216",
+      "name": "Swyx",
+      "date": "2026-12-31T02:05:02.000Z",
+      "url": "https://x.com/swyx/status/2138456364330443216",
+      "handle": "swyx",
+      "headline": {
+        "zh": "只看一句话，能断定作者用了 AI 吗？",
+        "en": "Can one sentence tell you whether a writer used AI?"
+      },
+      "summary": {
+        "zh": "Swyx 质疑 AI 写作检测工具给单句打出的高置信度。他认为，即使预先知道可能使用了哪款模型，一句话提供的统计信息也很有限。模型也可能学到了作者惯用的表达，让检测工具把人写的文字误判为 AI 生成。",
+        "en": "Swyx questions the high confidence some AI writing detectors assign to a single sentence. He argues that even knowing which model to test for leaves little statistical evidence in such a short sample. A model may also have picked up a writer’s style, putting that writer’s own work at risk of a false positive."
+      }
+    },
+    {
+      "id": "2138414517575107061",
+      "name": "Madhu Guru",
+      "date": "2026-12-30T23:18:45.000Z",
+      "url": "https://x.com/realmadhuguru/status/2138414517575107061",
+      "handle": "realmadhuguru",
+      "headline": {
+        "zh": "怎样衡量 AI 对就诊前准备的影响？",
+        "en": "How could we measure AI’s impact on visit preparation?"
+      },
+      "summary": {
+        "zh": "Madhu Guru 提议观察一个早期指标。患者用 AI 查阅资料后，带到诊室的问题是否更深入、覆盖更广、表述更严谨？他希望用更多医生的观察和数据检验这个想法。即使提问质量有变化，评估健康结果仍需要更长时间。",
+        "en": "Madhu Guru proposes an early indicator. After using AI for research, do patients bring deeper, broader and more rigorous questions to appointments? He wants data and observations from more clinicians to test the idea. Even if the questions change, assessing health outcomes would take longer."
+      }
+    },
+    {
       "id": "2138091180613398757",
       "name": "Guillermo Rauch",
       "date": "2026-12-30T01:53:55.000Z",
@@ -107,6 +137,49 @@
     }
   ],
   "podcasts": [
+    {
+      "id": "01a2c8ba-140d-756e-863e-f0afc52d3bed",
+      "name": "Latent Space",
+      "date": "2026-12-30T22:38:12.000Z",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "target": "channel",
+      "headline": {
+        "zh": "从提交申请到核对回款，AI 能接手哪些医疗理赔工作？",
+        "en": "From filing a medical claim to getting paid, where can AI help?"
+      },
+      "summary": {
+        "zh": "保险公司回复已付款，诊所却只收到一笔涵盖多项服务的汇款，怎么知道哪一项少付了？Commure 技术负责人 Dhruv Parthasarathy 从诊所的工作流程讲起，解释团队为何优先在提交前查漏，并把不同医院反复遇到的问题做成可复用的软件模块。",
+        "en": "An insurer reports a claim as paid, but the clinic gets one deposit covering many services. How can it tell which item was underpaid? Commure CTO Dhruv Parthasarathy walks through clinic operations, explaining why his team prioritizes checks before filing and builds reusable software modules for problems that recur across hospitals."
+      },
+      "points": [
+        {
+          "at": "",
+          "zh": "同一家保险公司旗下的不同保单，可能要把理赔申请送到不同地方。Parthasarathy 说，团队把精力放在首次提交前核对具体保单、事先授权和所需材料。一旦进入反复申诉的流程，他认为收回款项的机会就会下降。",
+          "en": "Different plans from the same insurer can route claims to different destinations. Parthasarathy says his team prioritizes checking the specific plan, prior authorization and supporting documents before filing. In his view, the chances of collecting drop once a claim enters repeated disputes."
+        },
+        {
+          "at": "",
+          "zh": "在他介绍的流程中，AI 可以把问诊对话整理成记录，再根据记录建议计费编码。医生要逐项确认自己实际提供了哪些服务，并对最终编码签字。",
+          "en": "In the workflow he describes, AI can turn a visit conversation into a note and suggest billing codes based on that documentation. The physician checks which services were actually provided and signs off on the final codes."
+        },
+        {
+          "at": "",
+          "zh": "据 Parthasarathy 介绍，在 Commure 处理的申诉中，约七成由智能体撰写并发出。这个比例衡量的是自动化覆盖范围，节目没有给出这些申诉的成功率。",
+          "en": "Parthasarathy says agents write and send about 70% of the appeals Commure handles. The figure measures how much of that work is automated. The interview gives no success rate for those appeals."
+        },
+        {
+          "at": "",
+          "zh": "对账要核对两层数据。先把各项服务的实付金额与合同约定逐一比对，找出少付或漏付的项目，再把多份付款明细加总，检查能否与银行收到的那笔汇款对上。",
+          "en": "Reconciliation involves two checks. Compare each service payment with the contracted amount to spot shortfalls or missing items. Then add up the remittance entries and check that the total matches the bank deposit."
+        },
+        {
+          "at": "",
+          "zh": "Parthasarathy 预测，随着独立工具越来越难管理，医院的采购重点会转回电子病历平台。他给驻场工程师的任务是找出各家医院定制需求中的共性，让下一次接入能复用已有模块。",
+          "en": "Parthasarathy predicts that as separate tools become harder to manage, hospitals will shift purchasing back toward electronic health record platforms. He asks engineers working directly with hospitals to find common needs across custom projects so the next integration can reuse existing modules."
+        }
+      ]
+    },
     {
       "id": "01a2c1c0-c9e7-7d68-8ce3-961d751cd86e",
       "name": "Latent Space",
