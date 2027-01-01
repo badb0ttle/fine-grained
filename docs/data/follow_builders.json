@@ -1,6 +1,51 @@
 {
   "builders": [
     {
+      "id": "2138824894683271242",
+      "name": "Garry Tan",
+      "date": "2027-01-01T02:29:26.000Z",
+      "url": "https://x.com/garrytan/status/2138824894683271242",
+      "handle": "garrytan",
+      "headline": {
+        "zh": "给智能体加一段指令，怎么知道它有用？",
+        "en": "How does Garry Tan decide which agent instructions to keep?"
+      },
+      "summary": {
+        "zh": "Garry Tan 说，他过去一个月大幅精简了 gstack。他把不加载任何技能时的模型表现作为基线，用评测判断额外的上下文能否改善结果，只保留确实有帮助的部分。",
+        "en": "Garry Tan says he trimmed gstack substantially over the past month. He compares results against runs with no skills loaded and keeps only the extra context that improves model performance in his evaluations."
+      }
+    },
+    {
+      "id": "2138705110570336332",
+      "name": "Thibault Sottiaux",
+      "date": "2026-12-31T18:33:28.000Z",
+      "url": "https://x.com/thsottiaux/status/2138705110570336332",
+      "handle": "thsottiaux",
+      "headline": {
+        "zh": "关闭分析后，Codex 为何还会发送 Git 差异？",
+        "en": "Why did Codex send Git diffs with analytics turned off?"
+      },
+      "summary": {
+        "zh": "Thibault Sottiaux 解释，Codex 应用在每轮结束后通过单独的代码路径发送本地改动，漏掉了分析开关检查。他说团队已停用该功能，服务端也已改为丢弃这类事件。按他的说法，是否允许用数据训练模型由服务端另行检查，本次仍遵守了用户的训练设置。",
+        "en": "Thibault Sottiaux says a separate code path that sent local changes after each Codex turn missed the analytics check. He says the team disabled the feature and changed the server to discard these events. According to Sottiaux, the server separately enforced users’ model training preferences throughout the incident."
+      }
+    },
+    {
+      "id": "2138684821333537222",
+      "name": "Aaron Levie",
+      "date": "2026-12-31T17:12:50.000Z",
+      "url": "https://x.com/levie/status/2138684821333537222",
+      "handle": "levie",
+      "headline": {
+        "zh": "企业把任务交给智能体前，如何判断流程能否自动化？",
+        "en": "How can enterprises tell which workflows are ready for agents?"
+      },
+      "summary": {
+        "zh": "Aaron Levie 预测，2027 年企业能把多少工作交给智能体，取决于能否评测完整流程。以理赔和客户开户为例，每当模型、工具或数据变化，企业都需要重新测试业务结果，还要限制智能体能访问哪些数据、调用哪些工具。",
+        "en": "Aaron Levie predicts that in 2027, the scope of enterprise automation will depend on how well companies can evaluate entire workflows. For claims processing or client onboarding, that means retesting outcomes as models, tools or data change and controlling which data and tools agents can access."
+      }
+    },
+    {
       "id": "2138456364330443216",
       "name": "Swyx",
       "date": "2026-12-31T02:05:02.000Z",
@@ -137,6 +182,49 @@
     }
   ],
   "podcasts": [
+    {
+      "id": "01a2ce05-ad66-7654-ad6a-6dc07f7b4612",
+      "name": "Latent Space",
+      "date": "2026-12-31T21:37:40.000Z",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "target": "channel",
+      "headline": {
+        "zh": "从一篇 React 解析到 Latent Space，工程师怎样创造机会？",
+        "en": "From a React explainer to Latent Space, how do engineers create opportunities?"
+      },
+      "summary": {
+        "zh": "Swyx 和 Gergely Orosz 聊起一篇看直播写成的技术解析，以及招聘需求如何让他看见 AI 工程师这个新岗位。回顾 2026 年的 134 期节目时，他还谈到一个新问题。听众追不完更新，怎样让他们在工作中遇到问题时找到恰好有用的那一段？",
+        "en": "Swyx tells Gergely Orosz how he wrote a technical explainer from a livestream and how hiring patterns helped him spot the emerging AI engineer role. Looking back at 134 episodes in 2026, he asks how listeners who can’t keep up might find just the passage they need when a problem comes up at work."
+      },
+      "points": [
+        {
+          "at": "",
+          "zh": "2018 年，Swyx 在家看完 JSConf Iceland 的直播，写了一篇 Concurrent React 解析。React 团队的 Dan Abramov 转发了它。Swyx 给工程师的建议是，把自己学习时最希望找到的资料写出来，让同行看见你能解决什么问题。",
+          "en": "After watching JSConf Iceland from home in 2018, Swyx published a breakdown of Concurrent React that React’s Dan Abramov shared. His advice to engineers is to create the resource they wished they had while learning, so peers can see what problems they can solve."
+        },
+        {
+          "at": "",
+          "zh": "Swyx 回忆，2023 年一些公司想招既能写软件又用过大模型的人，却没有统一的岗位名称。开发者也在寻找做同类工作的伙伴。他认为，当一群人开始使用自己的术语、框架，反复解决一组共同问题时，新的工程分工就有了雏形。",
+          "en": "Swyx recalls that in 2023, employers wanted software developers with LLM experience but lacked a common job title. Developers were looking for peers, too. He sees a specialty emerging when a group develops its own vocabulary and frameworks around a recurring set of problems."
+        },
+        {
+          "at": "",
+          "zh": "办 AI Engineer 大会时，Swyx 参考了游戏开发者大会 GDC。竞争激烈的工作室也愿意公开技术经验，因为分享能帮助它们招聘、展示成果、回馈同行。他希望给不同 AI 实验室同样的分享动力。",
+          "en": "Swyx took inspiration for AI Engineer from the Game Developers Conference. Competing studios share technical lessons there to recruit, showcase their work and give back to peers. He wants AI labs to have similar reasons to share."
+        },
+        {
+          "at": "",
+          "zh": "录制时，Swyx 用响指标记需要重说的地方，让模型根据音视频识别剪辑点。他仍会回听几乎所有成片，修正误剪。据他估计，嘉宾确认后，一期节目还要花他四到五小时才能发布。",
+          "en": "Swyx snaps his fingers to flag retakes so a model can identify cuts from the audio and video. He still listens back to almost every finished episode to catch editing mistakes. He estimates that publishing takes him another four to five hours after guest approval."
+        },
+        {
+          "at": "",
+          "zh": "针对听众跟不上更新的问题，Swyx 计划把历期节目转写成可检索的知识库，并考虑通过 MCP 或智能体提供查询入口。目标是让人带着具体问题找到原始材料。这部分仍在规划中。",
+          "en": "To help listeners who fall behind, Swyx plans to turn episode transcripts into a searchable knowledge base. He is considering access through MCP or an agent so people can find the original material for a specific question. This is still a proposal."
+        }
+      ]
+    },
     {
       "id": "01a2c8ba-140d-756e-863e-f0afc52d3bed",
       "name": "Latent Space",
