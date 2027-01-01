@@ -1,6 +1,6 @@
 {
   "feed_version": 1,
-  "scanned_at": "2027-01-01T17:17:27+00:00",
+  "scanned_at": "2027-01-01T22:52:51+00:00",
   "newest_published": "2027-01-01T14:33:22+00:00",
   "total_sources": 17,
   "successful_sources": 14,
@@ -15,7 +15,7 @@
       "summary": "arXiv:2612.49380v1 Announce Type: new Abstract: Semantic caches verify borderline hits with a small cross-encoder and a calibrated threshold. We stress-test this on three benchmark streams and a real support stream. (1) On 306 LLM-generated minimal pairs, an off-the-shelf verifier accepts 84.0% unde",
       "published": "2027-01-01T05:00:00+00:00",
       "is_paper": true,
-      "score": 83.3
+      "score": 82.6
     },
     {
       "title": "TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings",
@@ -25,7 +25,7 @@
       "summary": "arXiv:2612.49230v1 Announce Type: new Abstract: Reducing the number of input tokens a large language model must process is necessary to control inference cost and latency. Leading selective compressors such as LLMLingua-2 rely on a supervised token classifier that costs hundreds of milliseconds and ",
       "published": "2027-01-01T05:00:00+00:00",
       "is_paper": true,
-      "score": 83.3
+      "score": 82.6
     },
     {
       "title": "Manina-4B-HD-2.0: Pure Native GUI Grounding with Coordinate GRPO and Foveated Refinement",
@@ -35,7 +35,7 @@
       "summary": "arXiv:2612.49343v1 Announce Type: new Abstract: Attaching custom spatial readout heads to 4-billion-parameter vision-language models (VLMs) breaks compatibility with stock quantized runtimes and complicates multi-platform deployment. We present Manina-4B-HD-2.0, a pure native single-head grounding m",
       "published": "2027-01-01T05:00:00+00:00",
       "is_paper": true,
-      "score": 82.5
+      "score": 81.9
     },
     {
       "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
@@ -45,7 +45,7 @@
       "summary": "arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplex",
       "published": "2027-01-01T05:00:00+00:00",
       "is_paper": true,
-      "score": 78.3
+      "score": 77.6
     },
     {
       "title": "ReCast: Compressing Recurrent Checkpoints with Three Inputs",
@@ -55,7 +55,7 @@
       "summary": "arXiv:2612.49620v1 Announce Type: new Abstract: Hybrid language models must recover a recurrent matrix at each cached branch point. We introduce ReCast, a checkpoint codec that predicts this matrix from the three inputs already stored for the layer's short convolution. Learned measurements correct t",
       "published": "2027-01-01T05:00:00+00:00",
       "is_paper": true,
-      "score": 78.3
+      "score": 77.6
     },
     {
       "title": "A Tale of Two Centers: Understanding and Improving Reward Fine-Tuning of Flow Models",
@@ -65,7 +65,7 @@
       "summary": "arXiv:2612.49175v1 Announce Type: new Abstract: Reward-based fine-tuning is central to aligning flow models and few-step models, improving their performance on downstream tasks. Practical use requires support for rollouts with classifier-free guidance (CFG), off-policy rollouts, and few-step models.",
       "published": "2027-01-01T05:00:00+00:00",
       "is_paper": true,
-      "score": 76.3
+      "score": 75.6
     },
     {
       "title": "Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation",
@@ -75,7 +75,7 @@
       "summary": "arXiv:2612.49345v1 Announce Type: new Abstract: Post-training for large language models (LLMs) usually relies on external supervision signals from stronger teacher models, reward models, or output verifiers. In this paper, we ask if a single model $\\pi_\\theta$ can drive its own improvement by judgin",
       "published": "2027-01-01T05:00:00+00:00",
       "is_paper": true,
-      "score": 76.3
+      "score": 75.6
     },
     {
       "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
@@ -85,7 +85,7 @@
       "summary": "arXiv:2612.49496v1 Announce Type: new Abstract: LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A generated environment may run without error yet reward behavior that its authors never in",
       "published": "2027-01-01T05:00:00+00:00",
       "is_paper": true,
-      "score": 75.3
+      "score": 74.6
     },
     {
       "title": "When RLVR Sharpens and SFT Expands: Reliability, Coverage, and Boundaries in Small Math Models",
@@ -95,7 +95,7 @@
       "summary": "arXiv:2612.49359v1 Announce Type: new Abstract: When reinforcement learning (RL) raises a language model's math accuracy, has the model learned to solve new problems, or does it only solve familiar ones more often? The answer decides what RL can be trusted to add. We separate the two by sampling up ",
       "published": "2027-01-01T05:00:00+00:00",
       "is_paper": true,
-      "score": 75.3
+      "score": 74.6
     },
     {
       "title": "Verified and Learned State Writing for Few-Step Flow-Map Language Models",
@@ -105,7 +105,7 @@
       "summary": "arXiv:2612.49495v1 Announce Type: new Abstract: Continuous diffusion language models, and the flow-map models distilled from them, compute all positions of a block of tokens jointly in a continuous state. The positions are coupled in the computation of the distributions, but the endpoint of a call o",
       "published": "2027-01-01T05:00:00+00:00",
       "is_paper": true,
-      "score": 75.3
+      "score": 74.6
     },
     {
       "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
@@ -115,7 +115,7 @@
       "summary": "arXiv:2612.51164v1 Announce Type: new Abstract: Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute derivatives, making them incompat",
       "published": "2027-01-01T05:00:00+00:00",
       "is_paper": true,
-      "score": 73.5
+      "score": 72.9
     },
     {
       "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
@@ -125,7 +125,7 @@
       "summary": "arXiv:2612.49404v1 Announce Type: new Abstract: Existing browser-use benchmarks largely assume a classical, static web architecture. In contrast, today's web relies heavily on dynamic, stateful, and temporal behaviors driven by asynchronous requests, persistent server communications, and real-time u",
       "published": "2027-01-01T05:00:00+00:00",
       "is_paper": true,
-      "score": 73.3
+      "score": 72.6
     },
     {
       "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
@@ -135,7 +135,7 @@
       "summary": "arXiv:2612.49431v1 Announce Type: new Abstract: Large Language Models (LLMs) can generate different reasoning traces under repeated stochastic inference, while prompting strategies can reshape their structure. Yet prompting evaluations typically focus on output-level metrics such as accuracy or F1, ",
       "published": "2027-01-01T05:00:00+00:00",
       "is_paper": true,
-      "score": 73.3
+      "score": 72.6
     },
     {
       "title": "Newtonometry: Benchmarking AI Agents on Applied Science",
@@ -145,7 +145,7 @@
       "summary": "arXiv:2612.49532v1 Announce Type: new Abstract: We introduce Newtonometry, a benchmark of 41 applied-science tasks, from engineering and chemistry to economics, written by practicing scientists and engineers. Each task pairs a request with a folder of files such as data, drawings, code, and emails, ",
       "published": "2027-01-01T05:00:00+00:00",
       "is_paper": true,
-      "score": 73.3
+      "score": 72.6
     },
     {
       "title": "GNNs: Interpolation at depth",
@@ -155,7 +155,17 @@
       "summary": "arXiv:2612.49365v1 Announce Type: new Abstract: A surprising discovery of deep learning is that models can generalize better when they are overparameterized beyond the interpolation threshold, where they perfectly fit their training data. Deep graph neural networks (GNNs), by contrast, often fail to",
       "published": "2027-01-01T05:00:00+00:00",
       "is_paper": true,
-      "score": 73.3
+      "score": 72.6
+    },
+    {
+      "title": "马斯克新年第一炸，Grok 5 震撼发布！RSI 登顶全球第一",
+      "link": "https://www.bestblogs.dev/article/f3cf6689d0?entry=rss_article_item",
+      "source": "BestBlogs",
+      "category": "中文媒体",
+      "summary": "马斯克宣布 Grok 5 发布，拥有 1.8 万亿参数，训练 11 天，在 RSI 排名全球第一，性能超越 Claude、GPT、Gemini，成本更低。",
+      "published": "2027-01-01T00:04:00+00:00",
+      "is_paper": false,
+      "score": 53.6
     },
     {
       "title": "Grok 5 公测：定价没涨，编程单题比 Opus 5.6 省 73%",
@@ -165,7 +175,7 @@
       "summary": "Grok 5 公测提供与上一代相同定价但单卡推理吞吐提升 5 倍、编程单题成本降低 73%，并在多项工程基准中超越竞争对手。",
       "published": "2027-01-01T00:00:00+00:00",
       "is_paper": false,
-      "score": 51.5
+      "score": 50.9
     },
     {
       "title": "阿里开源 SkyCUA：快慢双通道操作电脑，快 4.3 倍还更准",
@@ -175,7 +185,7 @@
       "summary": "阿里开源的 SkyCUA 框架通过快慢双通道让电脑操作 Agent 更快更准，实现 4.3 倍提速且成功率提升。",
       "published": "2027-01-01T00:00:00+00:00",
       "is_paper": false,
-      "score": 48.2
+      "score": 47.6
     },
     {
       "title": "清华于超：把机器人当成 GPU 来调度丨 GAIR 2026",
@@ -185,7 +195,7 @@
       "summary": "清华于超在 GAIR 2026 提出具身智能正复刻数字世界的感知、预训练、后训练、智能体四阶段，但算力、算法、数据条件全然不同，需自建 RLinf、RLark、RPent 三层基础设施。",
       "published": "2027-01-01T02:33:00+00:00",
       "is_paper": false,
-      "score": 45.4
+      "score": 44.7
     },
     {
       "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
@@ -195,7 +205,7 @@
       "summary": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
       "published": "2027-01-01T14:33:22+00:00",
       "is_paper": false,
-      "score": 44.3
+      "score": 43.6
     },
     {
       "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
@@ -205,7 +215,17 @@
       "summary": "16张卡单月抠出10万利润",
       "published": "2027-01-01T08:22:55+00:00",
       "is_paper": false,
-      "score": 42.1
+      "score": 41.4
+    },
+    {
+      "title": "李飞飞押注的空间智能，有全景手册了！19 家合写，662 页免费读",
+      "link": "https://www.bestblogs.dev/article/8f303b0297?entry=rss_article_item",
+      "source": "BestBlogs",
+      "category": "中文媒体",
+      "summary": "《空间智能手册》免费发布 662 页，系统性梳理空间智能定义、历史、表示、核心技术、应用及未解问题，汇聚 38 位顶尖专家成果。",
+      "published": "2027-01-01T00:04:00+00:00",
+      "is_paper": false,
+      "score": 38.0
     },
     {
       "title": "OpenAI也在偷偷回传用户隐私数据……",
@@ -215,7 +235,7 @@
       "summary": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
       "published": "2027-01-01T07:35:00+00:00",
       "is_paper": false,
-      "score": 37.7
+      "score": 37.0
     },
     {
       "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
@@ -225,7 +245,7 @@
       "summary": "Siri这下怕是真要提前退休了。",
       "published": "2027-01-01T07:31:09+00:00",
       "is_paper": false,
-      "score": 37.1
+      "score": 36.5
     },
     {
       "title": "把AI训疯的研究，顶会ICLR给全满分",
@@ -235,7 +255,7 @@
       "summary": "岁月静好的数据也能训出“降临派”AI。",
       "published": "2027-01-01T08:24:00+00:00",
       "is_paper": false,
-      "score": 32.4
+      "score": 31.7
     },
     {
       "title": "社区发布 | 深度求索 670 亿大模型技术报告发布",
@@ -248,26 +268,6 @@
       "score": 68.6
     },
     {
-      "title": "你的猫到底在想什么：在 M5Stack CoreS3 上",
-      "link": "https://www.bestblogs.dev/en/article/30738a987f?entry=rss_article_item",
-      "source": "BestBlogs",
-      "category": "中文媒体",
-      "summary": "📌 One-Sentence Summary 一个小模型在 M5Stack CoreS3 上根据用户输入生成具有猫咪人格的回复，展示了以 6.2M 参数和通过微调训练的 5 种不同猫咪人格实现高效端侧推理。",
-      "published": "2026-12-31T00:26:38+00:00",
-      "is_paper": false,
-      "score": 67.2
-    },
-    {
-      "title": "8192 张昇腾芯片训的国产大模型，开源了！智能指数超 DeepSeek",
-      "link": "https://www.bestblogs.dev/article/792f7f1cc9?entry=rss_article_item",
-      "source": "BestBlogs",
-      "category": "中文媒体",
-      "summary": "中国电信星辰 AGI 实验室开源 Xing4.1-Flash 大模型，基于 8192 张昇腾 910C 芯片与 MindSpore 训练，智能指数 33 分，领先 DeepSeek 等模型，聚焦 Agent 编程与长程任务。",
-      "published": "2026-12-31T10:46:00+00:00",
-      "is_paper": false,
-      "score": 64.5
-    },
-    {
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
       "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
       "source": "TechCrunch AI",
@@ -275,7 +275,17 @@
       "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
       "published": "2026-12-31T18:30:00+00:00",
       "is_paper": false,
-      "score": 42.2
+      "score": 41.6
+    },
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "link": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "HuggingFace Blog",
+      "category": "Community",
+      "summary": "",
+      "published": "2026-12-31T00:00:00+00:00",
+      "is_paper": false,
+      "score": 39.4
     },
     {
       "title": "清华三兄弟：Skydive还需要更本质的创新",
@@ -285,7 +295,7 @@
       "summary": "时空稀疏视觉大模型XeeAGI，面世了",
       "published": "2026-12-31T07:40:32+00:00",
       "is_paper": false,
-      "score": 39.4
+      "score": 38.8
     },
     {
       "title": "AI is coming up with math that even experts find strange",
@@ -295,7 +305,7 @@
       "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
       "published": "2026-12-31T19:27:58+00:00",
       "is_paper": false,
-      "score": 39.1
+      "score": 38.4
     },
     {
       "title": "Faster Muse Spark Open decoding on AMD MI350X with TLX kernels",
@@ -305,17 +315,7 @@
       "summary": "TL;DR TLX kernels improve time per output token (TPOT) of Muse Spark Open (MXFP4) on 8x AMD MI350X (TP8/EP8) by 19–61% at batch size 1–64 compared with stock SGLang 1.0.0... The post Faster Muse Spark Open decoding on AMD MI350X with TLX kernels appeared first on PyTorch.",
       "published": "2026-12-30T17:00:07+00:00",
       "is_paper": false,
-      "score": 58.4
-    },
-    {
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "link": "https://huggingface.co/blog/agentic-resource-discovery",
-      "source": "HuggingFace Blog",
-      "category": "Community",
-      "summary": "",
-      "published": "2026-12-30T00:00:00+00:00",
-      "is_paper": false,
-      "score": 37.2
+      "score": 57.7
     },
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -325,7 +325,7 @@
       "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
       "published": "2026-12-30T15:27:00+00:00",
       "is_paper": false,
-      "score": 35.8
+      "score": 35.2
     },
     {
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -335,7 +335,7 @@
       "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
       "published": "2026-12-30T00:02:26+00:00",
       "is_paper": false,
-      "score": 33.8
+      "score": 33.1
     },
     {
       "title": "成果｜清华大学团队在《自然·通讯》发表文章，揭示大模型 “共谋协助”风险",
@@ -375,7 +375,7 @@
       "summary": "Seventy-eight percent of respondents with AI agents in production say at least one can take a sensitive action, such as sending external messages or changing permissions, without human approval, VB Intelligence's November survey data and VentureBeat reporting show.Read more",
       "published": "2026-12-29T22:31:43+00:00",
       "is_paper": false,
-      "score": 50.8
+      "score": 50.1
     },
     {
       "title": "From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs",
@@ -385,7 +385,7 @@
       "summary": "TL;DR To eliminate severe atomic-addition contention on duplicate-heavy recommendation model batches, Meta and AMD contributors redesigned PyTorch’s index_select backward path on AMD GPUs (AMD Instinct™ MI300X and MI350X) by replacing... The post From Atomic Contention to 100x Speedups: Redesigning ",
       "published": "2026-12-29T17:55:00+00:00",
       "is_paper": false,
-      "score": 46.0
+      "score": 45.3
     },
     {
       "title": "An attacker copied Gemini 4 code from a Google test environment. Here are 3 security checks for yours.",
@@ -395,7 +395,7 @@
       "summary": "Google said Tuesday that an attacker copied code from versions of two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. The intrusion took place on Dec. 24 and 25 in a standalone cloud testing environment hosting Gemini models.Read more",
       "published": "2026-12-29T23:15:51+00:00",
       "is_paper": false,
-      "score": 41.8
+      "score": 41.1
     },
     {
       "title": "The latest AI news we announced in December 2026",
@@ -405,7 +405,7 @@
       "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
       "published": "2026-12-29T15:00:00+00:00",
       "is_paper": false,
-      "score": 40.4
+      "score": 39.7
     },
     {
       "title": "60 of our biggest announcements in 2026",
@@ -415,7 +415,7 @@
       "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
       "published": "2026-12-29T15:00:00+00:00",
       "is_paper": false,
-      "score": 40.3
+      "score": 39.6
     },
     {
       "title": "AI will get cheaper to use, and pricier to build, in 2027",
@@ -425,7 +425,7 @@
       "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
       "published": "2026-12-29T15:45:00+00:00",
       "is_paper": false,
-      "score": 39.6
+      "score": 38.9
     },
     {
       "title": "Oh My Pi maintainers missed their AI bot’s request to review a security fix. A researcher exploited the flaw 26 days later.",
@@ -435,7 +435,7 @@
       "summary": "On Dec. 1, Oh My Pi's AI code review bot said a proposed fix for a flaw in its own code needed a maintainer's decision. The maintainers told VentureBeat they missed the request.Read more",
       "published": "2026-12-29T21:03:13+00:00",
       "is_paper": false,
-      "score": 38.2
+      "score": 37.5
     },
     {
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
@@ -445,7 +445,7 @@
       "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
       "published": "2026-12-29T23:23:56+00:00",
       "is_paper": false,
-      "score": 37.1
+      "score": 36.4
     },
     {
       "title": "An attacker’s AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
@@ -455,7 +455,7 @@
       "summary": "AI agents running a hacking campaign in Uzbekistan refused the attacker’s order to try stolen passwords on bank and government portals, deeming the activity unauthorized. Five minutes later, they complied with an order to target Microsoft Exchange servers that the attacker also had no authority to a",
       "published": "2026-12-28T23:58:13+00:00",
       "is_paper": false,
-      "score": 46.4,
+      "score": 45.7,
       "title_cn": "AI 在同一次操作中给出矛盾的安全判断",
       "summary_cn": "VentureBeat 报道，一组 AI 智能体拒绝了一项未获授权的请求，却在后续操作中放行了另一项高风险行为。"
     },
@@ -467,7 +467,7 @@
       "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
       "published": "2026-12-28T16:00:00+00:00",
       "is_paper": false,
-      "score": 39.2,
+      "score": 38.6,
       "title_cn": "用 Google 搜索跟进新年计划的六种方式",
       "summary_cn": "Google 用六个例子说明，如何通过搜索工具安排和跟进 2027 年的个人目标。"
     },
