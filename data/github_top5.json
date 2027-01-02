@@ -1,55 +1,19 @@
 {
-  "generated_at": "2027-01-01T00:38:25.687820+00:00",
+  "generated_at": "2027-01-02T00:30:44.467907+00:00",
   "source": "github_trending_daily",
   "source_url": "https://github.com/trending?since=daily",
   "repos": [
-    {
-      "full_name": "0x0funky/agent-sprite-forge",
-      "name": "agent-sprite-forge",
-      "owner": "0x0funky",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "stars_today": 1260,
-      "stars": 15940,
-      "forks": 1290,
-      "language": "Python",
-      "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
-    },
     {
       "full_name": "firecrawl/firecrawl",
       "name": "firecrawl",
       "owner": "firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "url": "https://github.com/firecrawl/firecrawl",
-      "stars_today": 1189,
-      "stars": 227367,
-      "forks": 11852,
+      "stars_today": 909,
+      "stars": 228333,
+      "forks": 11924,
       "language": "TypeScript",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
-    },
-    {
-      "full_name": "opendatalab/MinerU",
-      "name": "MinerU",
-      "owner": "opendatalab",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "url": "https://github.com/opendatalab/MinerU",
-      "stars_today": 968,
-      "stars": 90582,
-      "forks": 7270,
-      "language": "Python",
-      "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
-    },
-    {
-      "full_name": "shinyobjectz/raea",
-      "name": "raea",
-      "owner": "shinyobjectz",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "url": "https://github.com/shinyobjectz/raea",
-      "stars_today": 318,
-      "stars": 9567,
-      "forks": 686,
-      "language": "TypeScript",
-      "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows."
     },
     {
       "full_name": "KeygraphHQ/shannon",
@@ -57,11 +21,47 @@
       "owner": "KeygraphHQ",
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "url": "https://github.com/KeygraphHQ/shannon",
-      "stars_today": 207,
-      "stars": 56002,
-      "forks": 6610,
+      "stars_today": 444,
+      "stars": 56459,
+      "forks": 6652,
       "language": "TypeScript",
       "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
+    },
+    {
+      "full_name": "DavidHDev/react-bits",
+      "name": "react-bits",
+      "owner": "DavidHDev",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "stars_today": 397,
+      "stars": 56683,
+      "forks": 2959,
+      "language": "JavaScript",
+      "summary": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents."
+    },
+    {
+      "full_name": "hatchet-dev/hatchet",
+      "name": "hatchet",
+      "owner": "hatchet-dev",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "stars_today": 309,
+      "stars": 9132,
+      "forks": 620,
+      "language": "Go",
+      "summary": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows"
+    },
+    {
+      "full_name": "unslothai/unsloth",
+      "name": "unsloth",
+      "owner": "unslothai",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "url": "https://github.com/unslothai/unsloth",
+      "stars_today": 200,
+      "stars": 86595,
+      "forks": 8130,
+      "language": "Python",
+      "summary": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
     }
   ]
 }
