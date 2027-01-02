@@ -1,6 +1,36 @@
 {
   "builders": [
     {
+      "id": "2139162280231395544",
+      "name": "Peter Yang",
+      "date": "2027-01-02T00:50:05.000Z",
+      "url": "https://x.com/petergyang/status/2139162280231395544",
+      "handle": "petergyang",
+      "headline": {
+        "zh": "把长任务交给智能体，让它自己衡量进展",
+        "en": "Give agents a way to measure their own progress on long tasks"
+      },
+      "summary": {
+        "zh": "Peter Yang 认为，人可以给智能体设定有挑战性的目标，让它在执行过程中自行判断进度。这样，人就能先去做别的事，等一天结束再看成果。",
+        "en": "Peter Yang sees a shift in how people delegate work. They give an agent an ambitious goal and a way to measure its own progress, then step away and review the results at the end of the day."
+      }
+    },
+    {
+      "id": "2139136403187630309",
+      "name": "Guillermo Rauch",
+      "date": "2027-01-01T23:07:16.000Z",
+      "url": "https://x.com/rauchg/status/2139136403187630309",
+      "handle": "rauchg",
+      "headline": {
+        "zh": "让同一个模型写故事、写渲染代码，再自己挑错",
+        "en": "One model writes the story, codes the visuals and critiques its work"
+      },
+      "summary": {
+        "zh": "Guillermo Rauch 让 Grok 5 制作一段讲述生命起源与演化的视频。据他描述，模型先写故事和渲染代码，再回看自己的工作，找出问题并修改。随后，他让模型想象这个故事会怎样收尾。",
+        "en": "Guillermo Rauch asked Grok 5 to make a video about the origins and evolution of life. In his account, the model wrote the story and rendering code, reviewed its work and made revisions. He then asked it to imagine how the story might end."
+      }
+    },
+    {
       "id": "2138824894683271242",
       "name": "Garry Tan",
       "date": "2027-01-01T02:29:26.000Z",
@@ -265,6 +295,49 @@
           "at": "",
           "zh": "Parthasarathy 预测，随着独立工具越来越难管理，医院的采购重点会转回电子病历平台。他给驻场工程师的任务是找出各家医院定制需求中的共性，让下一次接入能复用已有模块。",
           "en": "Parthasarathy predicts that as separate tools become harder to manage, hospitals will shift purchasing back toward electronic health record platforms. He asks engineers working directly with hospitals to find common needs across custom projects so the next integration can reuse existing modules."
+        }
+      ]
+    },
+    {
+      "id": "flightcast:01MAFFX2S3PG5C8N812Z371YHP",
+      "name": "AI & I by Every",
+      "date": "2026-12-30T14:00:00.000Z",
+      "url": "https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL",
+      "title": "The AI Predictions We Got Right in 2026",
+      "target": "channel",
+      "headline": {
+        "zh": "一次协作编辑器宕机，怎样成了 Every 测试新模型的考题？",
+        "en": "How a collaborative editor outage became Every’s test for new models"
+      },
+      "summary": {
+        "zh": "Dan Shipper 和 Natalia Quintero 回看 2026 年的 AI 预测。最具体的一次检验来自团队自己的 Markdown 编辑器 Proof。上线当天，实时协作服务被过于频繁的请求压垮。团队保留了当晚的代码，用同一道故障题观察新模型能否给出可靠的修复。",
+        "en": "Dan Shipper and Natalia Quintero revisit their 2026 AI predictions. One concrete test came from their own Markdown editor, Proof. On launch day, frequent requests overwhelmed its real-time collaboration service. The team kept that night’s code to see how well new models could fix the same failure."
+      },
+      "points": [
+        {
+          "at": "",
+          "zh": "Shipper 修正了一个架构判断。他原以为应用可以把每次点击都交给内置智能体处理。实际尝试后，他发现这样做既慢又贵。对于行为明确的功能，开发者可以直接写代码，再通过命令行或 MCP 让用户自己的智能体调用。",
+          "en": "Shipper revised an architectural bet. He expected apps to pass each click to a built-in agent but found that approach slow and costly. Developers can implement predictable features in code and let users’ own agents invoke them through a CLI or MCP."
+        },
+        {
+          "at": "",
+          "zh": "Proof 宕机后，Shipper 连续五晚尝试让智能体修复故障，最终由另一位工程师重写了系统。此后团队每拿到一个新模型，就让它处理故障当晚的代码，再把它的方案与工程师后来交付的修复进行对照。",
+          "en": "After Proof went down, Shipper spent five nights trying to get an agent to fix it. Another engineer ultimately rebuilt the system. Every now gives new models the code from the night of the outage and compares their solutions with the engineer’s eventual fix."
+        },
+        {
+          "at": "",
+          "zh": "这次经历让 Shipper 把开发工作分成两种角色。一人快速试出哪些功能值得保留，另一人梳理系统行为，补上边界情况，让原型经得住实际使用。他认为同一个人也可以兼任这两个角色。",
+          "en": "The experience led Shipper to describe two roles. One person experiments quickly to discover which features matter. The other works through system behavior and edge cases to make the prototype reliable in use. He thinks one person can play both roles."
+        },
+        {
+          "at": "",
+          "zh": "Every 曾让每个人在团队聊天中使用各自的智能体，后来把发布前校对等共同任务交给公司共享的智能体。个人仍能用自己习惯的工具，稿件发布前则统一按同一套规则检查。",
+          "en": "Every experimented with individual agents in team chat, then moved shared tasks such as prepublication copyediting to a company agent. People can still use their preferred tools while every draft goes through the same checks before publication."
+        },
+        {
+          "at": "",
+          "zh": "Quintero 认为，共用智能体的前提是团队先对什么样的交付算合格达成共识。Shipper 补充，有了明确的验收标准，就可以让多个模型做同一项真实任务，根据结果选择模型。",
+          "en": "Quintero argues that a shared agent depends on the team agreeing on what counts as good work. Shipper adds that explicit acceptance criteria let a team run the same real task across several models and choose based on the results."
         }
       ]
     },
